@@ -1,0 +1,194 @@
+OK  Hadamard128.multigroup_exists: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.gs_gram: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.compose_from_inputs: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.coreData_of_MH: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.mhExists_pow_two_mul: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.residue_induction: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.checkGSN_sound: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.universal_of_rules256: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.ledger_arith: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.baseOrders_mem: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.baseOrders_length: std=[] native=0
+OK  Hadamard256.baseOrders_nodup: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.baseOrders_max: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.classes_length: std=[] native=0
+OK  Hadamard256.classes_cover: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.classes_sub: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.classes_nodup: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.remainingOrders_length: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Paley.paley_orders: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.coupling_exists: std=['Classical.choice', 'Quot.sound', 'propext'] native=1 ['Hadamard256.couplings_ok._native.native_decide.ax_1_1']
+OK  Hadamard256.universal256_of: std=['Classical.choice', 'Quot.sound', 'propext'] native=1 ['Hadamard256.couplings_ok._native.native_decide.ax_1_1']
+OK  Hadamard256.Words.mh_gs: std=['Classical.choice', 'Quot.sound', 'propext'] native=97
+OK  Hadamard256.universal256_of_remaining: std=['Classical.choice', 'Quot.sound', 'propext'] native=98
+OK  Hadamard256.ClassicalGS.mh_classical_gs: std=['Classical.choice', 'Quot.sound', 'propext'] native=212
+OK  Hadamard256.universal256_of_remaining2: std=['Classical.choice', 'Quot.sound', 'propext'] native=310
+classical GS-word native_decide axioms in universal256_of_remaining2: 212
+#eval remainingOrders2.length = 228
+OK  Hadamard256.inflate_gram: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.isMH_inflate: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.exact_corner4: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.exact_corner2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.rank4_step: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.rank2_step: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.cpatch_step: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.cpatch_isMH: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.hloc_of_check: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.bordered_isMH: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.conference_realify: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.complex_realify: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.conf_inflate: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.conf_corner_select: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.complex_inflate: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.kitI_isMH: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.kitII_isMH: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.kitConf_isConf: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.gs4_isMH: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.remainingOrders3_classical: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.infl54: std=['Classical.choice', 'Quot.sound', 'propext'] native=201
+L3 native_decide axioms in infl54: 201 (whitelist 201 declarations)
+OK  Hadamard256.universal256_of_remaining3: std=['Classical.choice', 'Quot.sound', 'propext'] native=511
+OK  Hadamard256.L4.patch4_isMH: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.L4.checkAbel_sound: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.L4.checkBord_sound: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.L4.checkHad_sound: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Miyamoto.miy_gram: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Miyamoto.miy_pm: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Miyamoto.miyamoto_hadamard: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Miyamoto.miyamoto_pp: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.bordered_exact: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.circ_set_commZ: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Miyamoto.exact_of_gs: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Miyamoto.exact_of_bordered: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.L4.l4_all_orders: std=['Classical.choice', 'Quot.sound', 'propext'] native=22
+L4 native_decide axioms in Hadamard256.L4.l4_all_orders: 22 (whitelist 22 declarations: Hadamard256.L4.check116, Hadamard256.L4.check14812, Hadamard256.L4.check156, Hadamard256.L4.check16308, Hadamard256.L4.check1676, Hadamard256.L4.check172, Hadamard256.L4.check1772, Hadamard256.L4.check2092, Hadamard256.L4.check2292, Hadamard256.L4.check26604, Hadamard256.L4.check45036, Hadamard256.L4.check668, Hadamard256.L4.check716, Hadamard256.L4.check92, Hadamard256.L4.checkX1388, Hadamard256.L4.checkX1916, Hadamard256.L4.checkX2148, Hadamard256.L4.checkX2636, Hadamard256.L4.checkX3148, Hadamard256.L4.checkX3292, Hadamard256.L4.checkX3532, Hadamard256.L4.checkX8956)
+OK  Miyamoto.l5_orders: std=['Classical.choice', 'Quot.sound', 'propext'] native=21
+L5 native_decide axioms in Miyamoto.l5_orders: 21 (whitelist 21 declarations: Miyamoto.bcorr2292, Miyamoto.bcorr716, Miyamoto.bpm2292, Miyamoto.bpm716, Miyamoto.bsum2292, Miyamoto.bsum716, Miyamoto.check116, Miyamoto.check1212, Miyamoto.check1380, Miyamoto.check1972, Miyamoto.check2212, Miyamoto.check2356, Miyamoto.check268, Miyamoto.check372, Miyamoto.check428, Miyamoto.check476, Miyamoto.check508, Miyamoto.check612, Miyamoto.check756, Miyamoto.check876, Miyamoto.check940)
+OK  Hadamard256.universal256_of_remaining4: std=['Classical.choice', 'Quot.sound', 'propext'] native=554
+OK  Hadamard256CW.cw_hadamard: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256CW.kron4_gram: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256CW.gs_circ_gram: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256CW.Cm_gram: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256CW.turyn_W: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256CW.cw_turyn: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256CW.cw_explicit: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256CW.amic_of_check: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256CW.sum_of_check: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256CW.pm_of_check: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256CW.T_of_corr: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.remainingOrders5_eq: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256CW.l6_mh: std=['Classical.choice', 'Quot.sound', 'propext'] native=199
+OK  Hadamard128.isMH2_of_exact: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.gram_comm_of_exact: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.rowOnly_not_col: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.not_mh_imp_mh2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.Qof_smul: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.Qof_mul_U: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.Qof_isCoupling: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.composed_transpose: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.composed_isMH2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.coreData2_of_MH2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.compose_from_inputs2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.residue_induction2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.mh2Exists_pow_two_mul: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.gsArray_transpose: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.gs_gram_col: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.gs_gram_gen_col: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard128.multigroup_exists2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.checkGSN_sound2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.universal_of_rules256_two: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.patch4_transpose: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.patch4_isMH2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.bordered_isMH2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.L4.checkAbel_sound2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.L4.checkBord_sound2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.L4.checkHad0_sound2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.inflate_transpose: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.isMH2_inflate: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.corner_select_gen2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.exact_corner4_2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.exact_corner2_2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.kitI_isMH2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.kitII_isMH2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.rank4_isMH2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.rank4_of_hadamard2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.rank2_step2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.cpatch_isMH2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.cpatch_step2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.conf_mhExists2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.complex_inflate2: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.remainingOrders5_eq: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Paley.paley2_orders: std=['Classical.choice', 'Quot.sound', 'propext'] native=0
+OK  Hadamard256.universal256_two_of: std=['Classical.choice', 'Quot.sound', 'propext'] native=1
+OK  Hadamard256.Words.mh2_gs: std=['Classical.choice', 'Quot.sound', 'propext'] native=97
+      by source: {'modular GS words': 97}
+OK  Hadamard256.ClassicalGS.mh2_classical_gs: std=['Classical.choice', 'Quot.sound', 'propext'] native=212
+      by source: {'classical GS words': 212}
+OK  Miyamoto.l5_orders2: std=['Classical.choice', 'Quot.sound', 'propext'] native=21
+      by source: {'L5': 21}
+OK  Hadamard256CW.l6_mh2: std=['Classical.choice', 'Quot.sound', 'propext'] native=199
+      by source: {'L6': 199}
+OK  Hadamard256.L4.l4_all_orders2: std=['Classical.choice', 'Quot.sound', 'propext'] native=22
+      by source: {'L4': 14, 'TWO': 8}
+OK  Hadamard256.Dense.dense2_orders2: std=['Classical.choice', 'Quot.sound', 'propext'] native=2
+      by source: {'TWO': 2}
+OK  Hadamard256.infl54_2: std=['Classical.choice', 'Quot.sound', 'propext'] native=229
+      by source: {'L3': 201, 'TWO': 28}
+OK  Hadamard256.base_two: std=['Classical.choice', 'Quot.sound', 'propext'] native=782
+      by source: {'L3': 201, 'L4': 14, 'L5': 21, 'L6': 199, 'TWO': 38, 'classical GS words': 212, 'modular GS words': 97}
+OK  Hadamard256.universal256_two: std=['Classical.choice', 'Quot.sound', 'propext'] native=783
+      by source: {'L3': 201, 'L4': 14, 'L5': 21, 'L6': 199, 'TWO': 38, 'classical GS words': 212, 'couplings': 1, 'modular GS words': 97}
+new (Two/) certificate declarations used by universal256_two: 38 of 38 whitelisted
+    Hadamard256.Dense.checkE6108
+    Hadamard256.Dense.checkE9708
+    Hadamard256.L4.checkE1388
+    Hadamard256.L4.checkE1916
+    Hadamard256.L4.checkE2148
+    Hadamard256.L4.checkE2636
+    Hadamard256.L4.checkE3148
+    Hadamard256.L4.checkE3292
+    Hadamard256.L4.checkE3532
+    Hadamard256.L4.checkE8956
+    Hadamard256.kLcol10236
+    Hadamard256.kLcol10748
+    Hadamard256.kLcol11516
+    Hadamard256.kLcol14316
+    Hadamard256.kLcol20428
+    Hadamard256.kLcol3004
+    Hadamard256.kLcol5308
+    Hadamard256.kLcol5884
+    Hadamard256.kLcol7388
+    Hadamard256.kLcol7628
+    Hadamard256.kLic4076
+    Hadamard256.kLic7148
+    Hadamard256.kLrc4076
+    Hadamard256.kLrc7148
+    Hadamard256.kchkT10236
+    Hadamard256.kchkT10748
+    Hadamard256.kchkT11516
+    Hadamard256.kchkT14316
+    Hadamard256.kchkT20428
+    Hadamard256.kchkT3004
+    Hadamard256.kchkT5308
+    Hadamard256.kchkT5884
+    Hadamard256.kchkT7388
+    Hadamard256.kchkT7628
+    Hadamard256.kimT4076
+    Hadamard256.kimT7148
+    Hadamard256.kreT4076
+    Hadamard256.kreT7148
+TWO-SIDED AXIOM AUDIT PASS
+L6 native_decide axioms in Hadamard256CW.l6_mh: 199 (whitelist 199)
+OK  Hadamard256.Dense.dense_orders2: std=['Classical.choice', 'Quot.sound', 'propext'] native=2 ['Hadamard256.Dense.checkX6108._native.native_decide.ax_1_1', 'Hadamard256.Dense.checkX9708._native.native_decide.ax_1_1']
+D native_decide axioms in Hadamard256.Dense.dense_orders2: 2 (whitelist 2: Hadamard256.Dense.checkX6108, Hadamard256.Dense.checkX9708)
+OK  Hadamard256.universal256_of_remaining5: std=['Classical.choice', 'Quot.sound', 'propext'] native=753
+OK  Hadamard256.universal256: std=['Classical.choice', 'Quot.sound', 'propext'] native=755
+universal256: 755 native_decide certificate axioms by source {'L3': 201, 'L4': 22, 'L5': 21, 'L6': 199, 'D': 2, 'couplings': 1, 'modular GS words': 97, 'classical GS words': 212}; standard: ['Classical.choice', 'Quot.sound', 'propext']
+#eval remainingOrders2/3/4.length = ['228', '174', '107']
+GS-word native_decide axioms in universal256_of_remaining: 97
+#eval remainingOrders5 = [6108, 9708]
+Ind audit: excluded orders [668, 716, 892, 1132, 1244, 1388, 1676, 1772, 1916, 2092, 2148, 2284, 2292, 2636, 2884, 3460, 3732, 4532, 4844, 5732, 6108, 6644, 7612, 7828, 9172, 9708, 10492, 12220, 13516, 14996, 17876, 30956, 36844]; forbidden native decls (59): ['Hadamard256.ClassicalGS.check10492', 'Hadamard256.ClassicalGS.check1132', 'Hadamard256.ClassicalGS.check1244', 'Hadamard256.ClassicalGS.check17876', 'Hadamard256.ClassicalGS.check2284', 'Hadamard256.ClassicalGS.check2884', 'Hadamard256.ClassicalGS.check30956', 'Hadamard256.ClassicalGS.check36844', 'Hadamard256.ClassicalGS.check3732', 'Hadamard256.ClassicalGS.check4532', 'Hadamard256.ClassicalGS.check6644', 'Hadamard256.ClassicalGS.check7828', 'Hadamard256.ClassicalGS.check892', 'Hadamard256.Dense.checkE6108', 'Hadamard256.Dense.checkE9708', 'Hadamard256.Dense.checkX6108', 'Hadamard256.Dense.checkX9708', 'Hadamard256.Dense.neg_dense6108', 'Hadamard256.L4.check1676', 'Hadamard256.L4.check1772', 'Hadamard256.L4.check2092', 'Hadamard256.L4.check2292', 'Hadamard256.L4.check668', 'Hadamard256.L4.check716', 'Hadamard256.L4.checkE1388', 'Hadamard256.L4.checkE1916', 'Hadamard256.L4.checkE2148', 'Hadamard256.L4.checkE2636', 'Hadamard256.L4.checkX1388', 'Hadamard256.L4.checkX1916', 'Hadamard256.L4.checkX2148', 'Hadamard256.L4.checkX2636', 'Hadamard256.L4.neg_dense1388', 'Hadamard256.L4.neg_flip668', 'Hadamard256.L4.neg_kind668', 'Hadamard256CW.O12220.amic', 'Hadamard256CW.O12220.pm', 'Hadamard256CW.O12220.sum', 'Hadamard256CW.O13516.amic', 'Hadamard256CW.O13516.pm', 'Hadamard256CW.O13516.sum', 'Hadamard256CW.O14996.amic', 'Hadamard256CW.O14996.pm', 'Hadamard256CW.O14996.sum', 'Hadamard256CW.O3460.amicB', 'Hadamard256CW.O3460.pmB', 'Hadamard256CW.O3460.sumB', 'Hadamard256CW.O4844.amicB', 'Hadamard256CW.O4844.pmB', 'Hadamard256CW.O4844.sumB', 'Hadamard256CW.O7612.amicB', 'Hadamard256CW.O7612.pmB', 'Hadamard256CW.O7612.sumB', 'Miyamoto.bcorr2292', 'Miyamoto.bcorr716', 'Miyamoto.bpm2292', 'Miyamoto.bpm716', 'Miyamoto.bsum2292', 'Miyamoto.bsum716']
+Hadamard256.Ind.universal256_ind_of: 833 axioms, 130 from Ind witnesses, forbidden hits 0, unknown 0; conditional on missingOrders = [668]
+control: universal256 uses 49 of the forbidden axioms (expected > 0)
+AXIOM AUDIT (row-only and independent) PASS
+AXIOM AUDIT PASS

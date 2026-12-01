@@ -1,0 +1,10 @@
+Group 0 length 411 row sums [-409, 1, 273, 405] nonzero shift correlations {816: 2, 944: 272, 1072: 136}
+Group 1 length 77 row sums [-39, -13, 3, 7] nonzero shift correlations {-8: 60, 120: 16}
+Group 2 length 77 row sums [-39, -13, 3, 7] nonzero shift correlations {-8: 60, 120: 16}
+Group 3 length 77 row sums [-39, -13, 3, 7] nonzero shift correlations {-8: 60, 120: 16}
+Group 4 length 77 row sums [-39, -13, 3, 7] nonzero shift correlations {-8: 60, 120: 16}
+Verified shape: (2876, 2876) distinct row pairs: 4134250
+Exact off-diagonal inner products: {-1024: 253176, -512: 253176, -256: 253176, 0: 1582710, 256: 253176, 512: 253176, 1024: 253176, 1152: 506352, 2048: 1644, 2176: 365880, 2304: 111792, 2560: 36960, 2688: 9856}
+Modulo 128: PASS; modulo 256 failing pairs: 882088
+Saved /mnt/data/mod128_2876_explicit.npz
+PASS 2876 modulus 128 pairs 4134250 zero 1582710 min -1024 max 2688

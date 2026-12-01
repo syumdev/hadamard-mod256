@@ -1,0 +1,17 @@
+{
+ "order": 2292,
+ "sha256_packed_rows": "27eca90133ffda1612c75c8457c45ff0f73149c4999cc94dbe2642dd303a6a2e",
+ "status": "PASS",
+ "cpp_seconds": 0.0,
+ "cpp_exit": 1,
+ "numpy_seconds": 0.3,
+ "numpy_exit": 1,
+ "engines_agree": true,
+ "rows_pairs": 2625486,
+ "rows_gcd": 256,
+ "rows_pass256": true,
+ "columns_pairs": 2625486,
+ "columns_gcd": 256,
+ "columns_pass256": true,
+ "pairs_expected": 2625486
+}

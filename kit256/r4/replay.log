@@ -1,0 +1,5 @@
+LOCAL PASS 9692 nonzero shifts 2422 histogram {'256': 2076, '512': 346}
+FULL PASS 9692 mod 256 9692.packed pairs=46962586
+FULL PASS 9692 mod 256 9692.columns.packed pairs=46962586
+FULL PASS 15292 mod 256 15292.packed pairs=116914986
+FULL PASS 15292 mod 256 15292.columns.packed pairs=116914986

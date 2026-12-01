@@ -1,0 +1,135 @@
+955 e=11 d=11 signatures=2048
+  trial 0 pairs 0 tested 0 found 0
+955 result=0
+955 e=21 d=11 signatures=1049390
+  trial 0 pairs 137314 tested 0 found 0
+955 result=0
+955 e=9 d=5 signatures=68
+  trial 0 pairs 1 tested 4 found 0
+955 result=0
+955 e=14 d=7 signatures=1625
+  trial 0 pairs 89 tested 52 found 0
+  trial 2 pairs 83 tested 127 found 1
+955 result=1
+1471 e=10 d=5 signatures=528
+  trial 0 pairs 142 tested 147 found 0
+1471 result=0
+1471 e=14 d=7 signatures=8256
+  trial 0 pairs 1924 tested 2299 found 0
+1471 result=0
+1471 e=15 d=15 signatures=32768
+  trial 0 pairs 104 tested 144 found 0
+1471 result=0
+1847 e=13 d=13 signatures=8192
+  trial 0 pairs 6 tested 10 found 0
+1847 result=0
+2559 e=9 d=5 signatures=272
+  trial 0 pairs 46 tested 84 found 0
+2559 result=0
+2559 e=13 d=13 signatures=8192
+  trial 0 pairs 16 tested 8 found 0
+2559 result=0
+2559 e=11 d=7 signatures=402
+  trial 0 pairs 20 tested 0 found 0
+2559 result=0
+2559 e=14 d=7 signatures=2731
+  trial 0 pairs 116 tested 354 found 0
+2559 result=0
+2559 e=20 d=13 signatures=178418
+  trial 0 pairs 2872 tested 5062 found 0
+2559 result=0
+2611 e=9 d=5 signatures=272
+  trial 0 pairs 0 tested 28 found 0
+2611 result=0
+2611 e=13 d=13 signatures=8192
+  trial 0 pairs 4 tested 0 found 0
+2611 result=0
+2611 e=11 d=7 signatures=1082
+  trial 0 pairs 0 tested 0 found 0
+2611 result=0
+2611 e=14 d=7 signatures=7927
+  trial 0 pairs 2459 tested 1445 found 0
+  trial 5 pairs 2539 tested 9240 found 1
+2611 result=1
+2611 e=20 d=13 signatures=527564
+  trial 0 pairs 24657 tested 37455 found 0
+2611 result=0
+2611 e=11 d=11 signatures=2048
+  trial 0 pairs 0 tested 0 found 0
+2611 result=0
+2611 e=15 d=15 signatures=32768
+  trial 0 pairs 288 tested 240 found 0
+2611 result=0
+2611 e=19 d=11 signatures=262454
+  trial 0 pairs 15545 tested 0 found 0
+2611 result=0
+2611 e=13 d=7 signatures=644
+  trial 0 pairs 6 tested 0 found 0
+2611 result=0
+2611 e=20 d=11 signatures=74672
+  trial 0 pairs 547 tested 1392 found 0
+2611 result=0
+3133 e=9 d=9 signatures=512
+  trial 0 pairs 0 tested 0 found 0
+3133 result=0
+3133 e=11 d=11 signatures=2048
+  trial 0 pairs 0 tested 0 found 0
+3133 result=0
+3133 e=13 d=13 signatures=8192
+  trial 0 pairs 0 tested 0 found 0
+3133 result=0
+3133 e=11 d=11 signatures=2048
+  trial 0 pairs 4 tested 0 found 0
+3133 result=0
+3133 e=14 d=14 signatures=16384
+  trial 0 pairs 0 tested 64 found 0
+3133 result=0
+3133 e=11 d=11 signatures=2048
+  trial 0 pairs 4 tested 0 found 0
+3133 result=0
+3133 e=15 d=15 signatures=32768
+  trial 0 pairs 112 tested 0 found 0
+3133 result=0
+3133 e=9 d=5 signatures=214
+  trial 0 pairs 19 tested 0 found 0
+3133 result=0
+3133 e=14 d=8 signatures=7402
+  trial 0 pairs 0 tested 661 found 0
+3133 result=0
+3133 e=19 d=11 signatures=251674
+  trial 0 pairs 0 tested 0 found 0
+3133 result=0
+3133 e=13 d=13 signatures=8192
+  trial 0 pairs 12 tested 12 found 0
+3133 result=0
+3173 e=11 d=7 signatures=1082
+  trial 0 pairs 0 tested 0 found 0
+3173 result=0
+3173 e=13 d=7 signatures=3848
+  trial 0 pairs 0 tested 516 found 0
+  trial 1 pairs 432 tested 860 found 1
+3173 result=1
+3173 e=20 d=10 signatures=510302
+  trial 0 pairs 91904 tested 501 found 1
+3173 result=1
+3389 e=11 d=11 signatures=2048
+  trial 0 pairs 0 tested 1 found 0
+3389 result=0
+3389 e=14 d=14 signatures=16384
+  trial 0 pairs 0 tested 16 found 0
+3389 result=0
+3579 e=9 d=9 signatures=512
+  trial 0 pairs 0 tested 0 found 0
+3579 result=0
+3579 e=17 d=9 signatures=65776
+  trial 0 pairs 0 tested 11633 found 0
+3579 result=0
+3579 e=14 d=9 signatures=2965
+  trial 0 pairs 0 tested 0 found 0
+3579 result=0
+613 e=9 d=9 signatures=512
+  trial 0 pairs 0 tested 1 found 0
+613 result=0
+613 e=12 d=6 signatures=2080
+  trial 0 pairs 457 tested 489 found 0
+613 result=0

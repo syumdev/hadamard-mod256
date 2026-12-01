@@ -1,0 +1,7 @@
+seed masks [0, 152, 222, 1718] root 19 hist (array([256]), array([190]))
+W correlations (array([-27, 485]), array([486,  26]))
+corner 2
+PASS local shifts
+BUILT 5884
+BUILT 5884 /tmp/m256-smoke/5884.packed
+5884: PASS rows gcd=256 cols gcd=256

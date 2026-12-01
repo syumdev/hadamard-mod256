@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+lean/.lake/
+verifier/build/
+*.packed
+!m256/witnesses/*.packed
+m256/work/
+m256/tmp/
+m256/classical/png_cache/
+m256/own2026/agents/**/*.npz
+m256/own2026/agents/**/*.cnf
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
+build/

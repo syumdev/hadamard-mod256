@@ -1,0 +1,18 @@
+{
+ "6108": {
+  "source": "math74 PNG Hadamard_6108.png decoded by m256/classical/gs_extract.dense_from_png",
+  "hex_chars": 9326916,
+  "sha256_hex_data": "f23bfa218054aee290531fe396668df4f7f856e894182d4a9a44340b8234fdeb",
+  "sha256_lean_file": "8ca13265d02f0663fe47de1e03c7f543741bb0f65247b0df022de35b25b08ae9",
+  "sha256_packed_rows": "63a9f1fd2b9339d859bb3cf78c86335b483bc2b6061099fb5e74ee93a74410ed",
+  "packed_rows": "data/dense/X6108.packed"
+ },
+ "9708": {
+  "source": "math74 PNG Hadamard_9708.png decoded by m256/classical/gs_extract.dense_from_png",
+  "hex_chars": 23561316,
+  "sha256_hex_data": "429102b0c70f97aa0c798addeab3372ba157aecc96b3f0ae54c7b27179d0785f",
+  "sha256_lean_file": "0ee6d62602bbd65b8c1f723c904598401485f50be21c4a987c1f1c7337775305",
+  "sha256_packed_rows": "42a345f90446c08ab98f4174e051f908cb6a12d4cb81e77f3d858fa3c1022eb8",
+  "packed_rows": "data/dense/X9708.packed"
+ }
+}

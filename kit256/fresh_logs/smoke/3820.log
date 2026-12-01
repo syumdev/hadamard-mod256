@@ -1,0 +1,3 @@
+PASS {'N': 3820, 'a': 5, 'b': 191, 'e': 4, 'f': 2, 'masks': [398, 4726, 5864, 602], 'g': [2, 19], 'row_sums': [193, 189, 377, 569], 'correlation_histogram': {0: 764, 2816: 190}}
+BUILT 3820 /tmp/m256-smoke/3820.packed
+3820: PASS rows gcd=2816 cols gcd=2816

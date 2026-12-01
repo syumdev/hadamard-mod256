@@ -1,0 +1,31 @@
+residue 4 cores 44 deleted 1 threshold 132 base cases 1
+residue 12 cores 14 deleted 2 threshold 140 base cases 1
+residue 20 cores 28 deleted 1 threshold 532 base cases 4
+residue 28 cores 6 deleted 2 threshold 156 base cases 1
+residue 36 cores 12 deleted 1 threshold 420 base cases 3
+residue 44 cores 4 deleted 1 threshold 172 base cases 1
+residue 52 cores 42 deleted 2 threshold 2100 base cases 16
+residue 60 cores 54 deleted 2 threshold 3132 base cases 24
+residue 68 cores 34 deleted 2 threshold 2244 base cases 17
+residue 76 cores 46 deleted 2 threshold 3404 base cases 26
+residue 84 cores 26 deleted 2 threshold 2132 base cases 16
+residue 92 cores 38 deleted 2 threshold 3420 base cases 26
+residue 100 cores 18 deleted 2 threshold 1764 base cases 13
+residue 108 cores 30 deleted 2 threshold 3180 base cases 24
+residue 116 cores 10 deleted 2 threshold 1140 base cases 8
+residue 124 cores 22 deleted 2 threshold 2684 base cases 20
+BASE CASES 201: 198 published ordinary Hadamard existence inputs + 3 explicit witnesses
+Small exact induction seeds: orders 4 through 252 congruent to 4 modulo 8 (published inputs)
+Local correlations 2396 [1792]
+PASS 2396 pairs 2869210 zero 2152806
+Local correlations 3004 [384]
+PASS 3004 pairs 4510506 zero 3384006
+Group 0 length 411 row sums [-409, 1, 273, 405] nonzero shift correlations {816: 2, 944: 272, 1072: 136}
+Group 1 length 77 row sums [-39, -13, 3, 7] nonzero shift correlations {-8: 60, 120: 16}
+Group 2 length 77 row sums [-39, -13, 3, 7] nonzero shift correlations {-8: 60, 120: 16}
+Group 3 length 77 row sums [-39, -13, 3, 7] nonzero shift correlations {-8: 60, 120: 16}
+Group 4 length 77 row sums [-39, -13, 3, 7] nonzero shift correlations {-8: 60, 120: 16}
+Verified shape: (2876, 2876) distinct row pairs: 4134250
+Exact off-diagonal inner products: {-1024: 253176, -512: 253176, -256: 253176, 0: 1582710, 256: 253176, 512: 253176, 1024: 253176, 1152: 506352, 2048: 1644, 2176: 365880, 2304: 111792, 2560: 36960, 2688: 9856}
+Modulo 128: PASS; modulo 256 failing pairs: 882088
+COMPLETE: numerical witnesses and finite ledger pass. General proof in UNIVERSAL128_PROOF.md; ordinary existence inputs are cited, not reconstructed.

@@ -1,0 +1,6 @@
+{"m": 7, "H": [1], "c": 7, "classes": 3, "words": 64, "tuples": []}
+{"m": 8, "H": [1], "c": 8, "classes": 4, "words": 128, "tuples": []}
+{"m": 9, "H": [1], "c": 9, "classes": 4, "words": 256, "tuples": []}
+{"m": 12, "H": [1, 7], "c": 9, "classes": 5, "words": 256, "tuples": []}
+{"m": 12, "H": [1, 11], "c": 7, "classes": 6, "words": 64, "tuples": []}
+{"m": 12, "H": [1, 5], "c": 8, "classes": 5, "words": 128, "tuples": []}

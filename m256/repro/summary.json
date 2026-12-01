@@ -1,0 +1,115 @@
+{
+ "total_orders": 151,
+ "level_i_certificate_verification": 151,
+ "level_ii_reconstruction": 151,
+ "level_iii_guided_only": 0,
+ "level_iv_target_only": 151,
+ "rediscovered_total": 151,
+ "not_rediscovered": [],
+ "candidate_pending_verification": [],
+ "comparison_with_archive": {
+  "different-valid": 117,
+  "identical": 34
+ },
+ "per_archive_family": {
+  "bordered GS": {
+   "iv": 2
+  },
+  "character quadruple + GS": {
+   "iv": 14
+  },
+  "complex inflation": {
+   "iv": 2
+  },
+  "conference inflation": {
+   "iv": 5
+  },
+  "dyadic rank-8 inflation": {
+   "iv": 2
+  },
+  "iterated inflation": {
+   "iv": 3
+  },
+  "lexicographic / amicable inflation": {
+   "iv": 3
+  },
+  "multigroup GS": {
+   "iv": 54
+  },
+  "octonion inflation": {
+   "iv": 4
+  },
+  "product-character quadruple": {
+   "iv": 20
+  },
+  "product-character quadruple + GS": {
+   "iv": 3
+  },
+  "quadratic-character quadruple": {
+   "iv": 4
+  },
+  "quaternion product + GS": {
+   "iv": 2
+  },
+  "rank-2/4 inflation": {
+   "iv": 32
+  },
+  "weighted arbitrary-corner inflation": {
+   "iv": 1
+  }
+ },
+ "per_fresh_family": {
+  "amicable inflation": {
+   "iv": 2
+  },
+  "bordered GS": {
+   "iv": 2
+  },
+  "complex inflation": {
+   "iv": 2
+  },
+  "cyclotomic GS": {
+   "iv": 59
+  },
+  "dyadic rank-8 inflation": {
+   "iv": 3
+  },
+  "iterated inflation": {
+   "iv": 2
+  },
+  "lexicographic inflation": {
+   "iv": 2
+  },
+  "multigroup GS": {
+   "iv": 31
+  },
+  "octonion inflation": {
+   "iv": 3
+  },
+  "quaternion product GS": {
+   "iv": 1
+  },
+  "rank-2/4 inflation": {
+   "iv": 39
+  },
+  "weighted conference inflation": {
+   "iv": 5
+  }
+ },
+ "note": "Levels are cumulative: every order has (i) and (ii) from m256/reports/witnesses; iii/iv require a fresh candidate that was reconstructed and passed mhcheck (cpp+numpy, rows+columns, mod 256). 'level_iii_guided_only' counts orders whose best fresh pass was guided.",
+ "code_hashes": {
+  "discover.py": "c6a55f3335ba5308",
+  "fam_cyclo.py": "178738d2e9c0c018",
+  "fam_later.py": "dafae6c78a0c2365",
+  "fam_lex.py": "31c762ddd46c63b3",
+  "fam_multigroup.py": "4e28169d197d4030",
+  "fam_patch.py": "082bc94611f47bfb",
+  "groups.py": "3fc74edde436e318",
+  "judge.py": "74701061264fa629",
+  "recon_later.py": "16af770deea802f7",
+  "recon_later2.py": "1e6dea54e6b20b36",
+  "recon_later3.py": "c760a2e72127a735",
+  "reconstruct.py": "4f54794b22df24b5",
+  "sandbox.py": "33f7bc6d8c479149"
+ }
+}

@@ -1,0 +1,16 @@
+v 50 partitions 138 keys 7
+v 100 partitions 274 keys 25
+v 150 partitions 397 keys 38
+v 200 partitions 514 keys 48
+v 250 partitions 644 keys 59
+v 300 partitions 757 keys 68
+v 350 partitions 881 keys 93
+v 400 partitions 988 keys 93
+v 450 partitions 1111 keys 109
+v 500 partitions 1222 keys 123
+v 550 partitions 1338 keys 134
+v 600 partitions 1448 keys 154
+v 650 partitions 1558 keys 159
+v 700 partitions 1675 keys 160
+partitions 1718 multi keys 166 two-group none
+FOUND sizes [411, 77, 77, 77, 77] row sums [[-409, 1, 273, 405], [-39, -13, 3, 7], [-39, -13, 3, 7], [-39, -13, 3, 7], [-39, -13, 3, 7]]

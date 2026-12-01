@@ -1,0 +1,49 @@
+947 e=22 d=11 signatures=2098176
+  trial 0 pairs 526739 tested 19050 found 1
+947 result=1
+1783 e=18 d=9 signatures=131328
+  trial 0 pairs 33380 tested 32327 found 0
+  trial 10 pairs 33450 tested 339456 found 1
+1783 result=1
+1783 e=22 d=11 signatures=2098176
+  trial 0 pairs 506083 tested 544564 found 0
+  trial 16 pairs 506013 tested 8864957 found 0
+  trial 23 pairs 504631 tested 12485165 found 1
+1783 result=1
+2287 e=18 d=9 signatures=131328
+  trial 0 pairs 34202 tested 33888 found 0
+  trial 16 pairs 29435 tested 561355 found 0
+  trial 32 pairs 29614 tested 1079708 found 0
+  trial 48 pairs 37099 tested 1611888 found 0
+  trial 64 pairs 29546 tested 2140909 found 0
+  trial 80 pairs 33016 tested 2649817 found 0
+  trial 96 pairs 29090 tested 3193298 found 0
+  trial 112 pairs 29206 tested 3713029 found 0
+  trial 128 pairs 29467 tested 4259867 found 0
+  trial 144 pairs 38587 tested 4781087 found 0
+  trial 160 pairs 33687 tested 5320860 found 0
+  trial 176 pairs 28985 tested 5849789 found 0
+2287 result=0
+2683 e=18 d=9 signatures=131328
+  trial 0 pairs 33385 tested 33097 found 0
+  trial 16 pairs 32542 tested 559092 found 0
+  trial 32 pairs 32500 tested 1087200 found 0
+  trial 35 pairs 32712 tested 1183675 found 1
+2683 result=1
+3259 e=18 d=9 signatures=131325
+  trial 0 pairs 31488 tested 31981 found 0
+  trial 16 pairs 34916 tested 558812 found 0
+  trial 22 pairs 31003 tested 736146 found 1
+3259 result=1
+3301 e=20 d=10 signatures=524800
+  trial 0 pairs 120092 tested 122701 found 0
+  trial 16 pairs 130064 tested 2374657 found 0
+  trial 32 pairs 187806 tested 4450904 found 0
+  trial 48 pairs 113057 tested 6244298 found 0
+  trial 64 pairs 154120 tested 8445911 found 0
+  trial 72 pairs 117319 tested 9380817 found 1
+3301 result=1
+5563 e=18 d=9 signatures=131328
+  trial 0 pairs 33101 tested 33460 found 0
+  trial 13 pairs 32426 tested 437084 found 1
+5563 result=1

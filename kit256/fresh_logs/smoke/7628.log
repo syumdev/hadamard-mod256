@@ -1,0 +1,5 @@
+corner 7628 0
+local pass 7628
+BUILT 7628
+BUILT 7628 /tmp/m256-smoke/7628.packed
+7628: PASS rows gcd=256 cols gcd=256

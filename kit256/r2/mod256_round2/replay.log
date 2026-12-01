@@ -1,0 +1,9 @@
+LOCAL PASS 8396 sums [2, 0, 0, 0] correlations {-260: 1048, -4: 1, 252: 1048}
+LOCAL PASS 19148 sums [2, 0, 0, 0] correlations {-7172: 2392, -4: 1, 7164: 2392}
+FULL PASS 19148 mod 256 /mnt/data/mod256_round2/19148.packed pairs=183313378
+FULL PASS 19148 mod 256 /mnt/data/mod256_round2/19148.columns.packed pairs=183313378
+FULL PASS 8396 mod 256 /mnt/data/mod256_round2/8396.packed pairs=35242210
+FULL PASS 8396 mod 256 /mnt/data/mod256_round2/8396.columns.packed pairs=35242210
+2876 [(23, 17), (36, 16), (45, 35), (49, 15)]
+3004 [(12, 8)]
+3004 mixed-core arithmetic PASS

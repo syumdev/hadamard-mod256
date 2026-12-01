@@ -1,0 +1,302 @@
+{
+ "13516": {
+  "route": "(a) Cooper-Wallis",
+  "lean": "Hadamard256.Prov.mh13516",
+  "detail": "Cooper-Wallis 1972: T(31) Sage T_sequences_smallcases x WT(109) Miyamoto II (1991) from Paley C(53); WT data = lean256 CW/O/O3052.lean (math74 PNG 3052)",
+  "modulus": 0,
+  "sha256_packed_rows": "09cb88ea76f68ffe9894b4c409fb3e1a16094a500449b5bf511f0d53a7092516",
+  "mhcheck": {
+   "cpp": {
+    "pass": true,
+    "moduli": [
+     0
+    ],
+    "rows_pairs": 91334370,
+    "rows_gcd": 0,
+    "cols_pairs": 91334370,
+    "cols_gcd": 0
+   },
+   "numpy": {
+    "pass": true,
+    "moduli": [
+     0
+    ],
+    "rows_pairs": 91334370,
+    "rows_gcd": 0,
+    "cols_pairs": 91334370,
+    "cols_gcd": 0
+   }
+  },
+  "both_engines_pass_and_agree": true
+ },
+ "17876": {
+  "route": "(a) Cooper-Wallis",
+  "lean": "Hadamard256.Prov.mh17876",
+  "detail": "Cooper-Wallis 1972: T(41) Sage T_sequences_smallcases x WT(109) Miyamoto II (1991) from Paley C(53); WT data = lean256 CW/O/O3052.lean (math74 PNG 3052)",
+  "modulus": 0,
+  "sha256_packed_rows": "444973323e57dfd69a41940faf421ea7d332e7816a965477a20c5f63bfb6d437",
+  "mhcheck": {
+   "cpp": {
+    "pass": true,
+    "moduli": [
+     0
+    ],
+    "rows_pairs": 159766750,
+    "rows_gcd": 0,
+    "cols_pairs": 159766750,
+    "cols_gcd": 0
+   },
+   "numpy": {
+    "pass": true,
+    "moduli": [
+     0
+    ],
+    "rows_pairs": 159766750,
+    "rows_gcd": 0,
+    "cols_pairs": 159766750,
+    "cols_gcd": 0
+   }
+  },
+  "both_engines_pass_and_agree": true
+ },
+ "30956": {
+  "route": "(a) Cooper-Wallis",
+  "lean": "Hadamard256.Prov.mh30956",
+  "detail": "Cooper-Wallis 1972: T(71) Sage T_sequences_smallcases x WT(109) Miyamoto II (1991) from Paley C(53); WT data = lean256 CW/O/O3052.lean (math74 PNG 3052)",
+  "modulus": 0,
+  "sha256_packed_rows": "8f5706ec9d72bb78e13db62d638f5a836c4efb2dc5d6e23b65ebf885e14176b0",
+  "mhcheck": {
+   "cpp": {
+    "pass": true,
+    "moduli": [
+     0
+    ],
+    "rows_pairs": 479121490,
+    "rows_gcd": 0,
+    "cols_pairs": 479121490,
+    "cols_gcd": 0
+   },
+   "numpy": {
+    "pass": true,
+    "moduli": [
+     0
+    ],
+    "rows_pairs": 479121490,
+    "rows_gcd": 0,
+    "cols_pairs": 479121490,
+    "cols_gcd": 0
+   }
+  },
+  "both_engines_pass_and_agree": true
+ },
+ "12220": {
+  "route": "(b) rank-4 inflation",
+  "lean": "Hadamard256.Prov.mh12220",
+  "detail": "N = 5052 + 4(1793-1); G = Z_11 x Z_163, residue 188; seed Paley I q=5051; words: kit m256/work/r6 patch masks [58, 154, 0, 154] (Lean: Hadamard256Infl/R6)",
+  "modulus": 256,
+  "sha256_packed_rows": "bcc93ec3300bcb54a97b80cb2767190eea481a98ac2f1e3596b2455f7c923998",
+  "mhcheck": {
+   "cpp": {
+    "pass": true,
+    "moduli": [
+     256
+    ],
+    "rows_pairs": 74658090,
+    "rows_gcd": 256,
+    "cols_pairs": 74658090,
+    "cols_gcd": 256
+   },
+   "numpy": {
+    "pass": true,
+    "moduli": [
+     256
+    ],
+    "rows_pairs": 74658090,
+    "rows_gcd": 256,
+    "cols_pairs": 74658090,
+    "cols_gcd": 256
+   }
+  },
+  "both_engines_pass_and_agree": true
+ },
+ "14996": {
+  "route": "(b) rank-4 inflation",
+  "lean": "Hadamard256.Prov.mh14996",
+  "detail": "N = 4756 + 4(2561-1); G = Z_13 x Z_197, residue 148; seed Paley II q=2377; words: kit m256/work/r6/patch_catalog.json masks [510, 452, 510, 58] (new Lean file)",
+  "modulus": 256,
+  "sha256_packed_rows": "d19bddbf39e1e3a96f476579f6e8af1fe509ac4392d0ba9cfb507201a1fd36fc",
+  "mhcheck": {
+   "cpp": {
+    "pass": true,
+    "moduli": [
+     256
+    ],
+    "rows_pairs": 112432510,
+    "rows_gcd": 256,
+    "cols_pairs": 112432510,
+    "cols_gcd": 256
+   },
+   "numpy": {
+    "pass": true,
+    "moduli": [
+     256
+    ],
+    "rows_pairs": 112432510,
+    "rows_gcd": 256,
+    "cols_pairs": 112432510,
+    "cols_gcd": 256
+   }
+  },
+  "both_engines_pass_and_agree": true
+ },
+ "36844": {
+  "route": "(b) rank-4 inflation",
+  "lean": "Hadamard256.Prov.mh36844",
+  "detail": "N = 9196 + 4(6913-1); G = Z_31 x Z_223, residue 236; seed Paley II q=4597; words: kit m256/work/r6/patch_catalog.json masks [510, 58, 510, 510] (new Lean file)",
+  "modulus": 256,
+  "sha256_packed_rows": "8dd8420d3136f511c873c88cb725eb0a18684dc9fd4d63f9a8131c016a62126c",
+  "mhcheck": {
+   "cpp": {
+    "pass": true,
+    "moduli": [
+     256
+    ],
+    "rows_pairs": 678721746,
+    "rows_gcd": 256,
+    "cols_pairs": 678721746,
+    "cols_gcd": 256
+   },
+   "numpy": {
+    "pass": true,
+    "moduli": [
+     256
+    ],
+    "rows_pairs": 678721746,
+    "rows_gcd": 256,
+    "cols_pairs": 678721746,
+    "cols_gcd": 256
+   }
+  },
+  "both_engines_pass_and_agree": true
+ },
+ "7612": {
+  "route": "(b) rank-4 inflation",
+  "lean": "Hadamard256.Prov.mh7612",
+  "detail": "N = 444 + 4(1793-1); G = Z_11 x Z_163, residue 188; seed Paley I q=443; words: kit m256/work/r6 patch masks [58, 154, 0, 154] (Lean: Hadamard256Infl/R6)",
+  "modulus": 256,
+  "sha256_packed_rows": "22284f547c4a8c4864ed4beb28791d4d93b37c5b6e4944ecc7ccd7b16b1721d4",
+  "mhcheck": {
+   "cpp": {
+    "pass": true,
+    "moduli": [
+     256
+    ],
+    "rows_pairs": 28967466,
+    "rows_gcd": 256,
+    "cols_pairs": 28967466,
+    "cols_gcd": 256
+   },
+   "numpy": {
+    "pass": true,
+    "moduli": [
+     256
+    ],
+    "rows_pairs": 28967466,
+    "rows_gcd": 256,
+    "cols_pairs": 28967466,
+    "cols_gcd": 256
+   }
+  },
+  "both_engines_pass_and_agree": true
+ },
+ "9708": {
+  "route": "(b) rank-4 inflation",
+  "lean": "Hadamard256.Prov.mh9708",
+  "detail": "N = 2540 + 4(1793-1); G = Z_11 x Z_163, residue 236; seed Paley I q=2539; words: kit m256/work/r6 patch masks [58, 58, 0, 58] (Lean: Hadamard256Infl/R6)",
+  "modulus": 256,
+  "sha256_packed_rows": "0ee5244452eac0807c3e0e09c9d646cc56fde39c45bd50b671d587d25c44ccd4",
+  "mhcheck": {
+   "cpp": {
+    "pass": true,
+    "moduli": [
+     256
+    ],
+    "rows_pairs": 47117778,
+    "rows_gcd": 256,
+    "cols_pairs": 47117778,
+    "cols_gcd": 256
+   },
+   "numpy": {
+    "pass": true,
+    "moduli": [
+     256
+    ],
+    "rows_pairs": 47117778,
+    "rows_gcd": 256,
+    "cols_pairs": 47117778,
+    "cols_gcd": 256
+   }
+  },
+  "both_engines_pass_and_agree": true
+ },
+ "13516_infl": {
+  "route": "(b) rank-4 inflation (alternative, not used by universal256_no2026T)",
+  "lean": "Hadamard256.Prov.mh13516_infl",
+  "detail": "N = 1228 + 4(3073-1); G = Z_7 x Z_439, residue 204; seed Paley II q=613; words: kit m256/work/r6 patch masks [58, 154, 510, 154] (infl_export/r6_words.json)",
+  "modulus": 256,
+  "sha256_packed_rows": "61333b7c9a7e6a7d2aa2cb91ada26261a72c0eb4ef7e64fe8226ff37291f801b",
+  "mhcheck": {
+   "cpp": {
+    "pass": true,
+    "moduli": [
+     256
+    ],
+    "rows_pairs": 91334370,
+    "rows_gcd": 768,
+    "cols_pairs": 91334370,
+    "cols_gcd": 768
+   },
+   "numpy": {
+    "pass": true,
+    "moduli": [
+     256
+    ],
+    "rows_pairs": 91334370,
+    "rows_gcd": 768,
+    "cols_pairs": 91334370,
+    "cols_gcd": 768
+   }
+  },
+  "both_engines_pass_and_agree": true
+ },
+ "30956_infl": {
+  "route": "(b) rank-4 inflation (alternative, not used by universal256_no2026T)",
+  "lean": "Hadamard256.Prov.mh30956_infl",
+  "detail": "N = 16108 + 4(3713-1); G = Z_47 x Z_79, residue 236; seed Paley II q=8053; words: kit m256/work/r6 patch masks [154, 170, 99, 340] (infl_export/r6_words.json)",
+  "modulus": 256,
+  "sha256_packed_rows": "6a684c36a247a4497632a48803a622ad2fc132b85e124d3df9b559c22f6bae00",
+  "mhcheck": {
+   "cpp": {
+    "pass": true,
+    "moduli": [
+     256
+    ],
+    "rows_pairs": 479121490,
+    "rows_gcd": 256,
+    "cols_pairs": 479121490,
+    "cols_gcd": 256
+   },
+   "numpy": {
+    "pass": true,
+    "moduli": [
+     256
+    ],
+    "rows_pairs": 479121490,
+    "rows_gcd": 256,
+    "cols_pairs": 479121490,
+    "cols_gcd": 256
+   }
+  },
+  "both_engines_pass_and_agree": true
+ }
+}

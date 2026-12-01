@@ -1,0 +1,128 @@
+order,round,construction,certificate
+2876,6,rank-2/4 inflation,r6/patch_candidates.json
+3004,6,dyadic rank-8 inflation,r6/dyadic_verified.json
+3788,5,character quadruple + GS,r5/mod256_round5/new_certificates.json
+3820,7,product-character quadruple + GS,r7/direct_certificates.json
+4076,11,complex inflation,r11/mod256_round11/certificates_236.json
+4348,10,conference inflation,r10/weighted_certificates.json
+5308,6,dyadic rank-8 inflation,r6/dyadic_verified.json
+5884,12,lexicographic / amicable inflation,r12/mod256_round12/5884.json
+6332,6,iterated inflation,r6/all_chain_certificates.json
+6652,9,conference inflation,r9/weighted_certificates.json
+6876,1,multigroup GS,r1/mod256_research/certificates.json
+7132,5,character quadruple + GS,r5/mod256_round5/new_certificates.json
+7148,11,complex inflation,r11/mod256_round11/certificates_236.json
+7388,12,lexicographic / amicable inflation,r12/mod256_round12/7388.json
+7572,1,multigroup GS,r1/mod256_research/certificates.json
+7628,12,lexicographic / amicable inflation,r12/mod256_round12/7628.json
+7916,6,rank-2/4 inflation,r6/patch_candidates.json
+8156,9,conference inflation,r9/weighted_certificates.json
+8380,6,rank-2/4 inflation,r6/patch_candidates.json
+8396,2,bordered GS,r2/mod256_round2/border_certificates.json
+8684,6,rank-2/4 inflation,r6/patch_candidates.json
+9148,5,character quadruple + GS,r5/mod256_round5/new_certificates.json
+9692,4,character quadruple + GS,r4/new_certificates.json
+10132,3,quaternion product + GS,r3/mod256_round3/product_certificates.json
+10172,6,rank-2/4 inflation,r6/patch_candidates.json
+10196,1,multigroup GS,r1/mod256_research/certificates.json
+10236,7,octonion inflation,r7/oct_verified.json
+10444,7,product-character quadruple + GS,r7/direct_certificates.json
+10484,1,multigroup GS,r1/mod256_research/certificates.json
+10684,1,multigroup GS,r1/mod256_research/certificates.json
+10708,1,multigroup GS,r1/mod256_research/certificates.json
+10732,5,character quadruple + GS,r5/mod256_round5/new_certificates.json
+10748,7,octonion inflation,r7/oct_verified.json
+10964,1,multigroup GS,r1/mod256_research/certificates.json
+10996,5,character quadruple + GS,r5/mod256_round5/new_certificates.json
+11156,1,multigroup GS,r1/mod256_research/certificates.json
+11188,1,multigroup GS,r1/mod256_research/certificates.json
+11196,1,multigroup GS,r1/mod256_research/certificates.json
+11212,1,multigroup GS,r1/mod256_research/certificates.json
+11452,6,rank-2/4 inflation,r6/patch_candidates.json
+11516,7,octonion inflation,r7/oct_verified.json
+11668,1,multigroup GS,r1/mod256_research/certificates.json
+11708,1,multigroup GS,r1/mod256_research/certificates.json
+11756,1,multigroup GS,r1/mod256_research/certificates.json
+11996,1,multigroup GS,r1/mod256_research/certificates.json
+12476,6,iterated inflation,r6/all_chain_certificates.json
+12524,6,rank-2/4 inflation,r6/patch_candidates.json
+12532,9,conference inflation,r9/weighted_certificates.json
+12692,7,product-character quadruple + GS,r7/direct_certificates.json
+12988,6,rank-2/4 inflation,r6/patch_candidates.json
+13012,1,multigroup GS,r1/mod256_research/certificates.json
+13036,5,character quadruple + GS,r5/mod256_round5/new_certificates.json
+13204,5,character quadruple + GS,r5/mod256_round5/new_certificates.json
+13460,1,multigroup GS,r1/mod256_research/certificates.json
+13492,1,multigroup GS,r1/mod256_research/certificates.json
+13556,9,conference inflation,r9/weighted_certificates.json
+14044,1,multigroup GS,r1/mod256_research/certificates.json
+14068,5,character quadruple + GS,r5/mod256_round5/new_certificates.json
+14228,1,multigroup GS,r1/mod256_research/certificates.json
+14284,6,rank-2/4 inflation,r6/patch_candidates.json
+14316,7,octonion inflation,r7/oct_verified.json
+14516,1,multigroup GS,r1/mod256_research/certificates.json
+14524,1,multigroup GS,r1/mod256_research/certificates.json
+14548,1,multigroup GS,r1/mod256_research/certificates.json
+14556,1,multigroup GS,r1/mod256_research/certificates.json
+14572,6,rank-2/4 inflation,r6/patch_candidates.json
+14804,1,multigroup GS,r1/mod256_research/certificates.json
+15068,1,multigroup GS,r1/mod256_research/certificates.json
+15284,1,multigroup GS,r1/mod256_research/certificates.json
+15292,4,character quadruple + GS,r4/new_certificates.json
+15596,1,multigroup GS,r1/mod256_research/certificates.json
+15836,1,multigroup GS,r1/mod256_research/certificates.json
+15852,1,multigroup GS,r1/mod256_research/certificates.json
+16052,1,multigroup GS,r1/mod256_research/certificates.json
+16076,4,character quadruple + GS,r4/new_certificates.json
+16084,1,multigroup GS,r1/mod256_research/certificates.json
+16316,6,rank-2/4 inflation,r6/patch_candidates.json
+16532,1,multigroup GS,r1/mod256_research/certificates.json
+16564,1,multigroup GS,r1/mod256_research/certificates.json
+16572,1,multigroup GS,r1/mod256_research/certificates.json
+16876,6,rank-2/4 inflation,r6/patch_candidates.json
+17132,6,rank-2/4 inflation,r6/patch_candidates.json
+17372,1,multigroup GS,r1/mod256_research/certificates.json
+17588,1,multigroup GS,r1/mod256_research/certificates.json
+17612,6,rank-2/4 inflation,r6/patch_candidates.json
+17620,1,multigroup GS,r1/mod256_research/certificates.json
+18356,1,multigroup GS,r1/mod256_research/certificates.json
+18388,1,multigroup GS,r1/mod256_research/certificates.json
+18412,6,rank-2/4 inflation,r6/patch_candidates.json
+18668,1,multigroup GS,r1/mod256_research/certificates.json
+18892,1,multigroup GS,r1/mod256_research/certificates.json
+19148,2,bordered GS,r2/mod256_round2/border_certificates.json
+20204,1,multigroup GS,r1/mod256_research/certificates.json
+20428,10,weighted arbitrary-corner inflation,r10/direct_20428.json
+20684,1,multigroup GS,r1/mod256_research/certificates.json
+20924,1,multigroup GS,r1/mod256_research/certificates.json
+20972,6,rank-2/4 inflation,r6/patch_candidates.json
+21436,6,iterated inflation,r6/all_chain_certificates.json
+21940,1,multigroup GS,r1/mod256_research/certificates.json
+22252,5,character quadruple + GS,r5/mod256_round5/new_certificates.json
+23276,6,rank-2/4 inflation,r6/patch_candidates.json
+24812,6,rank-2/4 inflation,r6/patch_candidates.json
+25324,1,multigroup GS,r1/mod256_research/certificates.json
+27116,6,rank-2/4 inflation,r6/patch_candidates.json
+27628,6,rank-2/4 inflation,r6/patch_candidates.json
+29164,6,rank-2/4 inflation,r6/patch_candidates.json
+29420,6,rank-2/4 inflation,r6/patch_candidates.json
+29676,1,multigroup GS,r1/mod256_research/certificates.json
+32236,6,rank-2/4 inflation,r6/patch_candidates.json
+32748,6,rank-2/4 inflation,r6/patch_candidates.json
+33004,6,rank-2/4 inflation,r6/patch_candidates.json
+33260,6,rank-2/4 inflation,r6/patch_candidates.json
+33772,4,character quadruple + GS,r4/new_certificates.json
+34796,1,multigroup GS,r1/mod256_research/certificates.json
+35564,1,multigroup GS,r1/mod256_research/certificates.json
+36076,6,rank-2/4 inflation,r6/patch_candidates.json
+37612,6,rank-2/4 inflation,r6/patch_candidates.json
+37868,6,rank-2/4 inflation,r6/patch_candidates.json
+39148,4,character quadruple + GS,r4/new_certificates.json
+39404,1,multigroup GS,r1/mod256_research/certificates.json
+41708,1,multigroup GS,r1/mod256_research/certificates.json
+43244,6,rank-2/4 inflation,r6/patch_candidates.json
+43756,6,rank-2/4 inflation,r6/patch_candidates.json
+44012,6,rank-2/4 inflation,r6/patch_candidates.json
+44524,1,multigroup GS,r1/mod256_research/certificates.json
+44780,1,multigroup GS,r1/mod256_research/certificates.json
+45548,3,quaternion product + GS,r3/mod256_round3/product_certificates.json

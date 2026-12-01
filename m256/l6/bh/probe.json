@@ -1,0 +1,655 @@
+{
+ "2796": {
+  "recipe": "G(T(3),M2(SH(116)))",
+  "t": 3,
+  "w": 233,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 3,
+   "all_classes": 3
+  },
+  "W(x)E": {
+   "row0_classes": 12,
+   "all_classes": 65
+  }
+ },
+ "2892": {
+  "recipe": "G(T(3),M2(K(S(2), P1S(60))))",
+  "t": 3,
+  "w": 241,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 3,
+   "all_classes": 3
+  },
+  "W(x)E": {
+   "row0_classes": 12,
+   "all_classes": 65
+  }
+ },
+ "3052": {
+  "recipe": "G(T(7),M2(C(53)))",
+  "t": 7,
+  "w": 109,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 4,
+   "all_classes": 4,
+   "sum4w": true,
+   "amicable": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "commute": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "symmetric": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "W(x)E": {
+   "row0_classes": 28,
+   "all_classes": 65
+  }
+ },
+ "3460": {
+  "recipe": "G(T(5),M2(SBH(86)))",
+  "t": 5,
+  "w": 173,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 4,
+   "all_classes": 4,
+   "sum4w": true,
+   "amicable": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "commute": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "symmetric": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "W(x)E": {
+   "row0_classes": 20,
+   "all_classes": 65
+  }
+ },
+ "3940": {
+  "recipe": "G(T(5),M2(C(97)))",
+  "t": 5,
+  "w": 197,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 4,
+   "all_classes": 4,
+   "sum4w": true,
+   "amicable": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "commute": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "symmetric": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "W(x)E": {
+   "row0_classes": 20,
+   "all_classes": 65
+  }
+ },
+ "4796": {
+  "recipe": "G(T(11),M2(C(53)))",
+  "t": 11,
+  "w": 109,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 4,
+   "all_classes": 4,
+   "sum4w": true,
+   "amicable": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "commute": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "symmetric": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "W(x)E": {
+   "row0_classes": 44,
+   "all_classes": 65
+  }
+ },
+ "4820": {
+  "recipe": "G(T(5),M2(K(S(2), P1S(60))))",
+  "t": 5,
+  "w": 241,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 3,
+   "all_classes": 3
+  },
+  "W(x)E": {
+   "row0_classes": 20,
+   "all_classes": 65
+  }
+ },
+ "4844": {
+  "recipe": "G(T(7),M2(SBH(86)))",
+  "t": 7,
+  "w": 173,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 4,
+   "all_classes": 4,
+   "sum4w": true,
+   "amicable": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "commute": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "symmetric": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "W(x)E": {
+   "row0_classes": 28,
+   "all_classes": 65
+  }
+ },
+ "5364": {
+  "recipe": "G(T(9),M2(C(73)))",
+  "t": 9,
+  "w": 149,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 4,
+   "all_classes": 4,
+   "sum4w": true,
+   "amicable": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "commute": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "symmetric": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "W(x)E": {
+   "row0_classes": 36,
+   "all_classes": 65
+  }
+ },
+ "5588": {
+  "recipe": "G(T(11),WT(127))",
+  "t": 11,
+  "w": 127,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 4,
+   "all_classes": 4,
+   "sum4w": true,
+   "amicable": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "commute": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "symmetric": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "W(x)E": {
+   "row0_classes": 44,
+   "all_classes": 65
+  }
+ },
+ "6108": {
+  "recipe": "G(T(3),M(WT(127)))",
+  "t": 3,
+  "w": 509,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 9,
+   "all_classes": 10
+  },
+  "W(x)E": {
+   "row0_classes": 12,
+   "all_classes": 65
+  }
+ },
+ "6580": {
+  "recipe": "G(T(47),WT(35))",
+  "t": 47,
+  "w": 35,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 4,
+   "all_classes": 4,
+   "sum4w": true,
+   "amicable": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "commute": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "symmetric": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "W(x)E": {
+   "row0_classes": 188,
+   "all_classes": 65
+  }
+ },
+ "7612": {
+  "recipe": "G(T(11),M2(SBH(86)))",
+  "t": 11,
+  "w": 173,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 4,
+   "all_classes": 4,
+   "sum4w": true,
+   "amicable": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "commute": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "symmetric": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "W(x)E": {
+   "row0_classes": 44,
+   "all_classes": 65
+  }
+ },
+ "8412": {
+  "recipe": "G(T(3),M2(C(349)))",
+  "t": 3,
+  "w": 701,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 4,
+   "all_classes": 4,
+   "sum4w": true,
+   "amicable": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "commute": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "symmetric": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "W(x)E": {
+   "row0_classes": 12,
+   "all_classes": 65
+  }
+ },
+ "8636": {
+  "recipe": "G(T(17),WT(127))",
+  "t": 17,
+  "w": 127,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 4,
+   "all_classes": 4,
+   "sum4w": true,
+   "amicable": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "commute": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "symmetric": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "W(x)E": {
+   "row0_classes": 68,
+   "all_classes": 65
+  }
+ },
+ "8660": {
+  "recipe": "G(T(5),M2(K(S(2), P1S(108))))",
+  "t": 5,
+  "w": 433,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 3,
+   "all_classes": 3
+  },
+  "W(x)E": {
+   "row0_classes": 20,
+   "all_classes": 65
+  }
+ },
+ "8668": {
+  "recipe": "G(T(11),M2(C(97)))",
+  "t": 11,
+  "w": 197,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 4,
+   "all_classes": 4,
+   "sum4w": true,
+   "amicable": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "commute": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "symmetric": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "W(x)E": {
+   "row0_classes": 44,
+   "all_classes": 65
+  }
+ },
+ "9140": {
+  "recipe": "G(T(5),M2(P1S(228)))",
+  "t": 5,
+  "w": 457,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 3,
+   "all_classes": 3
+  },
+  "W(x)E": {
+   "row0_classes": 20,
+   "all_classes": 65
+  }
+ },
+ "9652": {
+  "recipe": "G(T(19),WT(127))",
+  "t": 19,
+  "w": 127,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 4,
+   "all_classes": 4,
+   "sum4w": true,
+   "amicable": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "commute": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "symmetric": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "W(x)E": {
+   "row0_classes": 76,
+   "all_classes": 65
+  }
+ },
+ "9708": {
+  "recipe": "G(T(3),M(PG(404)))",
+  "t": 3,
+  "w": 809,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 9,
+   "all_classes": 10
+  },
+  "W(x)E": {
+   "row0_classes": 12,
+   "all_classes": 65
+  }
+ },
+ "9964": {
+  "recipe": "G(T(47),M2(C(25)))",
+  "t": 47,
+  "w": 53,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 4,
+   "all_classes": 4,
+   "sum4w": true,
+   "amicable": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "commute": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "symmetric": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "W(x)E": {
+   "row0_classes": 188,
+   "all_classes": 65
+  }
+ },
+ "9972": {
+  "recipe": "G(T(9),M2(C(137)))",
+  "t": 9,
+  "w": 277,
+  "H_exact_checked_by": "track C",
+  "E(x)W": {
+   "row0_classes": 4,
+   "all_classes": 4,
+   "sum4w": true,
+   "amicable": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "commute": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "symmetric": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "W(x)E": {
+   "row0_classes": 36,
+   "all_classes": 65
+  }
+ }
+}

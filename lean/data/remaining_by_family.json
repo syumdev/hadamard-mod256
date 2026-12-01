@@ -1,0 +1,15 @@
+{
+ "note": "Base orders not discharged in Lean, grouped by family (empty: Hadamard256.universal256 has no hypothesis; all 1003 base orders are discharged by the sources counted in discharged). Regenerate with scripts/remaining_by_family.py.",
+ "discharged": {
+  "modular_gs_words": 97,
+  "paley": 466,
+  "classical_gs_words": 212,
+  "inflation_L3": 54,
+  "L4": 22,
+  "L5_miyamoto": 45,
+  "L6_cooper_wallis": 105,
+  "dense_6108_9708": 2
+ },
+ "total": 0,
+ "families": {}
+}

@@ -1,0 +1,22 @@
+601 e=24 d=11 signatures=981024
+  trial 0 pairs 77402 tested 1120715 found 0
+  trial 16 pairs 208746 tested 10386755 found 0
+  trial 32 pairs 221325 tested 17846512 found 0
+  trial 48 pairs 383611 tested 24627787 found 0
+  trial 64 pairs 280447 tested 32302134 found 0
+  trial 80 pairs 1438986 tested 41492026 found 0
+  trial 96 pairs 263875 tested 47915650 found 0
+  trial 112 pairs 624690 tested 55549579 found 0
+  trial 128 pairs 522093 tested 62772235 found 0
+  trial 144 pairs 255142 tested 71720227 found 0
+  trial 160 pairs 185980 tested 78157382 found 0
+  trial 176 pairs 199675 tested 85315893 found 0
+  trial 192 pairs 258425 tested 94087489 found 0
+  trial 208 pairs 222114 tested 100766388 found 0
+  trial 224 pairs 180467 tested 108018700 found 0
+  trial 240 pairs 321663 tested 117456624 found 0
+  trial 256 pairs 699858 tested 124229071 found 0
+  trial 272 pairs 441392 tested 132646226 found 0
+  trial 288 pairs 381416 tested 138339743 found 0
+  trial 304 pairs 1846314 tested 143822006 found 0
+  trial 320 pairs 113510 tested 153158042 found 0

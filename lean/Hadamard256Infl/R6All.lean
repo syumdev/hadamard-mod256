@@ -1,0 +1,8 @@
+import Hadamard256Infl.R6.P19_27_60_510_58_0_58
+import Hadamard256Infl.R6.P11_163_188_58_154_0_154
+import Hadamard256Infl.R6.P11_163_236_58_58_0_58
+import Hadamard256Infl.R6.P7_439_188_0_58_0_510
+import Hadamard256Infl.R6.P7_439_204_58_154_510_154
+import Hadamard256Infl.R6.P47_79_236_154_170_99_340
+import Hadamard256Infl.R6.P17_241_236_510_452_510_58
+import Hadamard256Infl.R6.P11_419_236_58_58_0_58

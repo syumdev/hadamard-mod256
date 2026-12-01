@@ -1,0 +1,2 @@
+BUILT 6332 /tmp/m256-smoke/6332.packed
+6332: PASS rows gcd=256 cols gcd=256

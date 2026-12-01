@@ -1,0 +1,46 @@
+mkdir -p build
+g++ -std=c++20 -O3 -Wall -Wextra -pthread -o build/mhcheck mhcheck.cpp
+python3 tests/run_tests.py
+[1] known matrices: verdicts, gcds and three-engine agreement
+  sylvester16: n=16 gcd=0 ok
+  sylvester64: n=64 gcd=0 ok
+  paley12: n=12 gcd=0 ok
+  paley44: n=44 gcd=0 ok
+  paley108: n=108 gcd=0 ok
+  J-2I_8: n=8 gcd=4 ok
+  J-2I_16: n=16 gcd=12 ok
+  J-2I_36: n=36 gcd=32 ok
+[2] random +-1 matrices vs naive reference, moduli 0..20
+  ok
+[3] single sign flip in an exact Hadamard matrix is caught
+  ok
+[4] input formats give identical reports
+  ok
+[5] malformed inputs exit 2 in every engine
+  ok
+[6] --rows-only and exit codes
+  ok
+
+ALL TESTS PASSED
+python3 -O tests/run_tests.py
+[1] known matrices: verdicts, gcds and three-engine agreement
+  sylvester16: n=16 gcd=0 ok
+  sylvester64: n=64 gcd=0 ok
+  paley12: n=12 gcd=0 ok
+  paley44: n=44 gcd=0 ok
+  paley108: n=108 gcd=0 ok
+  J-2I_8: n=8 gcd=4 ok
+  J-2I_16: n=16 gcd=12 ok
+  J-2I_36: n=36 gcd=32 ok
+[2] random +-1 matrices vs naive reference, moduli 0..20
+  ok
+[3] single sign flip in an exact Hadamard matrix is caught
+  ok
+[4] input formats give identical reports
+  ok
+[5] malformed inputs exit 2 in every engine
+  ok
+[6] --rows-only and exit codes
+  ok
+
+ALL TESTS PASSED

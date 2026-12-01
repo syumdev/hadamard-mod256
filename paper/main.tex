@@ -1,0 +1,2140 @@
+% Universal modulus-256 modular Hadamard theorem.
+\documentclass[11pt]{amsart}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{hyperref}
+\usepackage{url}
+
+% ---------------------------------------------------------------------------
+% Notation
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\T}{\mathsf{T}}
+\newcommand{\MH}{\operatorname{MH}}
+\newcommand{\MHtwo}{\operatorname{MH}^{\pm}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\gr}{g_{\mathrm{r}}}
+\newcommand{\gc}{g_{\mathrm{c}}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\Sig}{\Sigma}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\corr}{\operatorname{c}}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{obligation}[theorem]{Obligation}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\numberwithin{equation}{section}
+
+\emergencystretch=2em
+\begin{document}
+
+\title[Modular Hadamard matrices modulo 256]{Modular Hadamard matrices modulo 256\\ of every order divisible by four}
+
+\author{Kevin Yum}
+\email{kevin@pixellagent.com}
+\date{December 2026}
+
+\begin{abstract}
+A $\pm1$ matrix $H$ of order $n$ is a modular Hadamard matrix modulo $M$ if
+$HH^\T\equiv nI\pmod M$. We prove, with computer assistance, that such a matrix
+exists modulo $256$ for every order $n=4L$, $L\ge1$. This contains the
+modulus-$128$ case, which a recent survey lists as open; proofs of that case,
+and a claim for modulus $256$, have been announced independently and at about
+the same time by others, and we discuss how they relate to ours. The argument has
+three parts. A composition lemma glues $b$ modular Hadamard matrices along a
+deleted $1\times1$ or $2\times2$ corner by means of a skew signed-permutation
+coupling. A residue-class induction built on it reduces the $32$ classes of odd
+multiples of four modulo $256$ to $1003$ base orders, and Sylvester doubling
+takes care of the remaining orders. Finally, a general inflation lemma, applied
+to group-developed patches, produces the base cases that classical constructions
+do not reach. Of the $1003$ base orders, $852$ are covered by explicit ordinary
+Hadamard matrices and $151$ by modular certificates, all verified by exact
+integer computation. The composition lemma also transports the column condition
+through a transformed coupling, and since the columns of the $151$ modular
+certificates are checked as well, we obtain matrices with
+$HH^\T\equiv H^\T H\equiv nI\pmod{256}$; an example shows that the row condition
+alone does not imply the column condition. The theorem and its proof are
+formalized in Lean~4. The reduction and all construction lemmas are proved in
+the kernel, and the finite certificates are evaluated by compiled checkers whose
+soundness is proved. Lastly, for every base order except $668$ we give a
+certificate that, according to a provenance audit, uses no matrix or ingredient
+first announced in 2026; for $668$ we rely on the matrix recently announced by Alp\"oge, Voinov and
+Reynolds-Haertle.
+\end{abstract}
+
+\maketitle
+
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+% ===========================================================================
+\section{Introduction}\label{sec:intro}
+
+\subsection{Modular Hadamard matrices}
+A Hadamard matrix of order $n$ is a $\pm1$ matrix whose rows are pairwise
+orthogonal. Such matrices can exist only for $n=1,2$ and $n\equiv0\pmod4$, and
+the Hadamard conjecture asserts that they exist for every multiple of four.
+Modular Hadamard matrices relax orthogonality to a congruence modulo a fixed
+integer, which gives one weaker existence question for each modulus. A question
+becomes stronger when the modulus is replaced by a multiple of it. No single
+modulus is known to suffice for the Hadamard conjecture, but all of them
+together do: an
+inner product of two distinct rows has absolute value at most $n$, so a matrix
+that is modular for some modulus larger than $n$ is an ordinary Hadamard matrix.
+
+We call a matrix \emph{binary} if all its entries lie in $\{-1,1\}$.
+Congruences between integer (or Gaussian-integer) matrices modulo $M$ are meant
+entrywise. Following Marrero and Butson~\cite{MB} and Eliahou and
+Kervaire~\cite{EK}, we use the row-only definition.
+
+\begin{definition}\label{def:MH}
+Let $M\ge1$ and $n\ge1$ be integers. A binary $n\times n$ matrix $H$ is an
+\emph{$M$-modular Hadamard matrix} if
+\[
+  HH^\T\equiv nI_n \pmod M .
+\]
+We write $\MH_M(n)$ for the assertion that such a matrix exists. We say $H$ is
+\emph{two-sided} if in addition $H^\T H\equiv nI_n\pmod M$, and write
+$\MHtwo_M(n)$ for the existence of a two-sided one.
+\end{definition}
+
+An ordinary Hadamard matrix, with $HH^\T=nI$ exactly, is $M$-modular for
+every $M$. For exact matrices the column condition is automatic, but in the
+cases of interest $n$ is not a unit modulo $M$, so $H^\T H\equiv nI$ cannot be
+deduced from $HH^\T\equiv nI$ by inverting $H$ modulo $M$. Indeed the
+implication can fail: Proposition~\ref{prop:counterexample} gives a
+$256$-modular matrix of order $256$ that is not two-sided.
+
+\subsection{Main results}
+
+\begin{theorem}[computer-assisted]\label{thm:main}
+For every integer $L\ge1$, $\MH_{256}(4L)$ holds.
+\end{theorem}
+
+The proof has two halves. The finite ledger theorem
+(Theorem~\ref{thm:ledger}) reduces Theorem~\ref{thm:main} to $1003$ base
+orders and is proved entirely in the text. The finite certificate theorem
+(Theorem~\ref{thm:certificates}) settles these base orders by exact finite
+computations, which are specified in Section~\ref{sec:certificates} and supplied
+with the paper. Since $\MH_M(n)$ implies $\MH_{M'}(n)$ whenever $M'\mid M$,
+Theorem~\ref{thm:main} also gives the corresponding statements for the moduli
+$2,4,\dots,128$.
+
+The composition lemma at the heart of the reduction transports the column
+condition as well (Theorem~\ref{thm:two-sided-composition}). This leads to the
+following strengthening, at the cost of one further finite obligation, which is
+stated and discharged in Section~\ref{sec:certificates}.
+
+\begin{theorem}[two-sided strengthening]\label{thm:two-sided}
+$\MHtwo_{256}(4L)$ holds for every $L\ge1$.
+\end{theorem}
+
+Its proof combines Theorem~\ref{thm:ledger} with the two-sided composition
+lemma and Obligation~\ref{obl:two-sided}, which asks that each of the $151$
+modular base certificates yield a two-sided matrix; exact column checks
+discharge it (Section~\ref{subsec:status}).
+
+\subsection{Background}
+Modular Hadamard matrices were introduced by Marrero and
+Butson~\cite{MB2,MB}; see also~\cite{Horadam} for the general theory of
+Hadamard matrices. The \emph{$m$-modular Hadamard conjecture} asserts
+$\MH_m(4L)$ for all $L$. By the remark above, the Hadamard conjecture is
+equivalent to the $m$-modular Hadamard conjecture holding for infinitely many
+$m$. The $m$-modular conjecture is known for $m=12$~\cite{MB2,MB}, for
+$m=5$~\cite{LS} and for $m=32$~\cite{EK}, and hence for the divisors of these
+moduli. Eliahou and Kervaire settled $m=32$ using modular Golay quadruples in
+the Goethals--Seidel array; their survey~\cite{EKsurvey} gives an overview of
+the subject. Kuperberg~\cite{Kuperberg} settled $m=7$ and $m=11$ at all but
+finitely many orders. More recently Eliahou constructed a $64$-modular Hadamard
+matrix of order $668$~\cite{Eli25} and settled $m=64$ in two residue classes of
+orders~\cite{Eli26}; according to~\cite{EKLO} he has announced the case $m=64$
+at all orders. Tseng deposited $128$- and $500$-modular matrices of order
+$668$~\cite{Tseng}. The survey~\cite{EKLO} lists the case $m=128$ at all orders
+as open (Problem~10 there). Theorem~\ref{thm:main} answers this problem, and
+the corresponding question for $m=256$. It is not the only answer; see
+Section~\ref{subsec:concurrent}.
+
+The classical constructions underlying the base cases are due to
+Sylvester~\cite{Sylvester}, Paley~\cite{Paley}, Williamson~\cite{Williamson},
+Goethals and Seidel~\cite{GS67,GS70}, Cooper and Wallis~\cite{CW},
+Turyn~\cite{Turyn} and Miyamoto~\cite{Miyamoto}. Sequences on finite fields
+defined by quadratic characters, cyclotomic classes and masks, and products of
+such sequences, are likewise classical~\cite{Storer,SY92,SY20}. The
+composition lemma, the residue reduction and the inflation lemma are elementary,
+and we do not claim that they are new; we give complete proofs because the
+argument depends on their precise form.
+
+Finally, twelve orders below $2000$ were settled as ordinary Hadamard matrices
+only in August 2026~\cite{AVR,EKLO}; constructions of the same twelve orders
+also appear in~\cite{HNW}. Several other inputs of our base cases
+were first published in 2026. In Section~\ref{sec:independent} we give
+replacement certificates showing that, apart from the order $668$ and subject
+to a provenance audit of the remaining inputs, the theorem does not depend on
+any input first published in 2026 (Definition~\ref{def:dated}). For the order $668$ we use the matrix
+of~\cite{AVR}.
+
+\subsection{Concurrent work}\label{subsec:concurrent}
+Three related announcements appeared in late November 2026, while this paper
+was being completed. Our results were obtained independently of all three, and
+we do not claim priority over any of them.
+\begin{itemize}
+\item Kline~\cite{Kline} proves, among other results, that $m$-modular Hadamard
+  matrices exist at all sufficiently large orders divisible by four when $m$ is
+  a power of two. This gives Theorem~\ref{thm:main} for all but finitely many
+  orders. His explicit bounds are large: for $m=128$ and $n\equiv124\pmod{128}$
+  they start at $n=18{,}515{,}068$.
+\item Marosi~\cite{Marosi} gives a Lean proof that $128$-modular Hadamard
+  matrices exist at every order divisible by four. It uses a composition along
+  a skew conference matrix, similar in spirit to our Lemma~\ref{lem:core}, and
+  64 base orders. According to its source, every finite check is evaluated by
+  the Lean kernel, without compiled code; we have not built it ourselves. For
+  modulus $256$ that development gives, by doubling, the orders divisible
+  by~$8$.
+\item Li~\cite{Li} announced computer-assisted proofs that $128$- and
+  $256$-modular Hadamard matrices exist at every order divisible by four. This is
+  the statement of Theorem~\ref{thm:main}. The deposited proof and
+  verification files are under restricted access, and we have not been able to
+  examine them.
+\end{itemize}
+Problem~10 has therefore been answered several times over, independently.
+What this paper adds to it is a proof at modulus $256$ whose reduction is
+proved in full in the text, whose data are public, and whose whole argument is
+checked in Lean. The parts of this paper that
+we believe go beyond the concurrent work are the two-sided
+Theorem~\ref{thm:two-sided} and the replacement of inputs first published in
+2026 (Section~\ref{sec:independent}). None of our proofs relies on the results
+of this subsection, or on the modular results cited in the previous one. We
+last searched the literature on 1~December~2026. The search covered arXiv, Zenodo and GitHub, the
+survey~\cite{EKLO} and the works it cites, and was not exhaustive.
+
+\subsection{Organization}
+Section~\ref{sec:gcd} introduces the gcd invariant, which turns every
+modularity question into a divisibility statement. Section~\ref{sec:core} proves
+the composition lemma and its two-sided version, and
+Section~\ref{sec:reduction} uses it to reduce Theorem~\ref{thm:main} to
+finitely many orders. Section~\ref{sec:inflation} proves the general inflation
+lemma and works out two representative families, illustrated by the orders
+$2876$ and $5884$. Section~\ref{sec:certificates} defines certificates, proves
+that the checks are sound, and records how the base set is covered.
+Section~\ref{sec:independent} replaces $32$ of the $33$ base certificates that
+used inputs first published in 2026, Section~\ref{sec:lean} describes the Lean formalization, and
+Section~\ref{sec:discussion} discusses the scope and limits of the result. The
+appendices contain the $32$-row ledger (Appendix~\ref{app:ledger}), the
+identities behind the remaining construction families
+(Appendix~\ref{app:families}), and a description of the supplementary material
+(Appendix~\ref{app:supplement}).
+
+\subsection{Conventions}
+We write $J_{u,v}$ for the $u\times v$ all-ones matrix, $J_u=J_{u,u}$, and
+$\one_p$ for the all-ones column of length $p$. For $d\in\{1,2\}$ let
+\[
+  A_1=(1),\qquad A_2=\begin{pmatrix}1&1\\1&-1\end{pmatrix}.
+\]
+Both are symmetric, and $A_d^2=dI_d$. A \emph{signed permutation matrix} is a
+square matrix with entries in $\{0,\pm1\}$ and exactly one nonzero entry in each
+row and each column. We never divide by a nonunit modulo $M$: every division in
+the text is an exact division of integers.
+
+% ===========================================================================
+\section{The gcd invariant}\label{sec:gcd}
+
+It is convenient to record, for a binary matrix, the largest modulus for which it
+is modular. This single integer decides all moduli at once, and it behaves well
+under the operations used later.
+
+\begin{definition}\label{def:gcd}
+For a binary matrix $H$ of order $n$ put
+\[
+  \gr(H)=\gcd\{(HH^\T)_{ij}: i\neq j\},\qquad \gc(H)=\gr(H^\T),
+\]
+with the convention $\gcd(\emptyset)=\gcd(0,\dots,0)=0$.
+\end{definition}
+
+\begin{lemma}\label{lem:gcd-criterion}
+A binary $H$ of order $n$ is $M$-modular if and only if $M\mid\gr(H)$. It is
+two-sided if and only if $M\mid\gcd(\gr(H),\gc(H))$. It is an ordinary
+Hadamard matrix if and only if $\gr(H)=0$, and then also $\gc(H)=0$.
+\end{lemma}
+
+\begin{proof}
+Every entry of $H$ squares to $1$, so the diagonal entries of $HH^\T$ and
+$H^\T H$ are equal to $n$. Hence $HH^\T\equiv nI\pmod M$ holds exactly when $M$
+divides every off-diagonal entry of $HH^\T$, that is, when $M\mid\gr(H)$; the
+same argument applies to columns. If $\gr(H)=0$, then $HH^\T=nI$, so $H$ is
+invertible over $\mathbb Q$ with $H^{-1}=n^{-1}H^\T$. It follows that
+$H^\T H=nI$ and $\gc(H)=0$.
+\end{proof}
+
+\begin{lemma}[equivalence]\label{lem:equivalence}
+Let $P,Q$ be signed permutation matrices of order $n$. Then
+$\gr(PHQ)=\gr(H)$ and $\gc(PHQ)=\gc(H)$. In particular, being $M$-modular
+or two-sided $M$-modular is preserved by signed row and column permutations.
+\end{lemma}
+
+\begin{proof}
+Since $QQ^\T=I$, we have $(PHQ)(PHQ)^\T=P(HH^\T)P^\T$. Conjugation by a
+signed permutation matrix permutes the off-diagonal positions among themselves
+and changes the signs of some entries, neither of which affects the gcd. For
+columns, apply the same reasoning to $(PHQ)^\T=Q^\T H^\T P^\T$.
+\end{proof}
+
+\begin{lemma}[tensor products]\label{lem:tensor}
+Let $H_1,H_2$ be binary of orders $n_1,n_2$, and let $g_k=\gr(H_k)$. Then
+\[
+  \gr(H_1\otimes H_2)=\gcd(n_2g_1,\ n_1g_2,\ g_1g_2),
+\]
+and similarly for $\gc$. In particular, if $S$ is an ordinary Hadamard matrix of
+order $m$, then $\gr(H\otimes S)=m\,\gr(H)$ and $\gc(H\otimes S)=m\,\gc(H)$.
+\end{lemma}
+
+\begin{proof}
+We have $(H_1\otimes H_2)(H_1\otimes H_2)^\T=(H_1H_1^\T)\otimes(H_2H_2^\T)$,
+whose entry in position $((i,k),(j,l))$ is $(H_1H_1^\T)_{ij}(H_2H_2^\T)_{kl}$.
+An off-diagonal position falls into one of three kinds: $i=j$ and $k\neq l$,
+giving $n_1(H_2H_2^\T)_{kl}$; $i\ne j$ and $k=l$, giving
+$(H_1H_1^\T)_{ij}n_2$; or $i\neq j$ and $k\neq l$, giving a product of two
+off-diagonal entries. Taking the gcd over all three kinds yields the stated
+formula, which reduces to $n_2g_1$ when $g_2=0$. Columns are handled in the
+same way.
+\end{proof}
+
+\begin{proposition}[row does not imply column]\label{prop:counterexample}
+Let $H$ be the binary matrix of order $256$ whose first $255$ rows are all $+1$
+and whose last row is $(+1,\dots,+1,-1,\dots,-1)$, with $128$ entries of each
+sign. Then $\gr(H)=256$ and $\gc(H)=2$. Thus $H$ is $256$-modular but not
+two-sided $256$-modular, so a witness for $\MH_{256}$ need not be a witness for
+$\MHtwo_{256}$.
+\end{proposition}
+
+\begin{proof}
+Two all-ones rows have inner product $256$, and an all-ones row has inner
+product $128-128=0$ with the last row. So every off-diagonal entry of $HH^\T$
+is $0$ or $256$, and both values occur. On the other hand, a column from the
+first half is the all-ones vector, while a column from the second half has $255$
+entries $+1$ and a single entry $-1$. Two columns from the same half therefore
+have inner product $256$, and two columns from different halves have inner
+product $254$. Hence $\gc(H)=\gcd(256,254)=2$.
+\end{proof}
+
+\begin{remark}
+The order $256=4\cdot64$ of Proposition~\ref{prop:counterexample} lies in the
+range of Theorem~\ref{thm:main}, but it is divisible by the modulus. We leave
+open whether row-modularity can fail to imply column-modularity when
+$n\equiv4\pmod 8$; the two-sided results below do not depend on the answer.
+\end{remark}
+
+% ===========================================================================
+\section{Core composition and transposition}\label{sec:core}
+
+This section contains the construction that drives the whole reduction. Given
+$b$ modular matrices whose leading $d\times d$ corners have been normalized, we
+delete the corners and glue the remaining blocks together, using a skew
+signed-permutation matrix to decide how the pieces are coupled. The output is
+again modular, of the predicted order, and the same construction applied to the
+transposes shows that it also preserves the column condition.
+
+\subsection{Normalization}
+
+\begin{lemma}[corner normalization]\label{lem:normalize}
+Let $M\ge1$ and $n\ge2$ with $n\not\equiv0\pmod M$. Let $H$ be an $M$-modular
+matrix of order $n$. Then there are signed permutation matrices $P,Q$ such that
+the leading $2\times2$ block of $PHQ$ equals $A_2$. In particular, its leading
+$1\times1$ block equals $A_1$. If $H$ is two-sided, so is $PHQ$.
+\end{lemma}
+
+\begin{proof}
+Multiplying each column by the sign of its entry in row $1$ makes row $1$ all
+$+1$. Multiplying each row $i\ge2$ by the sign of its entry in column $1$ then
+makes column $1$ all $+1$ without changing row $1$. Row $2$ now begins with
+$+1$. It cannot be the all-ones row, for then its inner product with row $1$
+would be $n\not\equiv0\pmod M$, contradicting modularity. Hence row $2$ has an
+entry $-1$ in some column $c\geq2$, and swapping columns $2$ and $c$ produces
+the leading block $A_2$. All of these operations are signed permutations, so
+Lemma~\ref{lem:equivalence} applies.
+\end{proof}
+
+\subsection{Couplings}
+
+\begin{definition}\label{def:coupling}
+Let $b\ge2$ and $d\in\{1,2\}$. A \emph{$(b,d)$-coupling} is an integer matrix
+$P$ of order $bd$, partitioned into $d\times d$ blocks $P_{ij}$
+($1\le i,j\le b$), such that:
+\begin{enumerate}
+\item[(C1)] $P_{ii}=0$, and $P_{ij}$ is a signed permutation matrix for $i\ne j$;
+\item[(C2)] $P^\T=-P$, that is, $P_{ji}=-P_{ij}^\T$ for all $i,j$;
+\item[(C3)] $PP^\T=(b-1)I_{bd}$ exactly.
+\end{enumerate}
+\end{definition}
+
+\begin{lemma}[two classical sources]\label{lem:coupling-sources}
+\begin{enumerate}
+\item If $S$ is a skew Hadamard matrix of order $b$ ($SS^\T=bI$ and
+  $S+S^\T=2I$), then $P=S-I$ is a $(b,1)$-coupling.
+\item If $C$ is a symmetric conference matrix of order $b$ ($C^\T=C$, zero
+  diagonal, off-diagonal entries $\pm1$, $CC^\T=(b-1)I$), then
+  $P=C\otimes \Omega$ with $\Omega=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$
+  is a $(b,2)$-coupling.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) Since $S+S^\T=2I$, the diagonal of $S$ is $1$, so $P$ has zero diagonal
+and off-diagonal entries $\pm1$; this is (C1). Next, $P^\T=S^\T-I=(2I-S)-I=-P$,
+and finally $PP^\T=SS^\T-S-S^\T+I=bI-2I+I=(b-1)I$.
+
+(2) Here $P_{ij}=C_{ij}\Omega$, which is $0$ for $i=j$ and a signed permutation
+matrix otherwise. As $\Omega^\T=-\Omega$, we get
+$P^\T=C^\T\otimes\Omega^\T=-C\otimes\Omega=-P$, and as $\Omega\Omega^\T=I_2$,
+we get $PP^\T=CC^\T\otimes I_2=(b-1)I_{2b}$.
+\end{proof}
+
+Paley's constructions~\cite{Paley} provide a skew Hadamard matrix of order
+$q+1$ for every prime power $q\equiv3\pmod4$, and a symmetric conference matrix
+of order $q+1$ for every prime power $q\equiv1\pmod4$. The couplings used in
+this paper are listed in Appendix~\ref{app:ledger}; each of them is also
+supplied explicitly and checked against (C1)--(C3) in exact integer arithmetic
+(Section~\ref{sec:certificates}).
+
+\subsection{The composition lemma}
+
+\begin{lemma}[signed coordinate rows]\label{lem:signed-rows}
+Let $d\in\{1,2\}$ and $c\in\{\pm1\}^{1\times d}$. Then $e=cA_d/d$ is a signed
+standard basis row vector, and $c=eA_d$.
+\end{lemma}
+
+\begin{proof}
+For $d=1$ we simply have $e=c$. For $d=2$ and $c=(x,y)$ we get
+$cA_2/2=((x+y)/2,(x-y)/2)$, and since $x,y\in\{\pm1\}$, exactly one of the two
+coordinates is $0$ and the other is $\pm1$. In both cases $eA_d=cA_d^2/d=c$.
+\end{proof}
+
+\begin{lemma}[core composition]\label{lem:core}
+Let $M\ge1$, $d\in\{1,2\}$, $b\ge2$, and let $P$ be a $(b,d)$-coupling. For
+$i=1,\dots,b$ let $H_i$ be an $M$-modular matrix of order $n_i=d+q_i$, $q_i\ge1$,
+whose leading $d\times d$ block is $A_d$:
+\[
+  H_i=\begin{pmatrix}A_d&B_i\\ C_i&D_i\end{pmatrix}.
+\]
+Put $N=\sum_iq_i$ and assume $n_i\equiv N\pmod M$ for all $i$. Let
+$E_i=C_iA_d/d$. Define the $N\times N$ block matrix $H=(H_{[ij]})$, with
+blocks of size $q_i\times q_j$, by
+\[
+  H_{[ii]}=D_i,\qquad H_{[ij]}=E_iP_{ij}B_j\quad(i\ne j).
+\]
+Then $H$ is binary and $HH^\T\equiv NI_N\pmod M$.
+\end{lemma}
+
+\begin{proof}
+\emph{Integrality and alphabet.} Applying Lemma~\ref{lem:signed-rows} to each
+row of $C_i$ shows that $E_i$ is an integer matrix whose rows are signed
+standard basis vectors, and that $C_i=E_iA_d$. For $i\ne j$, each row of
+$E_iP_{ij}$ is again a signed standard basis vector, because $P_{ij}$ is a
+signed permutation matrix. Consequently each row of $E_iP_{ij}B_j$ is $\pm$ a
+row of $B_j$. Since the diagonal blocks $D_i$ are binary by hypothesis, $H$ is
+binary.
+
+\emph{Block form of the hypothesis.} Because $A_d$ is symmetric and
+$A_dA_d^\T=dI_d$, the congruence $H_iH_i^\T\equiv n_iI$ splits into three
+blocks:
+\begin{align}
+A_dA_d^\T+B_iB_i^\T\equiv n_iI_d\quad&\Longrightarrow\quad B_iB_i^\T\equiv q_iI_d,\label{eq:BB}\\
+C_iA_d^\T+D_iB_i^\T\equiv0\quad&\Longrightarrow\quad D_iB_i^\T\equiv-E_iA_dA_d=-dE_i,\label{eq:DB}\\
+C_iC_i^\T+D_iD_i^\T\equiv n_iI_{q_i}\quad&\Longrightarrow\quad D_iD_i^\T\equiv n_iI-dE_iE_i^\T.\label{eq:DD}
+\end{align}
+In~\eqref{eq:DD} we used $C_iC_i^\T=E_iA_dA_d^\T E_i^\T=dE_iE_i^\T$.
+
+\emph{Diagonal Gram blocks.} Because $P_{ik}P_{ik}^\T=I_d$ for $k\ne i$,
+\begin{align*}
+(HH^\T)_{[ii]}&=D_iD_i^\T+\sum_{k\ne i}E_iP_{ik}(B_kB_k^\T)P_{ik}^\T E_i^\T
+\equiv n_iI-dE_iE_i^\T+\sum_{k\ne i}q_kE_iE_i^\T\\
+&=n_iI+(N-q_i-d)E_iE_i^\T=n_iI+(N-n_i)E_iE_i^\T\equiv NI_{q_i},
+\end{align*}
+since $n_i\equiv N\pmod M$ by hypothesis.
+
+\emph{Off-diagonal Gram blocks.} Now let $i\ne j$. The summand $k=i$ is
+$D_i(E_jP_{ji}B_i)^\T=(D_iB_i^\T)P_{ji}^\T E_j^\T\equiv-dE_iP_{ji}^\T E_j^\T$
+by~\eqref{eq:DB}. The summand $k=j$ is
+$E_iP_{ij}(B_jD_j^\T)=E_iP_{ij}(D_jB_j^\T)^\T\equiv-dE_iP_{ij}E_j^\T$. Each
+summand $k\notin\{i,j\}$ is $E_iP_{ik}(B_kB_k^\T)P_{jk}^\T E_j^\T\equiv
+q_kE_iP_{ik}P_{jk}^\T E_j^\T$ by~\eqref{eq:BB}. Hence
+\[
+(HH^\T)_{[ij]}\equiv E_i\Bigl[-d\bigl(P_{ij}+P_{ji}^\T\bigr)+\sum_{k\ne i,j}q_kP_{ik}P_{jk}^\T\Bigr]E_j^\T .
+\]
+By (C2), $P_{ji}^\T=-P_{ij}$, so the first term vanishes. For the sum we use
+$q_k=n_k-d\equiv N-d$:
+\[
+\sum_{k\ne i,j}q_kP_{ik}P_{jk}^\T\equiv(N-d)\sum_{k\ne i,j}P_{ik}P_{jk}^\T
+=(N-d)\sum_{k}P_{ik}P_{jk}^\T=(N-d)(PP^\T)_{[ij]}=0 .
+\]
+Here we could add the terms $k=i$ and $k=j$ because $P_{ii}=P_{jj}=0$, and
+$(PP^\T)_{[ij]}=0$ for $i\ne j$ by (C3). Thus $(HH^\T)_{[ij]}\equiv0$.
+\end{proof}
+
+\begin{remark}
+The proof uses neither the parity of $M$ nor any invertibility modulo $M$; it
+needs only the integer identities $A_d^2=dI$ and $C_i=E_iA_d$ together with the
+hypotheses modulo $M$.
+\end{remark}
+
+\subsection{Transposition and the two-sided lemma}
+
+\begin{lemma}[transformed coupling]\label{lem:Q}
+Let $P$ be a $(b,d)$-coupling. Define $\widetilde P$ blockwise by
+\[
+  \widetilde P_{ij}=A_dP_{ji}^\T A_d/d .
+\]
+Then $\widetilde P$ is an integer $(b,d)$-coupling. Equivalently, $\widetilde P=UP^\T U/d$ with
+$U=I_b\otimes A_d$.
+\end{lemma}
+
+\begin{proof}
+For $d=1$ we have $\widetilde P_{ij}=P_{ji}^\T$, that is, $\widetilde P=P^\T$, and (C1)--(C3) are
+immediate. So let $d=2$. The map $\varphi(X)=A_2XA_2/2$ satisfies
+$\varphi(X)\varphi(Y)=A_2XA_2^2YA_2/4=\varphi(XY)$ and $\varphi(I)=I$. Write
+$Z=\diag(1,-1)$ and $X_0=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$.
+A direct computation gives $\varphi(Z)=X_0$ and $\varphi(X_0)=Z$. As $\varphi$
+is multiplicative and commutes with negation, the eight signed $2\times2$
+permutation matrices are mapped as follows:
+\[
+\begin{array}{c|cccccccc}
+X&\pm I&\pm Z&\pm X_0&\pm X_0Z\\\hline
+\varphi(X)&\pm I&\pm X_0&\pm Z&\mp X_0Z
+\end{array}
+\]
+where $\varphi(X_0Z)=ZX_0=-X_0Z$. Thus $\varphi$ maps signed permutation
+matrices to integer signed permutation matrices, and $\varphi(0)=0$. Since
+$\widetilde P_{ij}=\varphi(P_{ji}^\T)$, condition (C1) holds for $\widetilde P$.
+
+Block $(i,j)$ of $UP^\T U$ is $A_d(P^\T)_{[ij]}A_d=A_dP_{ji}^\T A_d$, so
+$\widetilde P=UP^\T U/d$. Since $U$ is symmetric, $\widetilde P^\T=UPU/d=-UP^\T U/d=-\widetilde P$, which is
+(C2). For (C3), observe that (C2) gives $P^\T P=(-P)P=P(-P)=PP^\T$, hence
+$P^\T P=(b-1)I$. Using $U^2=I_b\otimes A_d^2=dI$, we obtain
+\[
+\widetilde P\widetilde P^\T=\frac{1}{d^2}UP^\T U\,UPU=\frac{1}{d}UP^\T PU=\frac{b-1}{d}U^2=(b-1)I.
+\]
+All of these identities hold over $\Z$, since $\widetilde P$ is integral.
+\end{proof}
+
+\begin{theorem}[two-sided composition]\label{thm:two-sided-composition}
+In Lemma~\ref{lem:core}, assume further that each $H_i$ is two-sided. Then
+$H^\T H\equiv NI_N\pmod M$, so $H$ is two-sided.
+\end{theorem}
+
+\begin{proof}
+The idea is to run the composition on the transposed inputs
+\[
+  H_i^\T=\begin{pmatrix}A_d&C_i^\T\\ B_i^\T&D_i^\T\end{pmatrix}
+\]
+and to check that, with the right coupling, the output is exactly $H^\T$. Each
+$H_i^\T$ has leading block $A_d^\T=A_d$ and order $n_i\equiv N$, and it is
+$M$-modular because $H_i^\T(H_i^\T)^\T=H_i^\T H_i\equiv n_iI$. In the notation
+of Lemma~\ref{lem:core} its blocks are $B_i'=C_i^\T$, $C_i'=B_i^\T$,
+$D_i'=D_i^\T$ and $E_i'=B_i^\T A_d/d$. We apply Lemma~\ref{lem:core} to these
+inputs with the coupling $\widetilde P$ of Lemma~\ref{lem:Q}. The resulting matrix $H'$
+has diagonal blocks $D_i^\T=(H^\T)_{[ii]}$, and for $i\ne j$, using $A_d^2=dI$
+and $A_d^\T=A_d$,
+\begin{align*}
+H'_{[ij]}&=E_i'\widetilde P_{ij}B_j'=\frac{B_i^\T A_d}{d}\cdot\frac{A_dP_{ji}^\T A_d}{d}\cdot C_j^\T
+=\frac{1}{d}B_i^\T P_{ji}^\T A_dC_j^\T\\
+&=B_i^\T P_{ji}^\T\Bigl(\frac{C_jA_d}{d}\Bigr)^{\!\T}
+=(E_jP_{ji}B_i)^\T=(H_{[ji]})^\T .
+\end{align*}
+Hence $H'=H^\T$ exactly over $\Z$, and Lemma~\ref{lem:core} gives
+$H^\T(H^\T)^\T=H^\T H\equiv NI\pmod M$.
+\end{proof}
+
+\begin{remark}
+Since Lemma~\ref{lem:normalize} preserves two-sidedness, normalizing the inputs
+is compatible with Theorem~\ref{thm:two-sided-composition}. Note also that the
+theorem requires no new data, as $\widetilde P$ is computed from $P$.
+\end{remark}
+
+% ===========================================================================
+\section{Finite-to-infinite residue reduction}\label{sec:reduction}
+
+Orders divisible by $8$ come from orders $\equiv4\pmod8$ by Sylvester doubling,
+so the real work concerns the $32$ residue classes of odd multiples of four
+modulo $256$. For each class we fix one application of the composition lemma
+that raises the order by a fixed multiple of $256$; induction then reduces the
+whole class to finitely many base orders.
+
+\subsection{Ledger conditions}
+Let $\mathcal A=\{a: 0<a<256,\ a\equiv4\pmod8\}=\{4,12,\dots,252\}$, a set of
+$32$ residues.
+
+\begin{definition}[ledger row]\label{def:row}
+A \emph{ledger row} for $a\in\mathcal A$ is a tuple $(a,b,d,P)$ with
+$d\in\{1,2\}$, $b\ge2$, $P$ a $(b,d)$-coupling, and such that
+\[
+T:=b(a-d)\ \text{satisfies}\ T\equiv a\pmod{256}\ \text{and}\ T>a .
+\]
+Its \emph{height} is $h=(T-a)/256\in\Z_{>0}$, and its \emph{base set} is
+$\cB_a=\{a+256j:0\le j<h\}$.
+\end{definition}
+
+\begin{lemma}[solving the row congruence]\label{lem:congruence}
+Let $a\in\mathcal A$. For $d=1$, the condition $b(a-1)\equiv a\pmod{256}$
+holds exactly when $b\equiv a(a-1)^{-1}\pmod{256}$. For $d=2$, the condition
+$b(a-2)\equiv a\pmod{256}$ holds exactly when
+$b\equiv(a/2)(a/2-1)^{-1}\pmod{128}$. Both inverses exist.
+\end{lemma}
+
+\begin{proof}
+For $d=1$, note that $a-1$ is odd and hence a unit modulo $256$. For $d=2$
+write $a=2a'$ with $a'\equiv2\pmod4$. Then $b(a-2)-a=2\,(b(a'-1)-a')$, so the
+condition becomes $b(a'-1)\equiv a'\pmod{128}$, and again $a'-1$ is odd.
+\end{proof}
+
+\subsection{Residue induction}
+
+\begin{lemma}[residue induction]\label{lem:induction}
+Let $(a,b,d,P)$ be a ledger row of height $h$. If $\MH_{256}(n)$ holds for every
+$n\in\cB_a$, then $\MH_{256}(n)$ holds for every $n>0$ with $n\equiv
+a\pmod{256}$. The same holds with $\MHtwo_{256}$ in place of $\MH_{256}$.
+\end{lemma}
+
+\begin{proof}
+Write $n=a+256j$ with $j\ge0$; we argue by strong induction on $j$. If $j<h$,
+then $n\in\cB_a$ and there is nothing to prove. Otherwise $j\ge h$, and we put
+$n'=a+256(j-h)=n-(T-a)$. Then $0<n'<n$ and $n'\equiv a$, so by induction there
+is a witness $H'$ of order $n'$. Since $a\in\cB_a$, there is also a witness
+$H_a$ of order $a$. Neither $n'$ nor $a$ is divisible by $256$, so by
+Lemma~\ref{lem:normalize} we may assume that both have leading block $A_d$. We
+now apply Lemma~\ref{lem:core} with inputs $H_1=H'$ and $H_2=\dots=H_b=H_a$.
+The core sizes are $q_1=n'-d$ and $q_k=a-d$ for $k\ge2$, so
+\[
+N=(n'-d)+(b-1)(a-d)=n'-d+T-(a-d)=n'+T-a=n .
+\]
+Every input order is $\equiv a\equiv n\pmod{256}$, so the lemma produces a
+witness of order $n$. The two-sided version follows in the same way from
+Theorem~\ref{thm:two-sided-composition} and the two-sided clause of
+Lemma~\ref{lem:normalize}.
+\end{proof}
+
+\subsection{The ledger}
+
+\begin{proposition}[ledger]\label{prop:ledger}
+For each $a\in\mathcal A$ there is a ledger row $(a,b_a,d_a,P_a)$ with the
+parameters of Table~\ref{tab:ledger} in Appendix~\ref{app:ledger}. Thirteen
+rows have $d=1$ and nineteen have $d=2$. The base set
+\[
+\cB=\bigcup_{a\in\mathcal A}\cB_a
+\]
+is a disjoint union, $|\cB|=\sum_ah_a=1003$, $\min\cB=4$ and $\max\cB=45804$.
+\end{proposition}
+
+\begin{proof}
+In each row of Table~\ref{tab:ledger}, $b$ is the residue given by
+Lemma~\ref{lem:congruence} for the listed $d$, $T=b(a-d)$, and $h=(T-a)/256$
+is a positive integer; these are $32$ integer identities that can be checked
+directly. The sets $\cB_a$ are disjoint, since their elements lie in distinct
+residue classes modulo $256$. The heights sum to $1003$, and the largest element
+is $236+256\cdot178=45804$.
+
+It remains to describe the couplings (see Table~\ref{tab:ledger}).
+\begin{itemize}
+\item $d=1$, $b\in\{4,12,20,28,44,60,84\}$: here $b-1$ is a prime power
+  $\equiv3\pmod 4$, so Paley's skew Hadamard matrix and
+  Lemma~\ref{lem:coupling-sources}(1) apply.
+\item $d=1$, $b\in\{52,76,116,124,172,196\}$: skew Hadamard matrices of these
+  orders are classical~\cite{SY92,CK}; we use explicit ones, supplied as data
+  and checked exactly.
+\item $d=2$, $b\in\{6,10,14,26,42,62,90,98,110,114,122\}$: here $b-1$ is a prime
+  power $\equiv1\pmod4$, so Paley's symmetric conference matrix and
+  Lemma~\ref{lem:coupling-sources}(2) apply.
+\item $d=2$, $b\in\{18,22,30,34,38,46,54,78\}$: we use eight explicit
+  $(b,2)$-couplings, supplied as data and checked against (C1)--(C3). They were
+  derived from Goethals--Seidel arrays of four $\pm1$ words of length $b/2$ with
+  vanishing combined periodic autocorrelation, but the proof uses no property
+  of this derivation.
+\end{itemize}
+In every case the coupling is an explicit integer matrix of order at most
+$244$, so (C1)--(C3) are finite exact identities.
+\end{proof}
+
+\begin{remark}[choice of rows]
+The row for a given residue is not unique: $b$ may be changed by multiples of
+$256$ (for $d=1$) or of $128$ (for $d=2$), provided a coupling of the new size
+exists. For each $a$, the table uses the smaller threshold $T$ among the values
+of $d$ for which we constructed a coupling. For $a=4$ the choice $d=2$ would
+give $b=2$ and $T=a$, which is degenerate. For $a=180$ and $a=236$, a smaller
+$T$ would be available with $d=2$ if $(106,2)$- and $(94,2)$-couplings were
+known. Minimality plays no role in the proof.
+\end{remark}
+
+\subsection{The finite ledger theorem}
+
+\begin{theorem}[finite ledger theorem]\label{thm:ledger}
+Suppose $\MH_{256}(n)$ holds for every $n\in\cB$. Then $\MH_{256}(4L)$ holds for
+every $L\ge1$. If $\MHtwo_{256}(n)$ holds for every $n\in\cB$, then
+$\MHtwo_{256}(4L)$ holds for every $L\ge1$.
+\end{theorem}
+
+\begin{proof}
+Write $L=2^ku$ with $u$ odd and $k\ge0$, and let $n_0=4u$. Then
+$n_0\equiv4\pmod8$, so $a=n_0\bmod256$ lies in $\mathcal A$. The hypothesis on
+$\cB$, Proposition~\ref{prop:ledger} and Lemma~\ref{lem:induction} together
+provide a matrix $H_0$ of order $n_0$ with $256\mid\gr(H_0)$. Let
+$S_k=A_2^{\otimes k}$ (with $S_0=(1)$), an ordinary Hadamard matrix of order
+$2^k$. By Lemma~\ref{lem:tensor}, $H=H_0\otimes S_k$ is binary of order $4L$
+with $\gr(H)=2^k\gr(H_0)$, which is divisible by $256$. For the two-sided
+statement we use instead the two-sided clause of Lemma~\ref{lem:induction} and
+the column part of Lemma~\ref{lem:tensor}.
+\end{proof}
+
+\begin{remark}[dependencies]
+The proof uses only Lemmas~\ref{lem:equivalence}, \ref{lem:tensor},
+\ref{lem:normalize}, \ref{lem:core} and~\ref{lem:induction},
+Theorem~\ref{thm:two-sided-composition} (for the second statement), and
+Proposition~\ref{prop:ledger}. The only finite data involved are the $32$ rows
+of Table~\ref{tab:ledger} and their couplings. In particular, the reduction uses
+no existence result for Hadamard matrices beyond the hypothesis on $\cB$, no
+result modulo $128$, and no exact orthogonality of the matrices produced by the
+induction.
+\end{remark}
+
+% ===========================================================================
+\section{General inflation and representative families}\label{sec:inflation}
+
+Most base orders are covered by classical Hadamard matrices. The remaining ones
+are obtained by \emph{inflation}: starting from a known matrix of order $s$, we
+replace a $t\times t$ corner by a much larger patch of order $tp$ and copy the
+adjacent rows and columns $p$ times. The order grows by $t(p-1)$, and when
+$p\equiv1\pmod{128}$ and $t$ is even, the order modulo $256$ is unchanged.
+
+\subsection{The inflation lemma}
+Let $\Lambda$ be $\Z$ or $\Z[i]$, and let $X^*$ denote the transpose or the
+conjugate transpose, respectively. Congruence modulo $m$ in $\Z[i]$ means
+congruence of both real and imaginary parts.
+
+\begin{lemma}[general inflation]\label{lem:inflation}
+Let $H=\left(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\right)$ be a
+$\Lambda$-matrix of order $s$ with $HH^*\equiv\lambda I_s\pmod m$, where $A$ is
+$t\times t$. Let $p\ge1$, $R=I_t\otimes\one_p$ (of size $tp\times t$), and let
+$K$ be a $\Lambda$-matrix of order $tp$. Put $s'=s+t(p-1)$ and
+\[
+H'=\begin{pmatrix}K&RB\\ CR^\T&D\end{pmatrix}.
+\]
+Suppose that, modulo $m$,
+\begin{align}
+KK^*&\equiv\lambda I_{tp}+R(AA^*-\lambda I_t)R^\T,\tag{I1}\label{eq:I1}\\
+(KR-RA)C^*&\equiv0,\tag{I2}\label{eq:I2}\\
+(p-1)CC^*&\equiv0.\tag{I3}\label{eq:I3}
+\end{align}
+Then $H'H'^*\equiv\lambda I_{s'}\pmod m$.
+\end{lemma}
+
+\begin{proof}
+The hypothesis on $H$ gives $AA^*+BB^*\equiv\lambda I$, $AC^*+BD^*\equiv0$ and
+$CC^*+DD^*\equiv\lambda I$. Since $R$ is real, $R^*=R^\T$, and $R^\T R=pI_t$.
+By~\eqref{eq:I1}, the upper-left Gram block is
+$KK^*+RBB^*R^\T\equiv KK^*+R(\lambda I-AA^*)R^\T\equiv\lambda I$.
+By~\eqref{eq:I2}, the upper-right block is
+$KRC^*+RBD^*\equiv KRC^*-RAC^*=(KR-RA)C^*\equiv0$, and the lower-left block is
+its $*$-transpose. Finally, by~\eqref{eq:I3}, the lower-right block is
+$CR^\T RC^*+DD^*=pCC^*+DD^*\equiv\lambda I+(p-1)CC^*\equiv\lambda I$.
+\end{proof}
+
+Note that the lemma assumes no exactness of $H$ or of the corner $A$. If $H$
+and $K$ are binary, then so is $H'$, and $H'$ is $m$-modular as soon as
+$\lambda\equiv s'$.
+
+\begin{corollary}[binary inflation modulo 256]\label{cor:binary}
+Let $H$ be a $256$-modular matrix of order $s$ with $t\times t$ corner $A$,
+where $t$ is even, and let $p\equiv1\pmod{128}$. Let $K$ be binary of order $tp$
+satisfying~\eqref{eq:I1} with $\lambda=s$ and $m=256$. Suppose
+\[
+KR\equiv R(A+128\Delta)\pmod{256}
+\]
+for an integer $t\times t$ matrix $\Delta$ whose row sums are even. Then $H'$ is a
+$256$-modular matrix of order $s'=s+t(p-1)$.
+\end{corollary}
+
+\begin{proof}
+Since $t$ is even and $128\mid p-1$, we have $t(p-1)\equiv0\pmod{256}$, so
+$s'\equiv s$ and $\lambda=s$ is the right value for $H'$. Each entry of $CC^\T$
+is an inner product of two $\pm1$ vectors of even length $t$, hence even; with
+$128\mid p-1$ this gives~\eqref{eq:I3}. For~\eqref{eq:I2}, note that
+$(KR-RA)C^\T\equiv128R\Delta C^\T$. The entries of $C$ are odd, so
+$(\Delta C^\T)_{ij}\equiv\sum_k\Delta_{ik}\equiv0\pmod2$, and therefore
+$128R\Delta C^\T\equiv0$.
+\end{proof}
+
+\subsection{Group-developed patches and the local criterion}
+In practice the patch $K$ is built from matrices developed over an abelian
+group, which reduces~\eqref{eq:I1} to a short list of correlation conditions.
+Let $G$ be a finite abelian group of order $p$. For $k:G\to\Lambda$, the
+\emph{developed matrix} of $k$ is $[k](x,y)=k(y-x)$ for $x,y\in G$; its row and
+column sums all equal $\Sig k=\sum_gk(g)$. The \emph{inversion} $\Pi$ is the
+permutation matrix of $x\mapsto-x$. It satisfies $\Pi^2=I$, $\Pi^\T=\Pi$ and
+$\Pi[k]\Pi=[k]^\T$ for real $k$. Any two developed matrices on $G$ commute. A
+\emph{developed patch} is a $t\times t$ block matrix
+$K=([k_{ij}])_{i,j}$ (rows and columns indexed by $\{1,\dots,t\}\times G$).
+More generally, if $K$ is any $t\times t$ block matrix with blocks of order $p$
+whose row sums are constant within each block, its \emph{constant action}
+$\Sig(K)$ is the $t\times t$ matrix of these row sums, so that $KR=R\,\Sig(K)$;
+for a developed patch, $\Sig(K)=(\Sig k_{ij})$. The \emph{local correlations}
+of a developed patch are
+\[
+\corr_{ij}(u)=\sum_{l=1}^t\sum_{w\in G}k_{il}(w)\,\overline{k_{jl}(w+u)}\qquad(u\in G).
+\]
+
+\begin{lemma}[local criterion]\label{lem:local}
+Let $K$ be a developed patch. Then~\eqref{eq:I1} holds if and only if, for all $i,j$ and
+all $u\in G$,
+\begin{equation}\label{eq:local}
+\corr_{ij}(u)\equiv(AA^*)_{ij}-\lambda\delta_{ij}+\lambda\delta_{ij}[u=0]\pmod m .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For all $x,y\in G$,
+\[
+(KK^*)_{(i,x),(j,y)}=\sum_l\sum_zk_{il}(z-x)\overline{k_{jl}(z-y)}=\corr_{ij}(x-y),
+\]
+by the substitution $w=z-x$. Block $(i,j)$ of the right side of~\eqref{eq:I1} is
+$\lambda\delta_{ij}I_p+((AA^*)_{ij}-\lambda\delta_{ij})J_p$. Comparing entry
+$(x,y)$ with $u=x-y$ gives~\eqref{eq:local}.
+\end{proof}
+
+Thus, for a developed patch, Lemma~\ref{lem:local} reduces~\eqref{eq:I1} to
+$t^2p$ congruences, and the identity $KR=R\,\Sig(K)$ together with
+Corollary~\ref{cor:binary} reduces~\eqref{eq:I2} to a statement about the
+$t\times t$ matrix $\Sig(K)-A$. The inflation certificates of type
+$\mathsf{INF}$ in Section~\ref{sec:certificates} are checked in exactly this
+form. The algebraic identities of the individual families, in this section and
+in Appendix~\ref{app:families}, explain why these checks succeed, but soundness
+does not depend on them. The rank-adaptive family below is different: its patches are
+not developed, because the blocks $W\Pi$ have entries depending on $x+y$ rather
+than on $y-x$. Lemma~\ref{lem:local} does not apply to them, and their
+certificates (type $\mathsf{RK}$) check the hypotheses of
+Proposition~\ref{prop:rank} instead.
+
+\subsection{Corners of exact seeds}
+
+\begin{lemma}\label{lem:corner}
+Let $S$ be an ordinary Hadamard matrix of order $s\ge4$, and let $F$ be any
+Hadamard matrix of order $t\in\{2,4\}$. Then some matrix equivalent to $S$ has
+leading $t\times t$ block $F$.
+\end{lemma}
+
+\begin{proof}
+Hadamard matrices of orders $2$ and $4$ are unique up to equivalence: once the
+first row and column are normalized, the remaining entries are forced up to row
+and column permutations. By Lemma~\ref{lem:equivalence} it therefore suffices
+to find some $t\times t$ Hadamard submatrix. For $t=2$, use column signs to make
+row $1$ all $+1$. Row $2$ is orthogonal to row $1$, so it contains both signs,
+and two suitable columns give the submatrix. For $t=4$, fix four rows and again
+make row $1$ all $+1$. For each column let $(x,y,z)$ be its entries in rows
+$2,3,4$, and let $\nu(x,y,z)$ be the number of columns with this pattern.
+Orthogonality of the four rows gives $\sum\nu=s$, $\sum x\nu=\sum y\nu=\sum
+z\nu=0$ and $\sum xy\nu=\sum xz\nu=\sum yz\nu=0$. Writing
+$\tau=\sum xyz\,\nu$, Fourier inversion on $\{\pm1\}^3$ yields
+$\nu(x,y,z)=(s+\tau xyz)/8$. The two values $(s+\tau)/8$ and $(s-\tau)/8$ sum
+to $s/4>0$, so one of them is positive, and then all four patterns with the
+corresponding value of $xyz$ occur. Taking rows $1$--$4$ and one column of each
+of these patterns gives a $4\times4$ submatrix whose rows are pairwise
+orthogonal, as a direct check in both cases shows; it is therefore a Hadamard
+matrix.
+\end{proof}
+
+We use Lemma~\ref{lem:corner} only for exact seeds and $t\le4$. For $t>4$,
+and for modular seeds, the certificates record the corner positions and signs
+explicitly, and the corner is checked.
+
+\subsection{A rank-adaptive family}\label{subsec:rank}
+
+For $t=2$ and $t=4$ define, from developed matrices $W_0,\dots,W_{t-1}$ on $G$,
+\[
+K_2=\begin{pmatrix}W_0&-W_1\Pi\\ W_1\Pi&W_0\end{pmatrix},\qquad
+K_4=\begin{pmatrix}
+W_0&-W_1\Pi&-W_2\Pi&-W_3\Pi\\
+W_1\Pi&W_0&-W_3^\T\Pi&W_2^\T\Pi\\
+W_2\Pi&W_3^\T\Pi&W_0&-W_1^\T\Pi\\
+W_3\Pi&-W_2^\T\Pi&W_1^\T\Pi&W_0
+\end{pmatrix}.
+\]
+Here $K_4$ is the Goethals--Seidel array~\cite{GS70}. Since developed matrices
+commute, are normal, and satisfy $\Pi W\Pi=W^\T$, we have exactly
+$K_tK_t^\T=I_t\otimes\sum_iW_iW_i^\T$ (for $t=4$ this is Lemma~\ref{lem:GS} in
+Appendix~\ref{app:families}, and for $t=2$ it is a direct computation). The
+blocks $W_i\Pi$ and $W_i^\T\Pi$ have the same constant row sums as $W_i$, so if
+every $W_i$ has row sum $r$, then $\Sig(K_t)=rF_t$, where $F_t$ is the sign pattern of the array:
+\[
+F_2=\begin{pmatrix}1&-1\\1&1\end{pmatrix},\qquad
+F_4=\begin{pmatrix}1&-1&-1&-1\\1&1&-1&1\\1&1&1&-1\\1&-1&1&1\end{pmatrix}.
+\]
+Both are Hadamard matrices, and this is what lets the patch replace an exact
+corner of a Hadamard seed.
+
+\begin{proposition}[rank-$2$/$4$ inflation]\label{prop:rank}
+Let $t\in\{2,4\}$, let $G$ be abelian of odd order $p\equiv1\pmod{128}$, and let
+$w_0,\dots,w_{t-1}:G\to\{\pm1\}$ satisfy
+\begin{enumerate}
+\item[(a)] $\Sig w_i\equiv r\pmod{256}$ for all $i$, with $r\equiv1\pmod{128}$;
+\item[(b)] $\sum_i\sum_{x}w_i(x)w_i(x+u)\equiv t-s\pmod{256}$ for all $u\neq0$.
+\end{enumerate}
+If an ordinary Hadamard matrix of order $s\ge4$ exists, then
+$\MH_{256}(s+t(p-1))$ holds.
+\end{proposition}
+
+\begin{proof}
+By Lemma~\ref{lem:corner} we may choose an exact seed $H$ of order $s$ with
+corner $A=F_t$, so that $AA^\T=tI$. Let $K=K_t$ be built from $W_i=[w_i]$;
+it is binary. We verify~\eqref{eq:I1} with $\lambda=s$, whose right side is
+$sI+(t-s)I_t\otimes J_p$. The off-diagonal blocks of $KK^\T$ vanish exactly,
+and so do those of the right side. In a diagonal block, $\sum_iW_iW_i^\T$ has
+diagonal entries $tp$ and entry $\sum_i\sum_xw_i(x)w_i(x+u)$ at shift $u\ne0$,
+whereas the right side has $t$ and $t-s$, respectively. Since
+$tp-t=t(p-1)\equiv0\pmod{256}$, the diagonal entries agree, and (b) takes care
+of the rest. Next, $\Sig(K)\equiv rA=A+(r-1)A$ with
+$r-1\in\{0,128\}\pmod{256}$, so $KR\equiv R(A+128\Delta)$ with $\Delta\in\{0,A\}$. Each
+row of $A$ is a $\pm1$ vector of even length $t$ and so has even sum. Hence
+Corollary~\ref{cor:binary} applies.
+\end{proof}
+
+\begin{example}[order $2876$]\label{ex:2876}
+We have $2876=60+256\cdot11\in\cB_{60}$. Take $q=827$, a prime with
+$q\equiv3\pmod4$; Paley's construction gives an ordinary Hadamard matrix of
+order $s=828$. Take $t=4$ and $G=\F_{19}\times\F_{27}$ (additive), so that
+$p=513=4\cdot128+1$ and $s+t(p-1)=828+2048=2876$. For $q\in\{19,27\}$ let
+$c_q(0)=0$, $c_q(x)=1$ for nonzero squares and $c_q(x)=2$ for non-squares. A
+$9$-bit mask $\mu$ defines the word
+\[
+w_\mu(x,y)=1-2\cdot\mathrm{bit}_{3c_{19}(x)+c_{27}(y)}(\mu).
+\]
+The masks
+$(\mu_0,\mu_1,\mu_2,\mu_3)=(510,58,0,58)$ give word sums $(-511,1,513,1)$, all
+$\equiv1\pmod{256}$. The combined periodic autocorrelation equals $4p=2052$ at
+$u=0$; at the $512$ nonzero shifts it takes the value $968$ ($486$ times) and
+$1992$ ($26$ times), and both are $\equiv200\equiv4-828\pmod{256}$. So
+Proposition~\ref{prop:rank} gives $\MH_{256}(2876)$. As an independent check,
+the explicit matrix of order $2876$ assembled from these data has
+$\gr=\gc=256$, computed over all $\binom{2876}{2}=4{,}134{,}250$ row pairs and
+all column pairs (Section~\ref{sec:certificates}).
+\end{example}
+
+\subsection{A lexicographic weighted family}\label{subsec:lex}
+
+The rank-adaptive family needs an exact corner. The next family avoids this by
+placing a sparse, weighing-matrix-shaped pattern of developed blocks inside the
+corner and constant blocks elsewhere; the developed blocks come from a skew
+matrix built lexicographically from two quadratic characters.
+
+\begin{lemma}[lexicographic character word]\label{lem:lex}
+Let $q_1,q_2$ be odd prime powers with $q_1\equiv q_2\equiv3\pmod4$, let $p=q_1q_2$ and
+$G=\F_{q_1}\times\F_{q_2}$ (additive). Let $\chi_q$ be the quadratic character of $\F_q$
+with $\chi_q(0)=0$. Define
+\[
+\delta(x,y)=\begin{cases}\chi_{q_1}(x),&x\ne0,\\ \chi_{q_2}(y),&x=0,\end{cases}
+\]
+and $D=[\delta]$, with $G$ ordered so that the first coordinate is the major
+index. Then $D$ is skew, has zero diagonal, off-diagonal entries $\pm1$, and zero
+row and column sums. Moreover,
+\[
+DD^\T=q_2I_p+(p-1)(I_{q_1}\otimes J_{q_2})-q_2J_p .
+\]
+Consequently $W=I+D$ is binary, has all row and column sums $1$, and satisfies
+$WW^\T=(q_2+1)I_p+(p-1)(I_{q_1}\otimes J_{q_2})-q_2J_p$.
+\end{lemma}
+
+\begin{proof}
+For $q\equiv3\pmod 4$ we have $\chi_q(-1)=-1$, so $\delta(-g)=-\delta(g)$ and
+$D^\T=[\delta(-\cdot)]=-D$. Also $\delta(0,0)=\chi_{q_2}(0)=0$, while
+$\delta(g)=\pm1$ for $g\ne0$, and the sum of $\delta$ is
+$q_2\sum_{x\ne0}\chi_{q_1}(x)+\sum_y\chi_{q_2}(y)=0$. To compute $DD^\T$, let
+$\kappa(u,v)=\sum_{(x,y)}\delta(x,y)\delta(x+u,y+v)$. We shall use the standard
+facts $\sum_z\chi_q(z)\chi_q(z+w)=-1$ for $w\ne0$ and $\sum_z\chi_q(z)=0$.
+\begin{itemize}
+\item $(u,v)=(0,0)$: $\kappa=\#\{g\neq0\}=p-1$.
+\item $u=0$, $v\ne0$: the terms with $x\ne0$ contribute
+  $\sum_{x\ne0}\sum_y\chi_{q_1}(x)^2=(q_1-1)q_2$, and the terms with $x=0$ contribute
+  $\sum_y\chi_{q_2}(y)\chi_{q_2}(y+v)=-1$. So $\kappa=p-q_2-1$.
+\item $u\ne0$: the term $x=0$ gives $\chi_{q_1}(u)\sum_y\chi_{q_2}(y)=0$, and the term
+  $x=-u$ gives $\chi_{q_1}(-u)\sum_y\chi_{q_2}(y+v)=0$. The remaining terms give
+  $q_2\sum_{x\ne0,-u}\chi_{q_1}(x)\chi_{q_1}(x+u)=q_2\cdot(-1)$, since the omitted terms $x=0$ and
+  $x=-u$ vanish. So $\kappa=-q_2$.
+\end{itemize}
+Since $(DD^\T)_{g,g'}=\kappa(g-g')$, the three cases correspond to the
+diagonal, to distinct positions within one $\F_{q_2}$-block, and to positions in
+different blocks. The stated formula has exactly the entries $q_2+(p-1)-q_2$,
+$(p-1)-q_2$ and $-q_2$ in these positions. Finally,
+$WW^\T=I+D+D^\T+DD^\T=I+DD^\T$, and $W$ has row and column sums $0+1=1$.
+\end{proof}
+
+\begin{proposition}[sparse weighing inflation]\label{prop:sparse}
+Let $q_1,q_2,p,W$ be as in Lemma~\ref{lem:lex}, with $p\equiv1\pmod{256}$. Let $H$
+be a $256$-modular matrix of order $s$ with $t\times t$ corner $A$, $t$ even.
+Let $Q$ be an integer $t\times t$ matrix with $QQ^\T=\omega I_t$, entries in
+$\{0,\pm1\}$, and $A_{ij}=Q_{ij}$ whenever $Q_{ij}\neq0$. Put
+\[
+K=Q\otimes W+(A-Q)\otimes J_p .
+\]
+If $\omega(q_2+1)\equiv s\pmod{256}$, then $\MH_{256}(s+t(p-1))$ holds.
+\end{proposition}
+
+\begin{proof}
+The supports of $Q$ and $A-Q$ are disjoint: in a position where $Q$ is nonzero
+the block of $K$ is $Q_{ij}W$, and elsewhere it is $A_{ij}J_p$. So $K$ is
+binary. Since $W\one=\one$ and $J_p\one=p\one$,
+\[
+KR=R\bigl(Q+p(A-Q)\bigr)=R\bigl(A+(p-1)(A-Q)\bigr)\equiv RA\pmod{256},
+\]
+so the hypothesis of Corollary~\ref{cor:binary} holds with $\Delta=0$.
+For~\eqref{eq:I1} we expand, using $WJ_p=J_pW^\T=J_p$ and $J_p^2=pJ_p$:
+\[
+KK^\T=QQ^\T\otimes WW^\T+\bigl[Q(A-Q)^\T+(A-Q)Q^\T+p(A-Q)(A-Q)^\T\bigr]\otimes J_p .
+\]
+By Lemma~\ref{lem:lex} and $256\mid p-1$ we have $WW^\T\equiv(q_2+1)I-q_2J_p$, and
+the bracket is $\equiv AA^\T-QQ^\T$. Hence
+\[
+KK^\T\equiv \omega(q_2+1)I_{tp}+\bigl(AA^\T-\omega I-\omega q_2I\bigr)\otimes J_p
+= \omega(q_2+1)I+\bigl(AA^\T-\omega(q_2+1)I\bigr)\otimes J_p .
+\]
+Since $RXR^\T=X\otimes J_p$, this is~\eqref{eq:I1} with $\lambda=s$ whenever
+$\omega(q_2+1)\equiv s$, and Corollary~\ref{cor:binary} completes the proof.
+\end{proof}
+
+Proposition~\ref{prop:sparse} needs neither an exact seed nor an exact corner;
+the only constraint is on the signs of $A$ on the support of $Q$.
+
+\begin{example}[order $5884$]\label{ex:5884}
+We have $5884=252+256\cdot22\in\cB_{252}$. Take $(q_1,q_2)=(19,27)$, so that
+$p=513\equiv1\pmod{256}$, put $t=10$, and let $Q$ be the symmetric conference
+matrix of order $10$ coming from $\F_9$, so that $\omega=9$ and
+$\omega(q_2+1)=252\equiv764\pmod{256}$. The seed is a $256$-modular Goethals--Seidel
+matrix of order $s=764=4\cdot191$, built from four words on $\F_{191}$ that are
+constant on the cosets of the subgroup of index $10$ in $\F_{191}^\times$
+(primitive root $19$; with bit $0$ for the value at $0$ and bit $j+1$ for the
+$j$-th coset, a set bit meaning $-1$, the masks are $(0,152,222,1718)$); their combined periodic
+autocorrelation equals $256$ at every nonzero shift. A $10\times10$ corner of
+this seed whose off-diagonal signs match $Q$ is recorded explicitly in the
+certificate. The resulting order is $s+t(p-1)=764+5120=5884$. As a sanity check
+of Lemma~\ref{lem:lex} for $(q_1,q_2)=(19,27)$: the autocorrelation of $\delta$ is
+$512$ at $0$, $-27$ at $486$ shifts and $485$ at $26$ shifts, so $WW^\T\equiv540I-27J_p\pmod{256}$, and modulo $256$ it acts on
+sum-zero vectors as multiplication by $540\equiv28=q_2+1$. For the full matrix, $\gr$
+and $\gc$ are divisible by $256$, as checked on all $17{,}307{,}786$ row pairs and
+all column pairs.
+\end{example}
+
+\begin{remark}
+Order $7388$ is obtained in the same way from a $256$-modular seed of order
+$1244=4\cdot311$, with $(q_1,q_2)=(27,19)$, $t=12$, and $Q$ the skew conference
+matrix coming from $\F_{11}$ ($\omega=11$, $\omega(q_2+1)=220\equiv1244$). Order $7628$
+uses $p=129=3\cdot43$, for which $p\not\equiv1\pmod{256}$; it requires the
+amicable variant of Appendix~\ref{app:amicable}.
+\end{remark}
+
+% ===========================================================================
+\section{Certificates and checker soundness}\label{sec:certificates}
+
+\subsection{What a certificate is}
+The base orders are settled by finite objects whose correctness can be decided
+mechanically. A \emph{certificate} for an order $n$ is a finite tuple
+$\kappa=(\tau,n,\theta)$, where $\tau$ is one of the types in
+Table~\ref{tab:types} and $\theta$ is integer data: words, masks, coefficient
+matrices, corner indices and signs, seed parameters and moduli. Each type comes
+with a \emph{check} $\mathrm{Chk}_\tau(n,\theta)\in\{\text{accept},\text{reject}\}$,
+a terminating computation in exact integer arithmetic that evaluates the
+hypotheses of a lemma proved in this paper. Since seeds may themselves be given
+by certificates, a certificate is in general a finite tree whose leaves are
+explicit matrices or classical constructions with checked parameters.
+
+\begin{table}[ht]
+\centering\small
+\caption{Certificate types and the result whose hypotheses the check
+evaluates. The type $\mathsf{PAL}$ occurs only for seeds inside other
+certificates.}\label{tab:types}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Type & Data & Result \\
+\midrule
+$\mathsf{EX}$ & explicit binary matrix & Lemma~\ref{lem:gcd-criterion}\\
+$\mathsf{PAL}$ & prime power $q$, type I, II or conference & Paley~\cite{Paley} \\
+$\mathsf{GS}$ & groups $G_a$, four words per group & Lemma~\ref{lem:multigroup}\\
+$\mathsf{BGS}$ & four words & Lemma~\ref{lem:bordered}\\
+$\mathsf{RK}$ & exact seed, $t\in\{2,4\}$, group $G$, $t$ words & Proposition~\ref{prop:rank}\\
+$\mathsf{INF}$ & seed, corner, developed patch, $(t,p)$ & Lemmas~\ref{lem:inflation}, \ref{lem:local}; Corollary~\ref{cor:binary}\\
+$\mathsf{RLZ}$ & conference seed, principal corner, developed patch & Lemmas~\ref{lem:infl128}, \ref{lem:realify}\\
+$\mathsf{CHN}$ & sequence of $\mathsf{INF}$ steps & iterated $\mathsf{INF}$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proposition}[checker soundness]\label{prop:soundness}
+If $\mathrm{Chk}_\tau(n,\theta)$ accepts, then $\MH_{256}(n)$ holds.
+\end{proposition}
+
+\begin{proof}
+We argue by induction on the certificate tree, and describe for each type what
+the check verifies; in every case it is exactly the set of hypotheses of the
+result listed in Table~\ref{tab:types}, evaluated in exact integer arithmetic.
+\begin{itemize}
+\item $\mathsf{EX}$: the check computes $\gr$ and tests whether $256\mid\gr$
+  (Lemma~\ref{lem:gcd-criterion}).
+\item $\mathsf{PAL}$: the check verifies that $q$ is a prime power with the
+  residue modulo $4$ required by the type, and Paley's theorem provides an exact
+  Hadamard matrix of order $q+1$ (type I) or $2(q+1)$ (type II), or a symmetric
+  conference matrix of order $q+1$ (type conference, $q\equiv1\pmod4$).
+\item $\mathsf{GS}$ and $\mathsf{BGS}$: the check verifies that the words are
+  $\pm1$-valued and that the group orders add up to $n/4$ (respectively
+  $n/4-1$), computes the word sums and the periodic autocorrelations at every
+  shift, and evaluates conditions (1)--(3) of Lemma~\ref{lem:multigroup}
+  (respectively the hypotheses of Lemma~\ref{lem:bordered}).
+\item $\mathsf{RK}$: the seed is an exact Hadamard matrix of order $s\ge4$,
+  certified by $\mathsf{PAL}$ (type I or II) or by $\mathsf{EX}$ with $\gr=0$.
+  The check verifies that
+  $t\in\{2,4\}$, that $p=|G|$ is odd with $p\equiv1\pmod{128}$, that
+  $n=s+t(p-1)$, that the words are $\pm1$-valued with sums all congruent
+  modulo $256$ to one $r\equiv1\pmod{128}$, and condition~(b) of
+  Proposition~\ref{prop:rank} at every $u\in G\setminus\{0\}$.
+\item $\mathsf{INF}$: the seed certificate yields a $256$-modular $H$ of order
+  $s$. The check verifies that the corner $A$ is a $t\times t$ submatrix of $H$
+  in the recorded position (for exact seeds with $t\le4$ it is provided by
+  Lemma~\ref{lem:corner}), that $t$ is even, $p\equiv1\pmod{128}$ and
+  $n=s+t(p-1)$, that the patch is binary and developed, the
+  congruences~\eqref{eq:local} for all $i,j$ and all $u\in G$ with $m=256$ and
+  $\lambda=s$, and that $\Sig(K)\equiv A+128\Delta\pmod{256}$ for a matrix
+  $\Delta$ with even row sums. Lemma~\ref{lem:local} and
+  Corollary~\ref{cor:binary} then give $\MH_{256}(n)$.
+\item $\mathsf{RLZ}$: the seed is a symmetric conference matrix certified by
+  $\mathsf{PAL}$, used either directly (case~(i) of Lemma~\ref{lem:infl128}) or
+  as $Z$ in $X=Z+iI$ (case~(ii)). The check verifies that the corner is
+  principal and of even order $t$, that $p\equiv1\pmod{64}$ and
+  $n=2(s+t(p-1))$, the alphabet and symmetry conditions on the patch required by
+  the case, the real and imaginary parts of~\eqref{eq:local} with $m=128$ and
+  the value of $\lambda$ given by the case, and that
+  $\Sig(K)\equiv A+64\Delta\pmod{128}$ for a matrix $\Delta$ with even row sums.
+  Lemma~\ref{lem:infl128} then gives $\MH_{256}(n)$.
+\item $\mathsf{CHN}$: each step is checked as an $\mathsf{INF}$ certificate
+  whose seed is the output of the previous step, and the corner of each step is
+  checked against that output.
+\end{itemize}
+In each case the seed certificates deliver exactly the property required of
+the seed (an exact Hadamard matrix, a symmetric conference matrix, or a
+$256$-modular matrix), by the induction hypothesis or by Paley's theorem, and
+the conclusion of the listed result is $\MH_{256}(n)$.
+\end{proof}
+
+The checks that expand a certificate to the full matrix rely on two elementary
+facts.
+
+\begin{lemma}[packed inner products]\label{lem:popcount}
+Encode $x\in\{\pm1\}^n$ by the bit vector $\beta(x)_k=[x_k=-1]$. Then
+$\langle x,y\rangle=n-2\,\mathrm{popcount}(\beta(x)\oplus\beta(y))$.
+\end{lemma}
+
+\begin{proof}
+Coordinates on which $x$ and $y$ agree contribute $+1$ and the others
+contribute $-1$, and the number of disagreements is the popcount.
+\end{proof}
+
+\begin{lemma}[exact floating-point Gram]\label{lem:float}
+If $n<2^{24}$, then a Gram entry of $\pm1$ vectors of length $n$ accumulated in
+IEEE binary32 arithmetic, in any order, is exact.
+\end{lemma}
+
+\begin{proof}
+Every partial sum is an integer of absolute value at most $n<2^{24}$. Such
+integers are exactly representable in binary32, so every addition is exact.
+\end{proof}
+
+\subsection{Coverage rules}
+The finite certificate theorem is organized according to the following rules.
+\begin{enumerate}
+\item[(R1)] Every $n\in\cB$ has exactly one \emph{primary} certificate in the
+  index (supplement S2); the index is a partition of $\cB$ and is checked
+  against Proposition~\ref{prop:ledger}.
+\item[(R2)] A classical order is covered by an explicit ordinary Hadamard matrix
+  that has been checked exactly; a citation alone is not accepted.
+\item[(R3)] A modular order is covered by a certificate of one of the types in
+  Table~\ref{tab:types}, never by a reference to the literature or by a matrix
+  of that order imported from elsewhere.
+\item[(R4)] Every seed and every corner used inside a certificate is itself
+  certified. Corners of size $t>4$, and all corners of modular seeds, are
+  given explicitly and checked.
+\item[(R5)] Search results, timeouts and unverified candidates are never
+  certificates; unsuccessful searches play no role.
+\item[(R6)] In addition to (R3), every modular certificate is expanded to the
+  full matrix, and both $\gr$ and $\gc$ are computed exactly.
+\end{enumerate}
+
+\subsection{Counts}
+
+\begin{table}[ht]
+\centering\small
+\caption{Composition of the base set $\cB$.}\label{tab:counts}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Class and source of the explicit matrix & Orders\\
+\midrule
+Classical (ordinary Hadamard matrix, checked exactly) & 852\\
+\quad Paley I/II & 466\\
+\quad published matrices, non-Paley orders $\le10000$ & 261\\
+\quad Cooper--Wallis with Turyn-type Williamson-type matrices & 82\\
+\quad Paley blocks with $T$-matrices, then Goethals--Seidel & 40\\
+\quad Cooper--Wallis with other Williamson-type ingredients & 3\\
+Modular certificates (Table~\ref{tab:families}) & 151\\
+\midrule
+Total & 1003\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering\small
+\caption{The $151$ modular base certificates by family, with their certificate
+type (Table~\ref{tab:types}) and the result that explains the construction.
+Soundness depends only on the type.}\label{tab:families}
+\begin{tabular}{@{}lllr@{}}
+\toprule
+Family & Type & Explained by & Orders\\
+\midrule
+Quadratic-character quadruple & $\mathsf{GS}$ & Lemma~\ref{lem:multigroup} & 4\\
+Product-character quadruple & $\mathsf{GS}$ & Lemma~\ref{lem:multigroup} & 23\\
+Character quadruple, higher index & $\mathsf{GS}$ & Lemma~\ref{lem:multigroup} & 14\\
+Quaternion product & $\mathsf{GS}$ & Lemma~\ref{lem:multigroup} & 2\\
+Multigroup GS & $\mathsf{GS}$ & Lemma~\ref{lem:multigroup} & 54\\
+Bordered GS & $\mathsf{BGS}$ & Lemma~\ref{lem:bordered} & 2\\
+Rank-$2$/$4$ inflation & $\mathsf{RK}$ & Proposition~\ref{prop:rank} & 32\\
+Dyadic rank-$8$ inflation & $\mathsf{INF}$ & Lemma~\ref{lem:dyadic} & 2\\
+Octonion-coefficient inflation & $\mathsf{INF}$ & Lemma~\ref{lem:anti} & 4\\
+Weighted arbitrary-corner inflation & $\mathsf{INF}$ & Lemma~\ref{lem:anti} & 1\\
+Lexicographic / amicable inflation & $\mathsf{INF}$ & Proposition~\ref{prop:sparse}, Lemma~\ref{lem:amicable} & 3\\
+Iterated inflation (chains) & $\mathsf{CHN}$ & Lemma~\ref{lem:inflation} & 3\\
+Conference inflation, realification & $\mathsf{RLZ}$ & Lemma~\ref{lem:infl128}(i) & 5\\
+Complex inflation, realification & $\mathsf{RLZ}$ & Lemma~\ref{lem:infl128}(ii) & 2\\
+\midrule
+Total & & & 151\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The assignment of each order to a family is given in supplement S2.
+
+\begin{theorem}[finite certificate theorem; computer-assisted]\label{thm:certificates}
+$\MH_{256}(n)$ holds for every $n\in\cB$.
+\end{theorem}
+
+The theorem rests on three inputs: (i) the $852$ explicit ordinary Hadamard
+matrices of supplement S3, each checked to satisfy $\gr=0$
+(Lemma~\ref{lem:gcd-criterion}); (ii) the $151$ modular certificates of
+supplement S4, each accepted by its check (Proposition~\ref{prop:soundness});
+and (iii) the partition rule (R1). Its mathematical content is
+Proposition~\ref{prop:soundness} together with the lemmas of
+Section~\ref{sec:inflation} and Appendix~\ref{app:families}; its computational
+content is the acceptance of $1003$ finite checks.
+
+\begin{proof}
+By (R1), every $n\in\cB$ has a primary certificate. If $n$ is classical, its
+explicit matrix is exact and therefore $256$-modular
+(Lemma~\ref{lem:gcd-criterion}). If $n$ is modular, its certificate is accepted,
+and Proposition~\ref{prop:soundness} applies.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Combine Theorem~\ref{thm:certificates} with Theorem~\ref{thm:ledger}.
+\end{proof}
+
+\subsection{Verification status}\label{subsec:status}
+We summarize the computations that were actually carried out.
+\begin{itemize}
+\item \emph{Ledger and couplings.} The $32$ rows, the values $|\cB|=1003$ and
+  $\max\cB=45804$, the partition $852+151$, and conditions (C1)--(C3) for all
+  $32$ couplings were checked in exact integer arithmetic.
+\item \emph{Modular certificates.} All $151$ certificates were expanded to full
+  matrices and checked modulo $256$ on all row pairs and all column pairs, with
+  two separately implemented engines: one based on bit-packed popcounts
+  (Lemma~\ref{lem:popcount}) and one on tiled floating-point products
+  (Lemma~\ref{lem:float}). The two engines produced identical reports. Of these
+  matrices, $24$ even satisfy $512\mid\gcd(\gr,\gc)$; none is exact.
+\item \emph{Classical inputs.} All $852$ explicit matrices were checked to be
+  exact, on rows and on columns, by the popcount engine, and $843$ of them also
+  by the second engine. The remaining nine, of orders $42220$--$45804$, are
+  certified in Lean (Section~\ref{sec:lean}).
+\item \emph{Inputs dated 2026.} For $33$ base orders, the original certificate
+  had an input first published in 2026 (Definition~\ref{def:dated}). These
+  inputs are checked exactly like everything else, so the theorem is not
+  affected; Section~\ref{sec:independent} gives replacement certificates for
+  $32$ of these orders.
+\end{itemize}
+
+\begin{obligation}[two-sided bases]\label{obl:two-sided}
+For each of the $151$ modular orders $n\in\cB$, the certified matrix $H$
+satisfies $256\mid\gc(H)$.
+\end{obligation}
+
+The $852$ classical matrices are exact and hence two-sided
+(Lemma~\ref{lem:gcd-criterion}), so under Obligation~\ref{obl:two-sided}
+Theorem~\ref{thm:ledger} yields Theorem~\ref{thm:two-sided}. The exact column
+checks described above, made with two separately implemented engines over all $\binom n2$
+column pairs, give $256\mid\gc$ for all $151$ matrices, which discharges
+Obligation~\ref{obl:two-sided}.
+
+% ===========================================================================
+\section{Base cases independent of inputs from 2026}\label{sec:independent}
+
+The validity of Theorem~\ref{thm:certificates} does not depend on where its
+data came from: every explicit matrix is checked exactly, and every modular
+certificate is checked against the hypotheses of a lemma proved here. Several of
+the original base certificates, however, used objects that were published only
+in 2026, and it is natural to ask how far the theorem depends on such recent
+work. We first make precise what we count.
+
+\begin{definition}\label{def:dated}
+An \emph{input dated 2026} of a certificate is a Hadamard matrix, a sequence or
+family of matrices (such as $T$-sequences or Williamson-type matrices), or any
+other ingredient of the certificate whose first publication or announcement as
+a mathematical object is dated 2026, other than the objects constructed in the
+present paper. A data file produced in 2026 that encodes an object published
+earlier is not an input dated 2026.
+\end{definition}
+
+For each base order, supplement S10 lists the ingredients of its certificate
+together with their dates. According to this record, $33$ of the $1003$
+original base certificates had an input dated 2026.
+\begin{itemize}
+\item Nine of these orders are among the twelve orders below $2000$ announced on
+  12~August~2026 by Alp\"oge, Voinov and Reynolds-Haertle~\cite{AVR}, as verified
+  in~\cite{EKLO}: $668$, $716$, $892$, $1132$, $1244$, $1388$, $1676$, $1772$
+  and $1916$.
+\item The other $24$ use a matrix from the collection~\cite{math74} or the
+  repository~\cite{Kumar}, or a $T$-sequence or Williamson-type ingredient,
+  first published in 2026.
+\end{itemize}
+For $32$ of these $33$ orders we give new certificates without inputs dated
+2026; they are listed in Table~\ref{tab:indep}. They use only Paley
+matrices~\cite{Paley}, the lemmas of this paper, one Cooper--Wallis construction
+from older data (Remark~\ref{rem:17876}), and data found by our own searches.
+For the remaining order $668$ we have no such certificate, and we use the matrix
+of~\cite{AVR}. Consequently, Theorem~\ref{thm:main} follows from the single
+statement $\MH_{256}(668)$ together with base certificates none of which has an
+input dated 2026. This conditional form is also proved in Lean
+(Section~\ref{sec:lean}).
+
+\begin{table}[ht]
+\centering\small
+\caption{Replacement certificates for $32$ of the $33$ base orders whose
+original certificates had an input dated 2026. ``GS'' is
+Lemma~\ref{lem:multigroup} with $k=1$, and ``bGS'' is Lemma~\ref{lem:bordered};
+where a multiplier subgroup $\Gamma$ is listed, the words are constant on its
+orbits (Section~\ref{subsec:orbitGS}); ``rk4'' is
+Proposition~\ref{prop:rank} with $t=4$; ``dy'' is Lemma~\ref{lem:dyadic};
+``am'' is Lemma~\ref{lem:amicable2}; ``CW'' is the Cooper--Wallis construction with Williamson-type (WT) matrices
+(Remark~\ref{rem:17876}); ``lex'' is Proposition~\ref{prop:sparse},
+with $C_k$ a conference matrix of order $k$. For inflations the seed is an exact
+Paley matrix of order $s$, and $n=s+t(p-1)$.}\label{tab:indep}
+\begin{tabular}{@{}rlllr@{}}
+\toprule
+$n$ & family & group / parameters & seed & $t$\\
+\midrule
+716 & bGS & $\Z_2\times\Z_{89}$, $|\Gamma|=22$ & --- & ---\\
+892 & GS & $\Z_{223}$, cyclotomic index $6$ & --- & ---\\
+1132 & am & $\F_3\times\F_{43}$, $(x,y)=(2,5)$ & Paley I, $q=107$ & 8\\
+1244 & GS & $\Z_{311}$, cyclotomic index $10$ & --- & ---\\
+1388 & am & $\F_3\times\F_{43}$, $(x,y)=(2,5)$ & Paley II, $q=181$ & 8\\
+1676 & GS & $\Z_{419}$, cyclotomic index $22$ & --- & ---\\
+1772 & GS & $\Z_{443}$, cyclotomic index $26$ & --- & ---\\
+1916 & am & $\F_3\times\F_{43}$, $(x,y)=(2,9)$ & Paley I, $q=379$ & 12\\
+2092 & dy, $\ell=2$ & $\F_{19}\times\F_{27}$ & Paley I, $q=43$ & 4\\
+2148 & am & $\F_3\times\F_{43}$, $(x,y)=(2,3)$ & Paley I, $q=1123$ & 8\\
+2284 & GS & $\Z_{571}$, $|\Gamma|=19$ & --- & ---\\
+2292 & GS & $\Z_{573}$, $|\Gamma|=38$ & --- & ---\\
+2636 & rk4 & $\F_{27}\times\F_{19}$, $|\Gamma|=117$ & Paley I, $q=587$ & 4\\
+2884 & GS & $\Z_{721}$, $|\Gamma|=51$ & --- & ---\\
+3460 & GS & $\Z_{865}$, $|\Gamma|=86$ & --- & ---\\
+3732 & dy, $\ell=4$ & $\Z_{385}$ & Paley I, $q=659$ & 8\\
+4532 & dy, $\ell=4$ & $\Z_{129}$ & Paley II, $q=1753$ & 8\\
+4844 & GS & $\Z_{1211}$, $|\Gamma|=129$ & --- & ---\\
+5732 & lex & $\F_{27}\times\F_{19}$, $Q=C_6$ & Paley I, $q=2659$ & 6\\
+6108 & am & $\F_3\times\F_{43}$, $(4,11)$, Lem.~\ref{lem:doubling} & Paley I, $q=2011$ & 32\\
+6644 & GS & $\Z_{1661}$, $|\Gamma|=375$ & --- & ---\\
+7612 & rk4 & $\Z_{11}\times\Z_{163}$ & Paley I, $q=443$ & 4\\
+7828 & dy, $\ell=4$ & $\Z_{385}$ & Paley II, $q=2377$ & 8\\
+9172 & am & $\F_{27}\times\F_{19}$, Gram $212$ & Paley I, $q=2003$ & 14\\
+9708 & rk4 & $\Z_{11}\times\Z_{163}$ & Paley I, $q=2539$ & 4\\
+10492 & lex & $\F_{19}\times\F_{27}$, $Q=C_{10}\oplus C_{10}$ & Paley I, $q=251$ & 20\\
+12220 & rk4 & $\Z_{11}\times\Z_{163}$ & Paley I, $q=5051$ & 4\\
+13516 & rk4 & $\Z_{7}\times\Z_{439}$ & Paley II, $q=613$ & 4\\
+14996 & rk4 & $\Z_{13}\times\Z_{197}$ & Paley II, $q=2377$ & 4\\
+17876 & CW & $T$-sequences, length $41$; WT matrices, order $109$ & --- & ---\\
+30956 & rk4 & $\Z_{47}\times\Z_{79}$ & Paley II, $q=8053$ & 4\\
+36844 & rk4 & $\Z_{31}\times\Z_{223}$ & Paley II, $q=4597$ & 4\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All replacement matrices were expanded and checked in the same way as the other
+modular certificates (rows and columns, all pairs, two engines), and each of
+them is certified in Lean (Section~\ref{sec:lean}); their data are in
+supplement S11. As always, the searches that produced the data are not part of
+the proof (rule (R5)). The rest of this section describes the constructions
+that go beyond those of Section~\ref{sec:inflation} and
+Appendix~\ref{app:families}.
+
+\subsection{Goethals--Seidel words on multiplier orbits}\label{subsec:orbitGS}
+Ten of the replacements are Goethals--Seidel matrices over a single cyclic
+group. For four of them ($892$, $1244$, $1676$, $1772$) the order $m=n/4$ is
+prime and the words are constant on the cyclotomic classes of a fixed index, as
+in the classical constructions. For the other six a different symmetry was
+needed. Let $m=n/4$ and let $\Gamma\le(\Z/m)^\times$ act on $\Z_m$ by
+multiplication. Choose four words $w_1,\dots,w_4:\Z_m\to\{\pm1\}$ that are
+constant on the $\Gamma$-orbits. Then $\corr(u)=\sum_i\sum_xw_i(x)w_i(x+u)$
+satisfies $\corr(\gamma u)=\corr(u)$ for $\gamma\in\Gamma$ and
+$\corr(-u)=\corr(u)$, so the condition of Lemma~\ref{lem:multigroup} for $k=1$
+reduces to one congruence per orbit of $\langle\Gamma,-1\rangle$ on
+$\Z_m\setminus\{0\}$. Since $m$ is odd, every
+$\corr_i(u)=\sum_xw_i(x)w_i(x+u)$ is $\equiv m\pmod 4$, so each congruence
+carries $6$ bits of information. If each word is determined by $f$ orbits and
+there are $\rho$ congruences, a naive count therefore predicts about
+$2^{4f-6\rho}$ solutions. Choosing $\Gamma$ with $-1\notin\Gamma$ makes the
+words non-symmetric and roughly doubles $f$ relative to $\rho$, and this is what
+made the orders $2284$, $2292$, $2884$, $3460$, $4844$ and $6644$ accessible.
+For $4844$, the subgroup $\Gamma=\langle16\rangle$ has order $129$, so that
+$f=15$ and $\rho=7$, and an exhaustive four-list meet-in-the-middle search
+over the $2^{15}$ orbit words finds solutions immediately. For $2284$, with
+$|\Gamma|=19$, $f=31$ and $\rho=15$, local search failed, but a
+generalized-birthday search~\cite{Wagner} on the correlation vectors reduced
+modulo $64$, with lists of $2^{27}$ words, succeeded. The solution found has
+combined correlation exactly $256$ at every nonzero shift. The same device is
+used for the rank-$4$ inflation of order $2636$, whose four words on
+$\F_{27}\times\F_{19}$ are constant on the orbits of a subgroup $\Gamma$ of
+$\F_{27}^\times\times\F_{19}^\times$ of order $117$, acting coordinatewise.
+
+\subsection{Amicable inflation with a combined Gram}
+
+\begin{lemma}\label{lem:amicable2}
+Let $q_1,q_2,p,D$ be as in Lemma~\ref{lem:lex}. Let $M',N'$ be integer $t\times t$
+matrices with $M'N'^\T=N'M'^\T$ and $M'M'^\T+q_2N'N'^\T=cI_t$, and suppose that
+$(p-1)N'N'^\T\equiv0\pmod{256}$. This holds if $p\equiv1\pmod{256}$, or if
+$p\equiv129\pmod{256}$ and $N'N'^\T$ has even entries. Then
+\[
+(M'\otimes I_p+N'\otimes D)(M'\otimes I_p+N'\otimes D)^\T\equiv cI_{tp}-q_2\,(N'N'^\T\otimes J_p)\pmod{256},
+\]
+so modulo $256$ the product acts as $cI$ on blockwise sum-zero vectors.
+\end{lemma}
+
+\begin{proof}
+On expanding, the cross terms are
+$M'N'^\T\otimes D^\T+N'M'^\T\otimes D=M'N'^\T\otimes(D^\T+D)=0$, since $D$ is
+skew. By Lemma~\ref{lem:lex},
+$N'N'^\T\otimes DD^\T=q_2N'N'^\T\otimes I_p+(p-1)N'N'^\T\otimes(I_{q_1}\otimes J_{q_2})-q_2N'N'^\T\otimes J_p$,
+and the middle term vanishes modulo $256$ by hypothesis. Adding $M'M'^\T\otimes I_p$
+gives the claim.
+\end{proof}
+
+Lemma~\ref{lem:amicable} is the special case $M'M'^\T=\mu I$, $N'N'^\T=\nu I$.
+Only the combined Gram $M'M'^\T+q_2N'N'^\T$ matters, which leaves more room in the
+choice of coefficients. For $9172=2004+14\cdot512$ we take $(q_1,q_2)=(27,19)$
+and $t=14$, and the condition becomes $M'M'^\T+19N'N'^\T=212I$ (note
+$212\equiv2004\pmod{256}$). It is met by a pair of $2\times2$ block matrices
+$M'=\left(\begin{smallmatrix}Y_1&Y_2\\-Y_2^\sharp&Y_1^\sharp\end{smallmatrix}\right)$
+and
+$N'=\left(\begin{smallmatrix}Y_3&Y_4\\Y_4^\sharp&-Y_3^\sharp\end{smallmatrix}\right)$,
+where $Y_1,\dots,Y_4$ are circulant matrices of order $7$ and $Y^\sharp$ denotes
+the back-circulant transpose; we found it by an exhaustive meet-in-the-middle
+search. The entries of $M'$ lie in $\{0,\pm1,\pm2\}$, those of $N'$ in
+$\{0,\pm1\}$, and $N'_{ij}\ne0$ exactly when $|M'_{ij}|=1$. The patch has the
+block $M'_{ij}I+N'_{ij}D$ in positions with $N'_{ij}\ne0$, the block
+$M'_{ij}I-\tfrac12M'_{ij}J$ in positions with $M'_{ij}=\pm2$, and the constant
+block $A_{ij}J$ in the remaining positions; each of these blocks is binary
+because $D$ has zero diagonal and off-diagonal entries $\pm1$. On blockwise
+sum-zero vectors the patch acts as $M'\otimes I+N'\otimes D$, and the check
+evaluates~\eqref{eq:local} directly.
+
+\subsection{Doubling amicable pairs}
+
+The coefficient pairs used in Lemma~\ref{lem:amicable} are amicable in the
+sense of orthogonal designs~\cite{GeSe}, and they admit a convenient doubling
+construction. We call $(M',N')$ an \emph{amicable $(t;x,y)$-pair} if $M',N'$
+are $t\times t$ integer matrices with the following properties.
+\begin{itemize}
+\item $N'$ has entries in $\{0,\pm1\}$ and $M'$ has entries in $\{0,\pm1,\pm2\}$.
+\item $N'_{ij}\ne0$ if and only if $|M'_{ij}|=1$.
+\item Each row and each column of $M'$ has exactly $x$ entries $\pm1$ and $y$
+  entries $\pm2$.
+\item $M'M'^\T=(x+4y)I$, $N'N'^\T=xI$ and $M'N'^\T=N'M'^\T$.
+\end{itemize}
+For such a pair, Lemma~\ref{lem:amicable} applies with $\mu=x+4y$ and $\nu=x$.
+
+\begin{lemma}[doubling]\label{lem:doubling}
+Let $(M',N')$ be an amicable $(t;x,y)$-pair, let
+$H_2=\left(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\right)$, and put
+$\widehat M=H_2\otimes M'$ and $\widehat N=H_2\otimes N'$. Suppose that $\Phi$
+is a $2t\times2t$ signed permutation matrix supported on the zero set of
+$\widehat M$, with $\widehat M\Phi^\T+\Phi\widehat M^\T=0$ and
+$\Phi\widehat N^\T$ symmetric. Then $(\widehat M+2\Phi,\widehat N)$ is an
+amicable $(2t;2x,2y+1)$-pair.
+\end{lemma}
+
+\begin{proof}
+The entries of $\widehat M$ are $\pm M'_{ij}$, so each row and column of
+$\widehat M$ has $2x$ entries $\pm1$ and $2y$ entries $\pm2$, and $\widehat N$
+is supported exactly on the $\pm1$-entries of $\widehat M$. Since $\Phi$ is
+supported on the zeros of $\widehat M$, the matrix $\widehat M+2\Phi$ has
+entries in $\{0,\pm1,\pm2\}$, with $2x$ entries $\pm1$ and $2y+1$ entries
+$\pm2$ in each row and column, and $\widehat N$ is still supported exactly on
+its $\pm1$-entries. Next,
+$\widehat M\widehat M^\T=H_2H_2^\T\otimes M'M'^\T=2(x+4y)I$ and
+$\widehat N\widehat N^\T=2xI$. Using $\widehat M\Phi^\T+\Phi\widehat M^\T=0$
+and $\Phi\Phi^\T=I$, we find
+\[
+(\widehat M+2\Phi)(\widehat M+2\Phi)^\T
+=\widehat M\widehat M^\T+2(\widehat M\Phi^\T+\Phi\widehat M^\T)+4\Phi\Phi^\T
+=\bigl(2x+4(2y+1)\bigr)I .
+\]
+Finally,
+$(\widehat M+2\Phi)\widehat N^\T=2I_2\otimes M'N'^\T+2\Phi\widehat N^\T$ is
+symmetric, because $M'N'^\T$ and $\Phi\widehat N^\T$ are.
+\end{proof}
+
+A direct sum of amicable pairs is again an amicable pair. For $6108$ we took
+the direct sum of two copies of our $(8;2,5)$-pair (the one used for $1132$)
+and applied Lemma~\ref{lem:doubling}. This yields a $(32;4,11)$-pair, for which
+$\mu+43\nu=(x+4y)+43x=48+172=220\equiv2012\pmod{256}$. A matrix $\Phi$ with the
+required properties was found with a SAT solver~\cite{CaDiCaL}. We treat its
+output only as a candidate: the resulting pair, the $32\times32$ corner of the
+Paley~I seed of order $2012$, and the full matrix are all checked exactly.
+
+\begin{remark}\label{rem:17876}
+For $17876=4\cdot41\cdot109$ the replacement is the Cooper--Wallis
+construction~\cite{CW}. It combines $T$-sequences of length $41$, which have
+long been known (we use those of the SageMath database~\cite{CP}), with
+Williamson-type matrices of order $109$. For the latter we use the explicit
+$109\times109$ blocks contained in the matrix of order $3052=4\cdot7\cdot109$
+of the collection~\cite{math74}, which attributes them to Miyamoto's
+construction~\cite{Miyamoto} applied to a Paley conference matrix. The data file
+dates from 2026, but the order $3052$ and the construction are older, so the
+provenance audit does not count it as an input dated 2026
+(Remark~\ref{rem:transcribed}). As with all other
+data, the blocks are checked exactly in Lean. The orders $13516$ and $30956$,
+whose original certificates used the same 2026 ingredient as that of $17876$,
+are instead covered by rank-$4$ inflations from Paley seeds, which need no such
+data.
+\end{remark}
+
+\begin{remark}\label{rem:transcribed}
+For $233$ further base orders the primary certificate uses a matrix taken from
+a data file of~\cite{math74} produced in 2026. The provenance audit (S10)
+classifies these matrices as older objects: for each of them the order was
+settled before 2026, and the collection records a construction from objects
+published before 2026 (Paley, Williamson, Goethals--Seidel, Turyn and related
+recipes). We have not rebuilt these matrices, or the blocks of
+Remark~\ref{rem:17876}, from their recipes, so their classification under
+Definition~\ref{def:dated} rests on the records of the collection. Their
+correctness does not, since each matrix is checked exactly.
+\end{remark}
+
+% ===========================================================================
+\section{Formal verification}\label{sec:lean}
+
+Because the proof combines a fair amount of algebra with a large number of
+finite checks, we have formalized the whole argument in Lean~4~\cite{Lean4}
+(version 4.37.0-rc1), using Mathlib~\cite{mathlib} (revision
+\texttt{31ce06e}); the development is part of the accompanying
+repository~\cite{Repo}. Let \texttt{IsMH M H} mean that $H$ is a $\pm1$ integer
+matrix with $HH^\T\equiv nI\pmod M$ entrywise, and let \texttt{MHExists M n}
+mean that some $H$ of order $n$ satisfies \texttt{IsMH M H}. The development
+proves the following three theorems. The first two have no hypotheses; like
+every theorem that uses the finite certificates, they rely on compiled
+evaluation of those certificates, as explained below.
+\begin{enumerate}
+\item \texttt{Hadamard256.universal256 :} \texttt{$\forall$ L, 0 < L $\to$ MHExists 256 (4*L)}
+  (Theorem~\ref{thm:main}).
+\item \texttt{Hadamard256.universal256\_two}: the two-sided version
+  (Theorem~\ref{thm:two-sided}). Here two-sidedness is stated as
+  \texttt{IsMH 256 H $\wedge$ IsMH 256 H$^\T$}. The development also verifies
+  the row-only counterexample of Proposition~\ref{prop:counterexample}.
+\item \texttt{Hadamard256.Ind.universal256\_ind\_of}: the statement of (1)
+  under the single hypothesis \texttt{MHExists 256 668}. Its proof uses none of
+  the original certificates of the $33$ orders of Section~\ref{sec:independent};
+  for $32$ of them it uses the replacements of Table~\ref{tab:indep}, and the
+  order $668$ is covered by the hypothesis.
+\end{enumerate}
+All general lemmas are proved in Lean from Mathlib without additional axioms.
+These include the gcd criterion, the composition lemma and its couplings,
+residue induction, Sylvester doubling, the multigroup and bordered
+Goethals--Seidel arrays, Paley's constructions I and II, Miyamoto's
+construction, the Cooper--Wallis construction, Lemma~\ref{lem:inflation} with
+the local criterion, the rank-adaptive, lexicographic, amicable and dyadic
+patches, realification, and the soundness of every certificate checker. The
+checkers are plain Boolean functions on lists of integers, each accompanied by
+a theorem stating that acceptance implies the corresponding mathematical
+hypothesis.
+
+The finite checks are evaluated with \texttt{native\_decide}, which runs the
+compiled checker rather than reducing it in the kernel; each such evaluation
+appears as an auxiliary axiom in the output of \texttt{\#print axioms}. Theorem~(1)
+depends on the three standard axioms \texttt{propext}, \texttt{Classical.choice}
+and \texttt{Quot.sound}, and on $755$ certificate axioms of this kind. This number differs from the
+number of base orders because the Paley orders are discharged by the general
+theorems for Paley's constructions, and because several certificates share a
+compiled check (for instance, those of $7612$ and $12220$ use the same words). The
+trusted base therefore includes the Lean compiler and the C toolchain in
+addition to the kernel; evaluating the largest certificates in the kernel alone
+is not feasible at these sizes. Independently of Lean, every modular certificate
+and $843$ of the $852$ classical matrices are checked by both engines of
+Section~\ref{subsec:status}, and the other nine classical matrices by one of
+them.
+
+Finally, an audit script compares the axioms of theorems (1)--(3) with
+whitelists generated from the certificate files. For (3) it also verifies that
+no \texttt{native\_decide} declaration belonging to an original certificate of
+one of the $33$ orders occurs, while a control run confirms that (1) does use them. The audit
+passes. The source code, data, build instructions and audit logs are in the
+accompanying repository~\cite{Repo}.
+
+% ===========================================================================
+\section{Discussion and limits}\label{sec:discussion}
+
+\emph{Nature of the proof.} Theorem~\ref{thm:main} is an existence theorem for
+the single modulus $256$ and its divisors, and it is computer-assisted: the
+reduction is proved in the text, while the $1003$ base cases are settled by
+finite exact computations whose soundness is proved here. We assert nothing about
+ordinary Hadamard matrices or about other moduli. Since Sylvester doubling
+multiplies $\gr$ by powers of two (Lemma~\ref{lem:tensor}), the argument gives
+somewhat more for orders divisible by $8$, but we have not pursued this.
+
+\emph{Classical inputs.} The $852$ classical base orders rely on explicit
+matrices. Their correctness is checked directly, and their provenance is
+credited to the classical constructions and published collections cited in
+Section~\ref{sec:intro} and in the supplement. Rebuilding all of them from their
+constructions would remove any dependence on external data files.
+Section~\ref{sec:independent} removes the dependence on inputs first published
+in 2026 for every base order except $668$, for which we rely on the matrix
+of~\cite{AVR}.
+
+\emph{Reproducibility.} The supplement contains the data, programs and hashes
+for every check, and scripts that rebuild the matrices from their certificates.
+The searches that originally found the certificates are not part of the proof,
+and we do not claim that they can be reproduced in full. As a test, a fresh
+search program, given only the target order and a fixed portfolio of
+construction families and no access to the archived certificates, found a valid
+witness for each of the $151$ modular orders; $34$ of these coincide with the
+archived witness.
+
+\emph{Independent review.} The certificates and checkers have not yet been
+examined by third parties, and we would welcome independent re-implementations
+of the checks in Table~\ref{tab:types}.
+
+\emph{The two-sided version.} Theorem~\ref{thm:two-sided-composition} carries
+the column condition through the composition without new data, so the only
+additional requirement is Obligation~\ref{obl:two-sided};
+Proposition~\ref{prop:counterexample} shows that it is not automatic. For
+inflation, the column analogue of Lemma~\ref{lem:inflation} is obtained by
+applying the lemma to $H^\T$ and $K^\T$ with $B$ and $C$ interchanged, which
+requires
+\[
+K^*K\equiv\lambda I+R(A^*A-\lambda I)R^\T,\qquad
+(K^*R-RA^*)B\equiv0,\qquad
+(p-1)B^*B\equiv0 .
+\]
+We use these conditions only as a guide; Obligation~\ref{obl:two-sided} is
+stated, and checked, for the expanded matrices.
+
+\emph{Formal verification.} The mathematical arguments of this paper are
+complete without the Lean development of Section~\ref{sec:lean}. What the
+formalization adds is that our certificate checkers need not be trusted beyond
+the Lean compiler. The compiler remains in the trusted base, since the
+certificates are evaluated with \texttt{native\_decide}. The modulus-$128$
+development of~\cite{Marosi} avoids this by evaluating its checks in the
+kernel. Its finite part is smaller, which makes this practical.
+Moving our certificate checks into the kernel would remove the compiler from
+the trusted base, but for the larger orders it would be costly.
+
+\emph{Relation to concurrent work.} The one-sided statements for $m=128$ and
+$m=256$ have also been announced by others
+(Section~\ref{subsec:concurrent}), and we claim no priority for them. To our
+knowledge, the two-sided Theorem~\ref{thm:two-sided} and the results of
+Section~\ref{sec:independent} have not appeared elsewhere. Independent proofs
+of the same statement have some value of their own here. The proofs rest on
+large finite computations, and their base sets and constructions differ: the
+reduction of~\cite{Marosi} has $64$ base orders at modulus $128$, ours has
+$1003$ at modulus $256$. A comparison of the certificates, for instance at the
+orders that both proofs treat as base cases, would be a useful cross-check.
+
+\subsection*{Acknowledgments}
+The searches, the generation of certificates, the verification programs and the
+Lean formalization were developed with substantial help from AI coding agents
+(Anthropic's Claude). Every mathematical claim is either proved in the text or
+checked by the exact computations and the Lean development described above, and
+no result relies on output of the agents that has not been checked in one of
+these ways.
+
+% ===========================================================================
+\appendix
+
+\section{The ledger}\label{app:ledger}
+
+\begin{table}[ht]
+\centering\small
+\caption{The $32$ ledger rows. $T=b(a-d)$, $h=(T-a)/256$, and $\max\cB_a=a+256(h-1)$. For $d=1$ the coupling comes from a skew Hadamard matrix of order $b$, and for $d=2$ from a conference matrix of order $b$ ($q=b-1$) or from GS words of length $b/2$. Every coupling is also supplied explicitly (supplement S1).}\label{tab:ledger}
+\begin{tabular}{@{}rrrrrrl@{}}
+\toprule
+$a$ & $b$ & $d$ & $T$ & $h$ & $\max\cB_a$ & coupling source\\
+\midrule
+4 & 172 & 1 & 516 & 2 & 260 & explicit skew $H_{172}$ \\
+12 & 78 & 2 & 780 & 3 & 524 & GS words, length 39 \\
+20 & 28 & 1 & 532 & 2 & 276 & Paley skew, $q=27$ \\
+28 & 20 & 1 & 540 & 2 & 284 & Paley skew, $q=19$ \\
+36 & 114 & 2 & 3876 & 15 & 3620 & conference $\otimes\,\Omega$, $q=113$ \\
+44 & 62 & 2 & 2604 & 10 & 2348 & conference $\otimes\,\Omega$, $q=61$ \\
+52 & 42 & 2 & 2100 & 8 & 1844 & conference $\otimes\,\Omega$, $q=41$ \\
+60 & 54 & 2 & 3132 & 12 & 2876 & GS words, length 27 \\
+68 & 98 & 2 & 6468 & 25 & 6212 & conference $\otimes\,\Omega$, $q=97$ \\
+76 & 46 & 2 & 3404 & 13 & 3148 & GS words, length 23 \\
+84 & 26 & 2 & 2132 & 8 & 1876 & conference $\otimes\,\Omega$, $q=25$ \\
+92 & 38 & 2 & 3420 & 13 & 3164 & GS words, length 19 \\
+100 & 76 & 1 & 7524 & 29 & 7268 & explicit skew $H_{76}$ \\
+108 & 30 & 2 & 3180 & 12 & 2924 & GS words, length 15 \\
+116 & 10 & 2 & 1140 & 4 & 884 & conference $\otimes\,\Omega$, $q=9$ \\
+124 & 22 & 2 & 2684 & 10 & 2428 & GS words, length 11 \\
+132 & 44 & 1 & 5764 & 22 & 5508 & Paley skew, $q=43$ \\
+140 & 14 & 2 & 1932 & 7 & 1676 & conference $\otimes\,\Omega$, $q=13$ \\
+148 & 122 & 2 & 17812 & 69 & 17556 & conference $\otimes\,\Omega$, $q=121$ \\
+156 & 6 & 2 & 924 & 3 & 668 & conference $\otimes\,\Omega$, $q=5$ \\
+164 & 12 & 1 & 1956 & 7 & 1700 & Paley skew, $q=11$ \\
+172 & 4 & 1 & 684 & 2 & 428 & Paley skew, $q=3$ \\
+180 & 124 & 1 & 22196 & 86 & 21940 & explicit skew $H_{124}$ \\
+188 & 116 & 1 & 21692 & 84 & 21436 & explicit skew $H_{116}$ \\
+196 & 34 & 2 & 6596 & 25 & 6340 & GS words, length 17 \\
+204 & 110 & 2 & 22220 & 86 & 21964 & conference $\otimes\,\Omega$, $q=109$ \\
+212 & 90 & 2 & 18900 & 73 & 18644 & conference $\otimes\,\Omega$, $q=89$ \\
+220 & 84 & 1 & 18396 & 71 & 18140 & Paley skew, $q=83$ \\
+228 & 18 & 2 & 4068 & 15 & 3812 & GS words, length 9 \\
+236 & 196 & 1 & 46060 & 179 & 45804 & explicit skew $H_{196}$ \\
+244 & 60 & 1 & 14580 & 56 & 14324 & Paley skew, $q=59$ \\
+252 & 52 & 1 & 13052 & 50 & 12796 & explicit skew $H_{52}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The heights sum to $1003$. The full list of base orders, together with their
+certificates, is supplement S2.
+
+% ===========================================================================
+\section{Identities of the remaining families}\label{app:families}
+
+The soundness of the certificates uses only the lemmas named in
+Table~\ref{tab:types}. Here we prove those that were not proved in the main
+text, and we record the identities that explain why the remaining families
+work.
+
+\subsection{Goethals--Seidel arrays}
+
+\begin{lemma}\label{lem:GS}
+Let $X_1,X_2,X_3,X_4$ be integer matrices of order $L$, and let $\Pi$ be a
+symmetric involution with $\Pi X_i\Pi=X_i^\T$. Let $\mathcal G$ be the array $K_4$
+of Section~\ref{subsec:rank} with $(W_0,W_1,W_2,W_3)=(X_1,X_2,X_3,X_4)$. Write
+$A,B,C,D$ for $X_1,\dots,X_4$. Then the upper off-diagonal blocks of $\mathcal
+G\mathcal G^\T$ in positions $12,13,14,23,24,34$ are
+\begin{gather*}
+(AB-BA)\Pi+CD-DC,\quad (AC-CA)\Pi+DB-BD,\quad (AD-DA)\Pi+BC-CB,\\
+(AD^\T-D^\T A)\Pi+BC^\T-C^\T B,\quad (C^\T A-AC^\T)\Pi+BD^\T-D^\T B,\\
+(AB^\T-B^\T A)\Pi+CD^\T-D^\T C .
+\end{gather*}
+Block $11$ is $\sum_iX_iX_i^\T$, and blocks $22,33,44$ are obtained from
+$\sum_iX_iX_i^\T$ by replacing some of the terms $X_iX_i^\T$ by $X_i^\T X_i$.
+Hence, if the $X_i$ commute pairwise and with their transposes modulo $m$, then
+$\mathcal G\mathcal G^\T\equiv I_4\otimes\sum_iX_iX_i^\T\pmod m$.
+\end{lemma}
+
+\begin{proof}
+This is a direct block multiplication, using $\Pi^2=I$ together with
+$\Pi X^\T=X\Pi$ and $X^\T\Pi=\Pi X$, which follow from $\Pi X\Pi=X^\T$. For
+example, block $12$ is $A\Pi B^\T-B\Pi A^\T+CD-DC=(AB-BA)\Pi+CD-DC$.
+\end{proof}
+
+\begin{lemma}[multigroup GS]\label{lem:multigroup}
+Let $m_1+\dots+m_k=L$, let $G_a$ be abelian of order $m_a$, and for $i=1,\dots,4$
+let $w_{a,i}:G_a\to\{\pm1\}$ have sum $r_{a,i}$. Put
+$\corr_a(u)=\sum_i\sum_xw_{a,i}(x)w_{a,i}(x+u)$. Let $X_i$ be the $L\times L$
+matrix with diagonal blocks $[w_{a,i}]$ and all off-diagonal blocks $J$, and let
+$\Pi$ be blockwise inversion. Suppose that, modulo $256$,
+\begin{enumerate}
+\item $\corr_a(u)\equiv4(m_a-L)$ for all $a$ and all $u\ne0$;
+\item $r_{a,i}-r_{b,i}$ is independent of $i$, for all $a\ne b$;
+\item $\sum_i(r_{a,i}+r_{b,i})+4(L-m_a-m_b)\equiv0$ for all $a\ne b$.
+\end{enumerate}
+Then $\MH_{256}(4L)$ holds. For $k=1$ only condition (1) remains, in the form
+$\corr_1(u)\equiv0$.
+\end{lemma}
+
+\begin{proof}
+First, $\Pi X_i\Pi=X_i^\T$, because $\Pi_a[w]\Pi_a=[w]^\T$ and
+$\Pi_aJ\Pi_b=J$. Since $[w]J=J[w]=(\Sig w)J$, block $(a,b)$ of $X_iX_j$ is
+$(r_{a,i}+r_{b,j}+L-m_a-m_b)J$ for $a\ne b$, and block $(a,a)$ is
+$[w_{a,i}][w_{a,j}]+(L-m_a)J$. The diagonal blocks commute, as developed
+matrices on $G_a$ commute, and the off-diagonal blocks of $X_iX_j-X_jX_i$ equal
+$\bigl((r_{a,i}-r_{b,i})-(r_{a,j}-r_{b,j})\bigr)J\equiv0$ by (2). The same
+computation applies with $X_j^\T$ in place of $X_j$, because transposition
+preserves row sums. So the $X_i$ commute modulo $256$ with each other and with
+their transposes, and Lemma~\ref{lem:GS} shows that the Gram matrix of the array
+is $\equiv I_4\otimes\sum_iX_iX_i^\T$. Diagonal block $a$ of
+$\sum_iX_iX_i^\T$ is $\sum_i[w_{a,i}][w_{a,i}]^\T+4(L-m_a)J$; its diagonal
+entries are $4m_a+4(L-m_a)=4L$, and its entry at shift $u\neq0$ is
+$\corr_a(u)+4(L-m_a)\equiv0$ by (1). Finally, block $(a,b)$ is
+$\bigl(\sum_i(r_{a,i}+r_{b,i})+4(L-m_a-m_b)\bigr)J\equiv0$ by (3).
+\end{proof}
+
+The quadratic-character, character, product-character and quaternion-product
+certificates
+are single-group instances of Lemma~\ref{lem:multigroup}, with words generated
+from masks on cyclotomic classes or from products of such words. The check
+evaluates the full periodic autocorrelation of the words at every shift, and
+makes no use of any identity specific to the generating method.
+
+\subsection{Bordered GS}
+
+\begin{lemma}\label{lem:bordered}
+Let $G$ be an abelian group of order $m$, and let four words $G\to\{\pm1\}$
+have combined periodic autocorrelation $\equiv-4\pmod{256}$ at every nonzero
+shift and sums $\equiv(2,0,0,0)\pmod{256}$. Let $\mathcal G$ be the array $K_4$
+of Section~\ref{subsec:rank} built from their developed matrices, $U=I_4\otimes\one_m$, $F$ the Sylvester matrix of
+order $4$, $K_0=2I_4-J_4$ and $E=-K_0F^\T/2$. Then
+\[
+X=\begin{pmatrix}K_0&EU^\T\\ UF&\mathcal G\end{pmatrix}
+\]
+is binary of order $4(m+1)$ and $XX^\T\equiv4(m+1)I\pmod{256}$.
+\end{lemma}
+
+\begin{proof}
+The matrix $K_0$ is binary with $K_0^2=4I$. The first column of $F^\T$ is
+$\one$ and the other columns have zero sum, so $JF^\T$ has first column $4\one$
+and zeros elsewhere. Hence $K_0F^\T=2F^\T-JF^\T$ has first column $-2\one$ and
+its other columns agree with those of $2F^\T$, so $E$ is binary. Moreover
+$EE^\T=K_0F^\T FK_0/4=K_0^2=4I$. By Lemma~\ref{lem:GS},
+$\mathcal G\mathcal G^\T\equiv4(m+1)I-4(I_4\otimes J_m)$. We also have
+$\mathcal GU\equiv2U$: every block of $\mathcal G$ has constant row sums equal
+to $\pm$ the sum of the word it carries, the diagonal blocks carry the first
+word (with sum $\equiv2$), and all other blocks have row sums $\equiv0$. We can
+now compute the Gram blocks of $X$. The upper-left block is
+$K_0K_0^\T+mEE^\T=4(m+1)I$, the upper-right block is
+$K_0F^\T U^\T+E(\mathcal GU)^\T\equiv(K_0F^\T+2E)U^\T=0$, and the lower-right
+block is $UFF^\T U^\T+\mathcal G\mathcal G^\T\equiv4(I_4\otimes
+J_m)+4(m+1)I-4(I_4\otimes J_m)=4(m+1)I$.
+\end{proof}
+
+\subsection{Dyadic rank-$8$ patches and chains}
+
+\begin{lemma}\label{lem:dyadic}
+Let $\ell$ be a power of $2$, $S_1=(1)$ and $S_{2\ell}=\left(\begin{smallmatrix}S_\ell&S_\ell\\-S_\ell^\T&S_\ell^\T\end{smallmatrix}\right)$,
+and put $N_\ell=S_\ell-I$. Then $S_\ell S_\ell^\T=\ell I$, $S_\ell+S_\ell^\T=2I$, $N_\ell^\T=-N_\ell$, and
+$N_\ell N_\ell^\T=(\ell-1)I$. Let $W,V,Z$ be developed matrices on $G$ with entries $\pm1$, with $V$ and $Z$
+symmetric, and put
+\[
+K=\begin{pmatrix}S_\ell\otimes W&N_\ell\otimes V+I_\ell\otimes Z\\ N_\ell\otimes V-I_\ell\otimes Z&S_\ell^\T\otimes W^\T\end{pmatrix}.
+\]
+Then $K$ is binary, and $KK^\T=I_{2\ell}\otimes\bigl(\ell WW^\T+(\ell-1)V^2+Z^2\bigr)$.
+\end{lemma}
+
+\begin{proof}
+The first identities follow by induction on $\ell$; for example,
+$S_{2\ell}+S_{2\ell}^\T=\diag(S_\ell+S_\ell^\T,S_\ell^\T+S_\ell)$. To see that $K$ is binary,
+note that $N_\ell$ has zero diagonal and entries $\pm1$ off the diagonal, so the
+supports of $N_\ell\otimes V$ and $I_\ell\otimes Z$ partition each off-diagonal block.
+The first diagonal Gram block is
+$\ell I\otimes WW^\T+(\ell-1)I\otimes V^2+(N_\ell+N_\ell^\T)\otimes VZ+I\otimes Z^2$, in
+which the middle term vanishes; the second is similar, using $W^\T W=WW^\T$.
+The cross block equals $(S_\ell N_\ell^\T+N_\ell S_\ell)\otimes WV$, and
+$S_\ell N_\ell^\T+N_\ell S_\ell=S_\ell S_\ell^\T-S_\ell+S_\ell^2-S_\ell=\ell I-2S_\ell+S_\ell^2=0$, because
+$S_\ell^2=S_\ell(2I-S_\ell^\T)=2S_\ell-\ell I$.
+\end{proof}
+
+For the dyadic patch, the certificates evaluate~\eqref{eq:local} directly and
+check that the specified $8\times8$ corner of the seed agrees with the template
+of the constant action (rule (R4)). In a chain, each step is an $\mathsf{INF}$
+certificate whose seed is the output of the previous step, and the corner used
+in the next step is checked explicitly.
+
+\subsection{Anti-amicable coefficient patches}
+
+\begin{lemma}\label{lem:anti}
+Let $E_1,\dots,E_r$ be $t\times t$ integer matrices with
+$E_iE_j^\T+E_jE_i^\T=0$ for $i\ne j$. Let $W_1,\dots,W_r$ be symmetric pairwise
+commuting integer matrices. Then $K=\sum_iE_i\otimes W_i$ satisfies
+$KK^\T=\sum_iE_iE_i^\T\otimes W_i^2$.
+\end{lemma}
+
+\begin{proof}
+We have $KK^\T=\sum_{i,j}E_iE_j^\T\otimes W_iW_j$. For $i\ne j$, the terms
+$(i,j)$ and $(j,i)$ add up to $(E_iE_j^\T+E_jE_i^\T)\otimes W_iW_j=0$, since
+$W_iW_j=W_jW_i$.
+\end{proof}
+
+The octonion and weighted arbitrary-corner certificates use this identity for
+the part of the patch supported on the active positions of the corner: the
+$E_i$ come from left multiplication in an octonion basis, tensored with $I_2$ or
+$A_2$, and the $W_i$ are symmetric developed matrices. The remaining positions
+carry constant blocks $A_{ij}J_p$. Lemma~\ref{lem:anti} explains the design
+only; the check evaluates~\eqref{eq:local} and the constant-action condition of
+Corollary~\ref{cor:binary} for the complete patch directly.
+
+\subsection{Realification}
+
+\begin{lemma}\label{lem:realify}
+\begin{enumerate}
+\item Let $C$ be a symmetric matrix of order $s$ with zero diagonal, off-diagonal
+  entries $\pm1$, and $CC^\T\equiv(s-1)I\pmod{128}$. Then
+  $\left(\begin{smallmatrix}C+I&C-I\\C-I&-C-I\end{smallmatrix}\right)$ is binary
+  and $256$-modular of order $2s$.
+\item Let $X,Y$ be integer matrices of order $s$ such that in each position
+  exactly one of $X,Y$ is nonzero, with value $\pm1$. Suppose
+  $XX^\T+YY^\T\equiv sI$ and $XY^\T-YX^\T\equiv0\pmod{128}$, that is,
+  $UU^*\equiv sI$ for $U=X+iY$. Then
+  $\left(\begin{smallmatrix}X-Y&X+Y\\X+Y&Y-X\end{smallmatrix}\right)$ is binary
+  and $256$-modular of order $2s$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) The diagonal Gram blocks are
+$(C+I)^2+(C-I)^2=2C^2+2I\equiv2sI\pmod{256}$, and the off-diagonal block is
+$(C+I)(C-I)+(C-I)(-C-I)=(C^2-I)-(C^2-I)=0$. This is where the symmetry of $C$
+is used: without it, the off-diagonal block would be $2(C^\T-C)$.
+(2) The diagonal blocks are $2(XX^\T+YY^\T)\equiv2sI\pmod{256}$, and the
+off-diagonal block is $2(XY^\T-YX^\T)\equiv0\pmod{256}$. The matrix is binary
+because $X\pm Y=\pm1$ in each position.
+\end{proof}
+
+The certificates of type $\mathsf{RLZ}$ produce the input of
+Lemma~\ref{lem:realify} by an inflation modulo $128$. A \emph{principal corner}
+of a matrix of order $s$ is a submatrix whose rows and columns are indexed by the
+same $t$ coordinates; after a simultaneous permutation of rows and columns we may
+assume that these are the first $t$.
+
+\begin{lemma}[inflation modulo 128]\label{lem:infl128}
+Let $X$ be a matrix of order $s$ in one of the following two cases:
+\begin{enumerate}
+\item[(i)] $X$ is a symmetric conference matrix, $\lambda=s-1$, and the patch
+  $K$ below is symmetric with zero diagonal and entries $\pm1$ off the diagonal;
+\item[(ii)] $X=Z+iI$ for a symmetric conference matrix $Z$, so that $XX^*=sI$,
+  $\lambda=s$, and the patch $K$ below has entries in $\{\pm1,\pm i\}$.
+\end{enumerate}
+Write $X=\left(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\right)$ with a
+principal corner $A$ of even order $t$, let $p\equiv1\pmod{64}$, and let $K$ be
+a developed patch of order $tp$ satisfying~\eqref{eq:I1} modulo $128$ and
+$\Sig(K)\equiv A+64\Delta\pmod{128}$ for an integer matrix $\Delta$ with even
+row sums. Then the matrix $X'$ of Lemma~\ref{lem:inflation} has order
+$s'=s+t(p-1)\equiv s\pmod{128}$, satisfies $X'X'^*\equiv\lambda I\pmod{128}$,
+and is again of the form (i), respectively (ii), modulo $128$. Hence
+Lemma~\ref{lem:realify} applies to $X'$ and gives $\MH_{256}(2s')$.
+\end{lemma}
+
+\begin{proof}
+Since the corner is principal, the entries of $B$ and $C$ are off-diagonal
+entries of $X$, hence $\pm1$, and in case (i) $C=B^\T$. We verify the hypotheses
+of Lemma~\ref{lem:inflation} with $m=128$. Since $KR=R\,\Sig(K)$, we have $(KR-RA)C^*\equiv64R\Delta C^*$; each entry of $\Delta C^*$
+is $\equiv\sum_k\Delta_{ik}\equiv0\pmod2$, which gives~\eqref{eq:I2}. Each entry
+of $CC^*$ is a sum of $t$ terms $\pm1$ and hence even, so
+$(p-1)CC^*\equiv0\pmod{128}$, which is~\eqref{eq:I3}. Thus
+$X'X'^*\equiv\lambda I\pmod{128}$, and $\lambda$ is still the right value because
+$t(p-1)\equiv0\pmod{128}$. In case (i), $X'$ is symmetric with zero diagonal and
+off-diagonal entries $\pm1$, because $K$ and $D$ have these properties and the
+remaining blocks are $RB$ and $CR^\T=(RB)^\T$, with entries $\pm1$; since $\lambda=s-1\equiv s'-1$,
+part (1) of Lemma~\ref{lem:realify} applies. In case (ii), all entries of $X'$
+lie in $\{\pm1,\pm i\}$, so $X'=X_1+iX_2$ with $X_1,X_2$ as in part (2) of
+Lemma~\ref{lem:realify}, and $X'X'^*\equiv s'I\pmod{128}$ is exactly its
+hypothesis.
+\end{proof}
+
+In the certificates, $t=32$ in case (i) and $t=16$ in case (ii), with $p=65$, and
+the seeds are Paley's symmetric conference matrices, built from the quadratic
+character of a prime $q\equiv1\pmod4$.
+
+\subsection{Amicable inflation at $p=129$}\label{app:amicable}
+
+\begin{lemma}\label{lem:amicable}
+Let $p=129=3\cdot43$ and $G=\F_3\times\F_{43}$, and let $D$ be as in
+Lemma~\ref{lem:lex} with $(q_1,q_2)=(3,43)$. Let $M',N'$ be $t\times t$ integer
+matrices with $M'M'^\T=\mu I$, $N'N'^\T=\nu I$, $\nu$ even, and $M'N'^\T=N'M'^\T$. Then
+\[
+(M'\otimes I+N'\otimes D)(M'\otimes I+N'\otimes D)^\T\equiv(\mu+43\nu)I-43\nu\,(I\otimes J_p)\pmod{256}.
+\]
+In particular, modulo $256$ it acts as $(\mu+43\nu)I$ on blockwise sum-zero vectors.
+\end{lemma}
+
+\begin{proof}
+The product equals
+$M'M'^\T\otimes I+M'N'^\T\otimes D^\T+N'M'^\T\otimes D+N'N'^\T\otimes DD^\T$,
+and the two middle terms cancel because $M'N'^\T=N'M'^\T$ and $D^\T=-D$. By
+Lemma~\ref{lem:lex}, $DD^\T=43I+128(I_3\otimes J_{43})-43J_p$, and
+$\nu\cdot128\equiv0\pmod{256}$ since $\nu$ is even.
+\end{proof}
+
+For $7628$ we take $\mu=32$, $\nu=4$ and $t=16$, so that
+$\mu+43\nu=204\equiv5580$; the seed is an exact Paley~II matrix of order $5580$
+($q=2789$). The patch realizes $M'\otimes I+N'\otimes D$ on sum-zero vectors,
+and its constant action is $\Sig(K)=A+128\Delta$, where all row and column sums
+of $\Delta$ are even. Since the entries of $A$ are odd,
+$\Sig(K)\Sig(K)^\T\equiv AA^\T+128(A\Delta^\T+\Delta A^\T)\equiv AA^\T$, and this is the required
+constant action $s+p(AA^\T-s)\equiv AA^\T\pmod{256}$, because $AA^\T-sI$ has
+even entries. As $p$ is odd, the constants and the blockwise sum-zero vectors
+give a direct-sum decomposition modulo $256$ that is preserved by both $K$ and
+$K^\T$, and so~\eqref{eq:I1} holds. Since the check evaluates~\eqref{eq:local}
+directly, this derivation serves only as an explanation.
+
+% ===========================================================================
+\section{Supplementary material}\label{app:supplement}
+The supplementary material consists of the accompanying repository, which
+contains the following items.
+\begin{itemize}
+\item[S1] The ledger and the $32$ explicit couplings.
+\item[S2] The index of all $1003$ base orders.
+\item[S3] The $852$ explicit ordinary Hadamard matrices or their constructions,
+  with provenance.
+\item[S4] The $151$ modular certificates.
+\item[S5] Full-matrix reconstructions and check reports.
+\item[S6] The source code and tests of the checker.
+\item[S7] Hashes.
+\item[S8] Logs.
+\item[S9] The search procedures (which are not part of the proof).
+\item[S10] The provenance audit, listing for every base order the ingredients of
+  its certificate and their dates.
+\item[S11] The replacement certificates of Section~\ref{sec:independent}, with
+  their search programs, rebuild scripts and check reports.
+\item[S12] The Lean development and its axiom audit (Section~\ref{sec:lean}).
+\end{itemize}
+
+% ===========================================================================
+\begin{thebibliography}{99}
+\raggedright
+
+\bibitem{AVR} L. Alp\"oge, P. Voinov and S. Reynolds-Haertle, Hadamard matrices
+of orders 668, 716, 892, 1132, 1244, 1388, 1436, 1676, 1772, 1916, 1948 and 1964,
+announcement, 12 August 2026, \url{https://epoch.ai/frontiermath/open-problems/hadamard}.
+
+\bibitem{CaDiCaL} A. Biere, T. Faller, K. Fazekas, M. Fleury, N. Froleyks and
+F. Pollitt, CaDiCaL 2.0, in \emph{Computer Aided Verification (CAV 2024)},
+Lecture Notes in Comput. Sci. \textbf{14681}, Springer, 2024, 133--152.
+
+\bibitem{CP} M. Cati and D. V. Pasechnik, A database of constructions of
+Hadamard matrices, arXiv:2411.18897 (2024).
+
+\bibitem{CW} J. Cooper and J. Wallis, A construction for Hadamard arrays,
+\emph{Bull. Austral. Math. Soc.} \textbf{7} (1972), 269--278.
+
+\bibitem{CK} R. Craigen and H. Kharaghani, Hadamard matrices and Hadamard
+designs, in \emph{Handbook of Combinatorial Designs}, 2nd ed., C. J. Colbourn
+and J. H. Dinitz (eds.), Chapman \& Hall/CRC, 2007, 273--280.
+
+\bibitem{Lean4} L. de Moura and S. Ullrich, The Lean 4 theorem prover and
+programming language, in \emph{Automated Deduction -- CADE 28}, Lecture Notes in
+Comput. Sci. \textbf{12699}, Springer, 2021, 625--635.
+
+\bibitem{EKLO} R. Egan, I. S. Kotsireas, S. London and P. \'O Cath\'ain,
+Recent progress in the construction of Hadamard matrices, arXiv:2610.27175v2
+(2026).
+
+\bibitem{Eli25} S. Eliahou, A $64$-modular Hadamard matrix of order $668$,
+\emph{Australas. J. Combin.} \textbf{93} (2025), 422--427.
+
+\bibitem{Eli26} S. Eliahou, An update on modular Hadamard matrices,
+\emph{J. Algebraic Combin.} \textbf{64} (2026), article~1.
+
+\bibitem{EK} S. Eliahou and M. Kervaire, Modular sequences and modular Hadamard
+matrices, \emph{J. Combin. Des.} \textbf{9} (2001), 187--214.
+
+\bibitem{EKsurvey} S. Eliahou and M. Kervaire, A survey on modular Hadamard
+matrices, \emph{Discrete Math.} \textbf{302} (2005), 85--106.
+
+\bibitem{GeSe} A. V. Geramita and J. Seberry, \emph{Orthogonal Designs: Quadratic Forms
+and Hadamard Matrices}, Lecture Notes in Pure and Appl. Math. \textbf{45},
+Marcel Dekker, New York, 1979.
+
+\bibitem{GS67} J. M. Goethals and J. J. Seidel, Orthogonal matrices with zero
+diagonal, \emph{Canad. J. Math.} \textbf{19} (1967), 1001--1010.
+
+\bibitem{GS70} J. M. Goethals and J. J. Seidel, A skew Hadamard matrix of order
+36, \emph{J. Austral. Math. Soc.} \textbf{11} (1970), 343--344.
+
+\bibitem{HNW} E. Hasani, A. Nellore and R. Ward, Hadamard matrices of orders 668,
+716, 892, 1132, 1244, 1388, 1436, 1676, 1772, 1916, 1948 and 1964, aiXiv:2611.02032
+(19 November 2026).
+
+\bibitem{Horadam} K. J. Horadam, \emph{Hadamard Matrices and Their Applications},
+Princeton University Press, Princeton, NJ, 2007.
+
+\bibitem{Kline} J. Kline, Modular Hadamard matrices at large orders, version 0.1.0,
+Zenodo, 21 November 2026, \href{https://doi.org/10.5281/zenodo.24421216}{doi:10.5281/zenodo.24421216}.
+
+\bibitem{Kumar} K. Kumar, New Hadamard matrices, software repository,
+\url{https://github.com/vatskishan03/Hadamard}, 2026.
+
+\bibitem{Kuperberg} V. Kuperberg, Hadamard matrices modulo $p$ and small
+modular Hadamard matrices, \emph{J. Combin. Des.} \textbf{24} (2016), 393--405.
+
+\bibitem{LS} M. H. Lee and F. Sz\H{o}ll\H{o}si, Hadamard matrices modulo $5$,
+\emph{J. Combin. Des.} \textbf{22} (2014), 171--178.
+
+\bibitem{Li} Y. C. D. Li, Hadamard matrices modulo 128 and 256 at every order
+divisible by four, Zenodo, 27 November 2026, \href{https://doi.org/10.5281/zenodo.24590879}{doi:10.5281/zenodo.24590879}
+(files under restricted access).
+
+\bibitem{Marosi} M. Marosi, Mathematical research by Mapika, software repository
+(Lean module \texttt{HadamardMod128}), November 2026,
+\url{https://github.com/Mapika/math}.
+
+\bibitem{MB2} O. Marrero and A. T. Butson, Modular Hadamard matrices and related
+designs.~II, \emph{Canad. J. Math.} \textbf{24} (1972), 1100--1109.
+
+\bibitem{MB} O. Marrero and A. T. Butson, Modular Hadamard matrices and related
+designs, \emph{J. Combin. Theory Ser. A} \textbf{15} (1973), 257--269.
+
+\bibitem{math74} Collection of Hadamard matrices accompanying~\cite{EKLO},
+\url{https://www.math74.com/Hadamard/}, accessed November 2026.
+
+\bibitem{mathlib} The mathlib Community, The Lean mathematical library, in
+\emph{Proc. 9th ACM SIGPLAN Int. Conf. on Certified Programs and Proofs (CPP
+2020)}, ACM, 2020, 367--381.
+
+\bibitem{Miyamoto} M. Miyamoto, A construction of Hadamard matrices,
+\emph{J. Combin. Theory Ser. A} \textbf{57} (1991), 86--108.
+
+\bibitem{Paley} R. E. A. C. Paley, On orthogonal matrices, \emph{J. Math.
+Phys.} \textbf{12} (1933), 311--320.
+
+\bibitem{SY92} J. Seberry and M. Yamada, Hadamard matrices, sequences, and block
+designs, in \emph{Contemporary Design Theory}, Wiley, New York, 1992, 431--560.
+
+\bibitem{SY20} J. Seberry and M. Yamada, \emph{Hadamard Matrices: Constructions
+using Number Theory and Algebra}, Wiley, Hoboken, NJ, 2020.
+
+\bibitem{Storer} T. Storer, \emph{Cyclotomy and Difference Sets}, Markham,
+Chicago, 1967.
+
+\bibitem{Sylvester} J. J. Sylvester, Thoughts on inverse orthogonal matrices,
+simultaneous sign-successions, and tessellated pavements in two or more colours,
+\emph{Philos. Mag.} \textbf{34} (1867), 461--475.
+
+\bibitem{Tseng} Tseng, Two 668-order $m$-modular Hadamard matrices for $m=128$
+and $m=500$, dataset, Zenodo, 18 May 2026, \href{https://doi.org/10.5281/zenodo.20267606}{doi:10.5281/zenodo.20267606}.
+
+\bibitem{Turyn} R. J. Turyn, An infinite class of Williamson matrices,
+\emph{J. Combin. Theory Ser. A} \textbf{12} (1972), 319--321.
+
+\bibitem{Wagner} D. Wagner, A generalized birthday problem, in \emph{Advances in
+Cryptology -- CRYPTO 2002}, Lecture Notes in Comput. Sci. \textbf{2442},
+Springer, 2002, 288--304.
+
+\bibitem{Williamson} J. Williamson, Hadamard's determinant theorem and the sum of
+four squares, \emph{Duke Math. J.} \textbf{11} (1944), 65--81.
+\bibitem{Repo} K. Yum, Modular Hadamard matrices modulo 256: Lean formalization,
+certificates and checker, software repository, 2026,
+\url{https://github.com/syumdev/hadamard-mod256}.
+\end{thebibliography}
+
+
+\end{document}

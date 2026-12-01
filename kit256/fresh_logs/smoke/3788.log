@@ -1,0 +1,3 @@
+LOCAL PASS 3788 nonzero shifts 946 histogram {'512': 946}
+BUILT 3788 /tmp/m256-smoke/3788.packed
+3788: PASS rows gcd=512 cols gcd=512

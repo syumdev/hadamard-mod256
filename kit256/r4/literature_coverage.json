@@ -1,0 +1,43 @@
+[
+  {
+    "order": 3820,
+    "method": "Kumar, GSI-R-0001, 2026-11-16, repository commit d885022",
+    "source": "https://generalised.si/research/hadamard-matrices",
+    "status": "reported exact certificate; not independently replayed"
+  },
+  {
+    "order": 10236,
+    "method": "Yamada",
+    "q": 2557,
+    "seed": 1280,
+    "seed_method": "Paley I, q=1279"
+  },
+  {
+    "order": 10996,
+    "method": "Miyamoto I",
+    "q": 2749,
+    "seed": 2748,
+    "seed_method": "Paley II, q=1373"
+  },
+  {
+    "order": 13204,
+    "method": "Miyamoto I",
+    "q": 3301,
+    "seed": 3300,
+    "seed_method": "Paley I, q=3299"
+  },
+  {
+    "order": 13556,
+    "method": "Miyamoto I",
+    "q": 3389,
+    "seed": 3388,
+    "seed_method": "Paley II, q=1693"
+  },
+  {
+    "order": 14068,
+    "method": "Miyamoto I",
+    "q": 3517,
+    "seed": 3516,
+    "seed_method": "T3 product with Paley I circulant array, q=1171"
+  }
+]

@@ -1,0 +1,432 @@
+{
+ "residues": 32,
+ "base_orders": 1003,
+ "max_base": 45804,
+ "classification_counts": {
+  "classical existence": 852,
+  "initial modular": 24,
+  "later modular": 127
+ },
+ "couplings_ok": 32,
+ "couplings": [
+  {
+   "residue": 4,
+   "b": 172,
+   "d": 1,
+   "source": "supplied exact skew H",
+   "ok": true
+  },
+  {
+   "residue": 12,
+   "b": 78,
+   "d": 2,
+   "source": "pair_coupling",
+   "ok": true
+  },
+  {
+   "residue": 20,
+   "b": 28,
+   "d": 1,
+   "source": "supplied exact skew H",
+   "ok": true
+  },
+  {
+   "residue": 28,
+   "b": 20,
+   "d": 1,
+   "source": "Paley skew conference",
+   "ok": true
+  },
+  {
+   "residue": 36,
+   "b": 114,
+   "d": 2,
+   "source": "pair_coupling",
+   "ok": true
+  },
+  {
+   "residue": 44,
+   "b": 62,
+   "d": 2,
+   "source": "pair_coupling",
+   "ok": true
+  },
+  {
+   "residue": 52,
+   "b": 42,
+   "d": 2,
+   "source": "pair_coupling",
+   "ok": true
+  },
+  {
+   "residue": 60,
+   "b": 54,
+   "d": 2,
+   "source": "pair_coupling",
+   "ok": true
+  },
+  {
+   "residue": 68,
+   "b": 98,
+   "d": 2,
+   "source": "pair_coupling",
+   "ok": true
+  },
+  {
+   "residue": 76,
+   "b": 46,
+   "d": 2,
+   "source": "pair_coupling",
+   "ok": true
+  },
+  {
+   "residue": 84,
+   "b": 26,
+   "d": 2,
+   "source": "pair_coupling",
+   "ok": true
+  },
+  {
+   "residue": 92,
+   "b": 38,
+   "d": 2,
+   "source": "pair_coupling",
+   "ok": true
+  },
+  {
+   "residue": 100,
+   "b": 76,
+   "d": 1,
+   "source": "supplied exact skew H",
+   "ok": true
+  },
+  {
+   "residue": 108,
+   "b": 30,
+   "d": 2,
+   "source": "pair_coupling",
+   "ok": true
+  },
+  {
+   "residue": 116,
+   "b": 10,
+   "d": 2,
+   "source": "pair_coupling",
+   "ok": true
+  },
+  {
+   "residue": 124,
+   "b": 22,
+   "d": 2,
+   "source": "pair_coupling",
+   "ok": true
+  },
+  {
+   "residue": 132,
+   "b": 44,
+   "d": 1,
+   "source": "Paley skew conference",
+   "ok": true
+  },
+  {
+   "residue": 140,
+   "b": 14,
+   "d": 2,
+   "source": "pair_coupling",
+   "ok": true
+  },
+  {
+   "residue": 148,
+   "b": 122,
+   "d": 2,
+   "source": "pair_coupling",
+   "ok": true
+  },
+  {
+   "residue": 156,
+   "b": 6,
+   "d": 2,
+   "source": "pair_coupling",
+   "ok": true
+  },
+  {
+   "residue": 164,
+   "b": 12,
+   "d": 1,
+   "source": "Paley skew conference",
+   "ok": true
+  },
+  {
+   "residue": 172,
+   "b": 4,
+   "d": 1,
+   "source": "Paley skew conference",
+   "ok": true
+  },
+  {
+   "residue": 180,
+   "b": 124,
+   "d": 1,
+   "source": "supplied exact skew H",
+   "ok": true
+  },
+  {
+   "residue": 188,
+   "b": 116,
+   "d": 1,
+   "source": "supplied exact skew H",
+   "ok": true
+  },
+  {
+   "residue": 196,
+   "b": 34,
+   "d": 2,
+   "source": "pair_coupling",
+   "ok": true
+  },
+  {
+   "residue": 204,
+   "b": 110,
+   "d": 2,
+   "source": "pair_coupling",
+   "ok": true
+  },
+  {
+   "residue": 212,
+   "b": 90,
+   "d": 2,
+   "source": "pair_coupling",
+   "ok": true
+  },
+  {
+   "residue": 220,
+   "b": 84,
+   "d": 1,
+   "source": "Paley skew conference",
+   "ok": true
+  },
+  {
+   "residue": 228,
+   "b": 18,
+   "d": 2,
+   "source": "pair_coupling",
+   "ok": true
+  },
+  {
+   "residue": 236,
+   "b": 196,
+   "d": 1,
+   "source": "supplied exact skew H",
+   "ok": true
+  },
+  {
+   "residue": 244,
+   "b": 60,
+   "d": 1,
+   "source": "Paley skew conference",
+   "ok": true
+  },
+  {
+   "residue": 252,
+   "b": 52,
+   "d": 1,
+   "source": "supplied exact skew H",
+   "ok": true
+  }
+ ],
+ "errors": [],
+ "ledger": {
+  "4": {
+   "b": 172,
+   "d": 1,
+   "T": 516,
+   "h": 2
+  },
+  "12": {
+   "b": 78,
+   "d": 2,
+   "T": 780,
+   "h": 3
+  },
+  "20": {
+   "b": 28,
+   "d": 1,
+   "T": 532,
+   "h": 2
+  },
+  "28": {
+   "b": 20,
+   "d": 1,
+   "T": 540,
+   "h": 2
+  },
+  "36": {
+   "b": 114,
+   "d": 2,
+   "T": 3876,
+   "h": 15
+  },
+  "44": {
+   "b": 62,
+   "d": 2,
+   "T": 2604,
+   "h": 10
+  },
+  "52": {
+   "b": 42,
+   "d": 2,
+   "T": 2100,
+   "h": 8
+  },
+  "60": {
+   "b": 54,
+   "d": 2,
+   "T": 3132,
+   "h": 12
+  },
+  "68": {
+   "b": 98,
+   "d": 2,
+   "T": 6468,
+   "h": 25
+  },
+  "76": {
+   "b": 46,
+   "d": 2,
+   "T": 3404,
+   "h": 13
+  },
+  "84": {
+   "b": 26,
+   "d": 2,
+   "T": 2132,
+   "h": 8
+  },
+  "92": {
+   "b": 38,
+   "d": 2,
+   "T": 3420,
+   "h": 13
+  },
+  "100": {
+   "b": 76,
+   "d": 1,
+   "T": 7524,
+   "h": 29
+  },
+  "108": {
+   "b": 30,
+   "d": 2,
+   "T": 3180,
+   "h": 12
+  },
+  "116": {
+   "b": 10,
+   "d": 2,
+   "T": 1140,
+   "h": 4
+  },
+  "124": {
+   "b": 22,
+   "d": 2,
+   "T": 2684,
+   "h": 10
+  },
+  "132": {
+   "b": 44,
+   "d": 1,
+   "T": 5764,
+   "h": 22
+  },
+  "140": {
+   "b": 14,
+   "d": 2,
+   "T": 1932,
+   "h": 7
+  },
+  "148": {
+   "b": 122,
+   "d": 2,
+   "T": 17812,
+   "h": 69
+  },
+  "156": {
+   "b": 6,
+   "d": 2,
+   "T": 924,
+   "h": 3
+  },
+  "164": {
+   "b": 12,
+   "d": 1,
+   "T": 1956,
+   "h": 7
+  },
+  "172": {
+   "b": 4,
+   "d": 1,
+   "T": 684,
+   "h": 2
+  },
+  "180": {
+   "b": 124,
+   "d": 1,
+   "T": 22196,
+   "h": 86
+  },
+  "188": {
+   "b": 116,
+   "d": 1,
+   "T": 21692,
+   "h": 84
+  },
+  "196": {
+   "b": 34,
+   "d": 2,
+   "T": 6596,
+   "h": 25
+  },
+  "204": {
+   "b": 110,
+   "d": 2,
+   "T": 22220,
+   "h": 86
+  },
+  "212": {
+   "b": 90,
+   "d": 2,
+   "T": 18900,
+   "h": 73
+  },
+  "220": {
+   "b": 84,
+   "d": 1,
+   "T": 18396,
+   "h": 71
+  },
+  "228": {
+   "b": 18,
+   "d": 2,
+   "T": 4068,
+   "h": 15
+  },
+  "236": {
+   "b": 196,
+   "d": 1,
+   "T": 46060,
+   "h": 179
+  },
+  "244": {
+   "b": 60,
+   "d": 1,
+   "T": 14580,
+   "h": 56
+  },
+  "252": {
+   "b": 52,
+   "d": 1,
+   "T": 13052,
+   "h": 50
+  }
+ }
+}

@@ -1,0 +1,4 @@
+PASS exact local Gram, both orientations 16640
+BUILT 4076
+BUILT 4076 /tmp/m256-smoke/4076.packed
+4076: PASS rows gcd=256 cols gcd=256

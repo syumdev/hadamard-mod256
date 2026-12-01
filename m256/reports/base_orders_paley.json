@@ -1,0 +1,6881 @@
+[
+{
+"order": 4,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 3,
+"p": 3,
+"k": 1
+},
+{
+"order": 12,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 11,
+"p": 11,
+"k": 1
+},
+{
+"order": 20,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 19,
+"p": 19,
+"k": 1
+},
+{
+"order": 28,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 27,
+"p": 3,
+"k": 3
+},
+{
+"order": 36,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 17,
+"p": 17,
+"k": 1
+},
+{
+"order": 44,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 43,
+"p": 43,
+"k": 1
+},
+{
+"order": 52,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 25,
+"p": 5,
+"k": 2
+},
+{
+"order": 60,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 59,
+"p": 59,
+"k": 1
+},
+{
+"order": 68,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 67,
+"p": 67,
+"k": 1
+},
+{
+"order": 76,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 37,
+"p": 37,
+"k": 1
+},
+{
+"order": 84,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 83,
+"p": 83,
+"k": 1
+},
+{
+"order": 92,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 100,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 49,
+"p": 7,
+"k": 2
+},
+{
+"order": 108,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 107,
+"p": 107,
+"k": 1
+},
+{
+"order": 116,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 124,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 61,
+"p": 61,
+"k": 1
+},
+{
+"order": 132,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 131,
+"p": 131,
+"k": 1
+},
+{
+"order": 140,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 139,
+"p": 139,
+"k": 1
+},
+{
+"order": 148,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 73,
+"p": 73,
+"k": 1
+},
+{
+"order": 156,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 164,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 163,
+"p": 163,
+"k": 1
+},
+{
+"order": 172,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 180,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 179,
+"p": 179,
+"k": 1
+},
+{
+"order": 188,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 196,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 97,
+"p": 97,
+"k": 1
+},
+{
+"order": 204,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 101,
+"p": 101,
+"k": 1
+},
+{
+"order": 212,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 211,
+"p": 211,
+"k": 1
+},
+{
+"order": 220,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 109,
+"p": 109,
+"k": 1
+},
+{
+"order": 228,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 227,
+"p": 227,
+"k": 1
+},
+{
+"order": 236,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 244,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 243,
+"p": 3,
+"k": 5
+},
+{
+"order": 252,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 251,
+"p": 251,
+"k": 1
+},
+{
+"order": 260,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 268,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 276,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 137,
+"p": 137,
+"k": 1
+},
+{
+"order": 284,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 283,
+"p": 283,
+"k": 1
+},
+{
+"order": 292,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 300,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 149,
+"p": 149,
+"k": 1
+},
+{
+"order": 308,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 307,
+"p": 307,
+"k": 1
+},
+{
+"order": 316,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 157,
+"p": 157,
+"k": 1
+},
+{
+"order": 324,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 332,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 331,
+"p": 331,
+"k": 1
+},
+{
+"order": 340,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 169,
+"p": 13,
+"k": 2
+},
+{
+"order": 348,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 347,
+"p": 347,
+"k": 1
+},
+{
+"order": 356,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 364,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 181,
+"p": 181,
+"k": 1
+},
+{
+"order": 372,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 380,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 379,
+"p": 379,
+"k": 1
+},
+{
+"order": 388,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 193,
+"p": 193,
+"k": 1
+},
+{
+"order": 396,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 197,
+"p": 197,
+"k": 1
+},
+{
+"order": 404,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 412,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 420,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 419,
+"p": 419,
+"k": 1
+},
+{
+"order": 428,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 436,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 444,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 443,
+"p": 443,
+"k": 1
+},
+{
+"order": 452,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 460,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 229,
+"p": 229,
+"k": 1
+},
+{
+"order": 468,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 467,
+"p": 467,
+"k": 1
+},
+{
+"order": 476,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 484,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 241,
+"p": 241,
+"k": 1
+},
+{
+"order": 492,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 491,
+"p": 491,
+"k": 1
+},
+{
+"order": 500,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 499,
+"p": 499,
+"k": 1
+},
+{
+"order": 508,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 524,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 523,
+"p": 523,
+"k": 1
+},
+{
+"order": 548,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 547,
+"p": 547,
+"k": 1
+},
+{
+"order": 556,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 277,
+"p": 277,
+"k": 1
+},
+{
+"order": 564,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 563,
+"p": 563,
+"k": 1
+},
+{
+"order": 572,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 571,
+"p": 571,
+"k": 1
+},
+{
+"order": 580,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 289,
+"p": 17,
+"k": 2
+},
+{
+"order": 588,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 587,
+"p": 587,
+"k": 1
+},
+{
+"order": 596,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 604,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 612,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 620,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 619,
+"p": 619,
+"k": 1
+},
+{
+"order": 628,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 313,
+"p": 313,
+"k": 1
+},
+{
+"order": 636,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 317,
+"p": 317,
+"k": 1
+},
+{
+"order": 644,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 643,
+"p": 643,
+"k": 1
+},
+{
+"order": 652,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 660,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 659,
+"p": 659,
+"k": 1
+},
+{
+"order": 668,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 676,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 337,
+"p": 337,
+"k": 1
+},
+{
+"order": 692,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 691,
+"p": 691,
+"k": 1
+},
+{
+"order": 700,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 349,
+"p": 349,
+"k": 1
+},
+{
+"order": 708,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 353,
+"p": 353,
+"k": 1
+},
+{
+"order": 716,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 724,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 361,
+"p": 19,
+"k": 2
+},
+{
+"order": 732,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 740,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 739,
+"p": 739,
+"k": 1
+},
+{
+"order": 748,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 373,
+"p": 373,
+"k": 1
+},
+{
+"order": 756,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 764,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 804,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 401,
+"p": 401,
+"k": 1
+},
+{
+"order": 812,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 811,
+"p": 811,
+"k": 1
+},
+{
+"order": 820,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 409,
+"p": 409,
+"k": 1
+},
+{
+"order": 828,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 827,
+"p": 827,
+"k": 1
+},
+{
+"order": 836,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 844,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 421,
+"p": 421,
+"k": 1
+},
+{
+"order": 852,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 860,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 859,
+"p": 859,
+"k": 1
+},
+{
+"order": 868,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 433,
+"p": 433,
+"k": 1
+},
+{
+"order": 876,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 884,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 883,
+"p": 883,
+"k": 1
+},
+{
+"order": 892,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 900,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 449,
+"p": 449,
+"k": 1
+},
+{
+"order": 908,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 907,
+"p": 907,
+"k": 1
+},
+{
+"order": 916,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 457,
+"p": 457,
+"k": 1
+},
+{
+"order": 932,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 948,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 947,
+"p": 947,
+"k": 1
+},
+{
+"order": 956,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 964,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 972,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 971,
+"p": 971,
+"k": 1
+},
+{
+"order": 980,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 988,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 996,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1004,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1012,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1020,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1019,
+"p": 1019,
+"k": 1
+},
+{
+"order": 1060,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 529,
+"p": 23,
+"k": 2
+},
+{
+"order": 1068,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1076,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1084,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 541,
+"p": 541,
+"k": 1
+},
+{
+"order": 1092,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1091,
+"p": 1091,
+"k": 1
+},
+{
+"order": 1100,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1108,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1116,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 557,
+"p": 557,
+"k": 1
+},
+{
+"order": 1124,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1123,
+"p": 1123,
+"k": 1
+},
+{
+"order": 1132,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1148,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1156,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 577,
+"p": 577,
+"k": 1
+},
+{
+"order": 1164,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1163,
+"p": 1163,
+"k": 1
+},
+{
+"order": 1172,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1171,
+"p": 1171,
+"k": 1
+},
+{
+"order": 1188,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1187,
+"p": 1187,
+"k": 1
+},
+{
+"order": 1204,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 601,
+"p": 601,
+"k": 1
+},
+{
+"order": 1212,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1220,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1228,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 613,
+"p": 613,
+"k": 1
+},
+{
+"order": 1236,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 617,
+"p": 617,
+"k": 1
+},
+{
+"order": 1244,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1252,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 625,
+"p": 5,
+"k": 4
+},
+{
+"order": 1260,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1259,
+"p": 1259,
+"k": 1
+},
+{
+"order": 1268,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1276,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1316,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1324,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 661,
+"p": 661,
+"k": 1
+},
+{
+"order": 1332,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1331,
+"p": 11,
+"k": 3
+},
+{
+"order": 1340,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1348,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 673,
+"p": 673,
+"k": 1
+},
+{
+"order": 1356,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 677,
+"p": 677,
+"k": 1
+},
+{
+"order": 1364,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1372,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1380,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1388,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1404,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 701,
+"p": 701,
+"k": 1
+},
+{
+"order": 1412,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1420,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 709,
+"p": 709,
+"k": 1
+},
+{
+"order": 1428,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1427,
+"p": 1427,
+"k": 1
+},
+{
+"order": 1444,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1460,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1459,
+"p": 1459,
+"k": 1
+},
+{
+"order": 1468,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 733,
+"p": 733,
+"k": 1
+},
+{
+"order": 1476,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1484,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1483,
+"p": 1483,
+"k": 1
+},
+{
+"order": 1492,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1500,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1499,
+"p": 1499,
+"k": 1
+},
+{
+"order": 1508,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1516,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 757,
+"p": 757,
+"k": 1
+},
+{
+"order": 1524,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1523,
+"p": 1523,
+"k": 1
+},
+{
+"order": 1532,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1531,
+"p": 1531,
+"k": 1
+},
+{
+"order": 1572,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1571,
+"p": 1571,
+"k": 1
+},
+{
+"order": 1580,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1579,
+"p": 1579,
+"k": 1
+},
+{
+"order": 1588,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1596,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 797,
+"p": 797,
+"k": 1
+},
+{
+"order": 1604,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1612,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1620,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1619,
+"p": 1619,
+"k": 1
+},
+{
+"order": 1628,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1627,
+"p": 1627,
+"k": 1
+},
+{
+"order": 1636,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1644,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 821,
+"p": 821,
+"k": 1
+},
+{
+"order": 1660,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 829,
+"p": 829,
+"k": 1
+},
+{
+"order": 1668,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1667,
+"p": 1667,
+"k": 1
+},
+{
+"order": 1676,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1684,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 841,
+"p": 29,
+"k": 2
+},
+{
+"order": 1700,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1699,
+"p": 1699,
+"k": 1
+},
+{
+"order": 1716,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 857,
+"p": 857,
+"k": 1
+},
+{
+"order": 1724,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1723,
+"p": 1723,
+"k": 1
+},
+{
+"order": 1732,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1740,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1748,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1747,
+"p": 1747,
+"k": 1
+},
+{
+"order": 1756,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 877,
+"p": 877,
+"k": 1
+},
+{
+"order": 1764,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 881,
+"p": 881,
+"k": 1
+},
+{
+"order": 1772,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1780,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1788,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1787,
+"p": 1787,
+"k": 1
+},
+{
+"order": 1828,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1836,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1844,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1852,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1860,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 929,
+"p": 929,
+"k": 1
+},
+{
+"order": 1868,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1867,
+"p": 1867,
+"k": 1
+},
+{
+"order": 1876,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 937,
+"p": 937,
+"k": 1
+},
+{
+"order": 1884,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 941,
+"p": 941,
+"k": 1
+},
+{
+"order": 1892,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1900,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1916,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1924,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 961,
+"p": 31,
+"k": 2
+},
+{
+"order": 1940,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1972,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 1980,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1979,
+"p": 1979,
+"k": 1
+},
+{
+"order": 1988,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 1987,
+"p": 1987,
+"k": 1
+},
+{
+"order": 1996,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 997,
+"p": 997,
+"k": 1
+},
+{
+"order": 2004,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 2003,
+"p": 2003,
+"k": 1
+},
+{
+"order": 2012,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 2011,
+"p": 2011,
+"k": 1
+},
+{
+"order": 2020,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1009,
+"p": 1009,
+"k": 1
+},
+{
+"order": 2028,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 2027,
+"p": 2027,
+"k": 1
+},
+{
+"order": 2036,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2044,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1021,
+"p": 1021,
+"k": 1
+},
+{
+"order": 2084,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 2083,
+"p": 2083,
+"k": 1
+},
+{
+"order": 2092,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2108,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2116,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2124,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1061,
+"p": 1061,
+"k": 1
+},
+{
+"order": 2140,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1069,
+"p": 1069,
+"k": 1
+},
+{
+"order": 2148,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2156,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2172,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2180,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 2179,
+"p": 2179,
+"k": 1
+},
+{
+"order": 2196,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1097,
+"p": 1097,
+"k": 1
+},
+{
+"order": 2228,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2236,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1117,
+"p": 1117,
+"k": 1
+},
+{
+"order": 2244,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 2243,
+"p": 2243,
+"k": 1
+},
+{
+"order": 2252,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 2251,
+"p": 2251,
+"k": 1
+},
+{
+"order": 2260,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1129,
+"p": 1129,
+"k": 1
+},
+{
+"order": 2268,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 2267,
+"p": 2267,
+"k": 1
+},
+{
+"order": 2276,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2284,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2292,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2300,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2340,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 2339,
+"p": 2339,
+"k": 1
+},
+{
+"order": 2348,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 2347,
+"p": 2347,
+"k": 1
+},
+{
+"order": 2364,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1181,
+"p": 1181,
+"k": 1
+},
+{
+"order": 2372,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 2371,
+"p": 2371,
+"k": 1
+},
+{
+"order": 2380,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2396,
+"classification": "initial modular",
+"construction": "quadratic-character quadruple"
+},
+{
+"order": 2404,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1201,
+"p": 1201,
+"k": 1
+},
+{
+"order": 2412,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 2411,
+"p": 2411,
+"k": 1
+},
+{
+"order": 2428,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1213,
+"p": 1213,
+"k": 1
+},
+{
+"order": 2436,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1217,
+"p": 1217,
+"k": 1
+},
+{
+"order": 2452,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2484,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2492,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2500,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1249,
+"p": 1249,
+"k": 1
+},
+{
+"order": 2508,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2516,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2524,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2532,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 2531,
+"p": 2531,
+"k": 1
+},
+{
+"order": 2540,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 2539,
+"p": 2539,
+"k": 1
+},
+{
+"order": 2548,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2556,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1277,
+"p": 1277,
+"k": 1
+},
+{
+"order": 2596,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1297,
+"p": 1297,
+"k": 1
+},
+{
+"order": 2620,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2628,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2636,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2652,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2660,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 2659,
+"p": 2659,
+"k": 1
+},
+{
+"order": 2668,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2692,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2708,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 2707,
+"p": 2707,
+"k": 1
+},
+{
+"order": 2740,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1369,
+"p": 37,
+"k": 2
+},
+{
+"order": 2748,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1373,
+"p": 1373,
+"k": 1
+},
+{
+"order": 2756,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2764,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1381,
+"p": 1381,
+"k": 1
+},
+{
+"order": 2772,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2780,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2788,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2796,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2804,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 2803,
+"p": 2803,
+"k": 1
+},
+{
+"order": 2812,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2852,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 2851,
+"p": 2851,
+"k": 1
+},
+{
+"order": 2876,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 2884,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2892,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2908,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1453,
+"p": 1453,
+"k": 1
+},
+{
+"order": 2916,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2924,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2948,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 2964,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 2963,
+"p": 2963,
+"k": 1
+},
+{
+"order": 2996,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3004,
+"classification": "later modular",
+"construction": "dyadic rank-8 inflation"
+},
+{
+"order": 3012,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 3011,
+"p": 3011,
+"k": 1
+},
+{
+"order": 3020,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 3019,
+"p": 3019,
+"k": 1
+},
+{
+"order": 3028,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3036,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3044,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3052,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3060,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3068,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 3067,
+"p": 3067,
+"k": 1
+},
+{
+"order": 3108,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1553,
+"p": 1553,
+"k": 1
+},
+{
+"order": 3140,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3148,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3164,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 3163,
+"p": 3163,
+"k": 1
+},
+{
+"order": 3172,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3204,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 3203,
+"p": 3203,
+"k": 1
+},
+{
+"order": 3220,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1609,
+"p": 1609,
+"k": 1
+},
+{
+"order": 3252,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 3251,
+"p": 3251,
+"k": 1
+},
+{
+"order": 3260,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 3259,
+"p": 3259,
+"k": 1
+},
+{
+"order": 3268,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3276,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1637,
+"p": 1637,
+"k": 1
+},
+{
+"order": 3284,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3292,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3300,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 3299,
+"p": 3299,
+"k": 1
+},
+{
+"order": 3308,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 3307,
+"p": 3307,
+"k": 1
+},
+{
+"order": 3316,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1657,
+"p": 1657,
+"k": 1
+},
+{
+"order": 3324,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 3323,
+"p": 3323,
+"k": 1
+},
+{
+"order": 3364,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1681,
+"p": 41,
+"k": 2
+},
+{
+"order": 3396,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1697,
+"p": 1697,
+"k": 1
+},
+{
+"order": 3428,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3460,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3476,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3508,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1753,
+"p": 1753,
+"k": 1
+},
+{
+"order": 3516,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3524,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3532,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3540,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 3539,
+"p": 3539,
+"k": 1
+},
+{
+"order": 3548,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 3547,
+"p": 3547,
+"k": 1
+},
+{
+"order": 3556,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1777,
+"p": 1777,
+"k": 1
+},
+{
+"order": 3564,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3572,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 3571,
+"p": 3571,
+"k": 1
+},
+{
+"order": 3580,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1789,
+"p": 1789,
+"k": 1
+},
+{
+"order": 3620,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3652,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3684,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3716,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3732,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3764,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3772,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3780,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 3779,
+"p": 3779,
+"k": 1
+},
+{
+"order": 3788,
+"classification": "later modular",
+"construction": "character quadruple + GS"
+},
+{
+"order": 3796,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3804,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 3803,
+"p": 3803,
+"k": 1
+},
+{
+"order": 3812,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3820,
+"classification": "later modular",
+"construction": "product-character quadruple + GS"
+},
+{
+"order": 3828,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1913,
+"p": 1913,
+"k": 1
+},
+{
+"order": 3836,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3908,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 3907,
+"p": 3907,
+"k": 1
+},
+{
+"order": 3940,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3972,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 3988,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 1993,
+"p": 1993,
+"k": 1
+},
+{
+"order": 4020,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 4019,
+"p": 4019,
+"k": 1
+},
+{
+"order": 4028,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 4027,
+"p": 4027,
+"k": 1
+},
+{
+"order": 4036,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2017,
+"p": 2017,
+"k": 1
+},
+{
+"order": 4044,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4052,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 4051,
+"p": 4051,
+"k": 1
+},
+{
+"order": 4060,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2029,
+"p": 2029,
+"k": 1
+},
+{
+"order": 4076,
+"classification": "later modular",
+"construction": "complex inflation"
+},
+{
+"order": 4084,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4092,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 4091,
+"p": 4091,
+"k": 1
+},
+{
+"order": 4164,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2081,
+"p": 2081,
+"k": 1
+},
+{
+"order": 4196,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4228,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2113,
+"p": 2113,
+"k": 1
+},
+{
+"order": 4244,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 4243,
+"p": 4243,
+"k": 1
+},
+{
+"order": 4276,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2137,
+"p": 2137,
+"k": 1
+},
+{
+"order": 4284,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 4283,
+"p": 4283,
+"k": 1
+},
+{
+"order": 4292,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4300,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4308,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2153,
+"p": 2153,
+"k": 1
+},
+{
+"order": 4316,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4332,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4340,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 4339,
+"p": 4339,
+"k": 1
+},
+{
+"order": 4348,
+"classification": "later modular",
+"construction": "conference inflation"
+},
+{
+"order": 4420,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2209,
+"p": 47,
+"k": 2
+},
+{
+"order": 4452,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 4451,
+"p": 4451,
+"k": 1
+},
+{
+"order": 4484,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 4483,
+"p": 4483,
+"k": 1
+},
+{
+"order": 4500,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4532,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4540,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2269,
+"p": 2269,
+"k": 1
+},
+{
+"order": 4548,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 4547,
+"p": 4547,
+"k": 1
+},
+{
+"order": 4556,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4564,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2281,
+"p": 2281,
+"k": 1
+},
+{
+"order": 4572,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4588,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2293,
+"p": 2293,
+"k": 1
+},
+{
+"order": 4596,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2297,
+"p": 2297,
+"k": 1
+},
+{
+"order": 4604,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 4603,
+"p": 4603,
+"k": 1
+},
+{
+"order": 4676,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 4708,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4740,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4756,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2377,
+"p": 2377,
+"k": 1
+},
+{
+"order": 4788,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 4787,
+"p": 4787,
+"k": 1
+},
+{
+"order": 4796,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4804,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2401,
+"p": 7,
+"k": 4
+},
+{
+"order": 4812,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4820,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4828,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4844,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4852,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4860,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4932,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 4931,
+"p": 4931,
+"k": 1
+},
+{
+"order": 4964,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 4996,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5012,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 5011,
+"p": 5011,
+"k": 1
+},
+{
+"order": 5044,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2521,
+"p": 2521,
+"k": 1
+},
+{
+"order": 5052,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 5051,
+"p": 5051,
+"k": 1
+},
+{
+"order": 5060,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 5059,
+"p": 5059,
+"k": 1
+},
+{
+"order": 5068,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5076,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5084,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5100,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 5099,
+"p": 5099,
+"k": 1
+},
+{
+"order": 5108,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 5107,
+"p": 5107,
+"k": 1
+},
+{
+"order": 5116,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2557,
+"p": 2557,
+"k": 1
+},
+{
+"order": 5188,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2593,
+"p": 2593,
+"k": 1
+},
+{
+"order": 5220,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2609,
+"p": 2609,
+"k": 1
+},
+{
+"order": 5252,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5268,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2633,
+"p": 2633,
+"k": 1
+},
+{
+"order": 5300,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5308,
+"classification": "later modular",
+"construction": "dyadic rank-8 inflation"
+},
+{
+"order": 5316,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2657,
+"p": 2657,
+"k": 1
+},
+{
+"order": 5324,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 5323,
+"p": 5323,
+"k": 1
+},
+{
+"order": 5332,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5340,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5356,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2677,
+"p": 2677,
+"k": 1
+},
+{
+"order": 5364,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5372,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5444,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 5443,
+"p": 5443,
+"k": 1
+},
+{
+"order": 5476,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5508,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 5507,
+"p": 5507,
+"k": 1
+},
+{
+"order": 5524,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5556,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2777,
+"p": 2777,
+"k": 1
+},
+{
+"order": 5564,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 5563,
+"p": 5563,
+"k": 1
+},
+{
+"order": 5572,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5580,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2789,
+"p": 2789,
+"k": 1
+},
+{
+"order": 5588,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5596,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2797,
+"p": 2797,
+"k": 1
+},
+{
+"order": 5612,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5620,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2809,
+"p": 53,
+"k": 2
+},
+{
+"order": 5628,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5700,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5732,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5780,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 5779,
+"p": 5779,
+"k": 1
+},
+{
+"order": 5812,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5820,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2909,
+"p": 2909,
+"k": 1
+},
+{
+"order": 5828,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 5827,
+"p": 5827,
+"k": 1
+},
+{
+"order": 5836,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 2917,
+"p": 2917,
+"k": 1
+},
+{
+"order": 5844,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 5843,
+"p": 5843,
+"k": 1
+},
+{
+"order": 5852,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 5851,
+"p": 5851,
+"k": 1
+},
+{
+"order": 5868,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 5867,
+"p": 5867,
+"k": 1
+},
+{
+"order": 5876,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5884,
+"classification": "later modular",
+"construction": "lexicographic / amicable inflation"
+},
+{
+"order": 5956,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 5988,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 5987,
+"p": 5987,
+"k": 1
+},
+{
+"order": 6036,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 6068,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 6067,
+"p": 6067,
+"k": 1
+},
+{
+"order": 6076,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 3037,
+"p": 3037,
+"k": 1
+},
+{
+"order": 6084,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 3041,
+"p": 3041,
+"k": 1
+},
+{
+"order": 6092,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 6091,
+"p": 6091,
+"k": 1
+},
+{
+"order": 6100,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 3049,
+"p": 3049,
+"k": 1
+},
+{
+"order": 6108,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 6124,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 3061,
+"p": 3061,
+"k": 1
+},
+{
+"order": 6132,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 6131,
+"p": 6131,
+"k": 1
+},
+{
+"order": 6140,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 6212,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 6211,
+"p": 6211,
+"k": 1
+},
+{
+"order": 6244,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 3121,
+"p": 3121,
+"k": 1
+},
+{
+"order": 6292,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 6324,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 6323,
+"p": 6323,
+"k": 1
+},
+{
+"order": 6332,
+"classification": "later modular",
+"construction": "iterated inflation"
+},
+{
+"order": 6340,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 3169,
+"p": 3169,
+"k": 1
+},
+{
+"order": 6348,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 6356,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 6364,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 3181,
+"p": 3181,
+"k": 1
+},
+{
+"order": 6380,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 6379,
+"p": 6379,
+"k": 1
+},
+{
+"order": 6388,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 6396,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 6500,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 6548,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 6547,
+"p": 6547,
+"k": 1
+},
+{
+"order": 6580,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 6588,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 6604,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 3301,
+"p": 3301,
+"k": 1
+},
+{
+"order": 6612,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 6620,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 6619,
+"p": 6619,
+"k": 1
+},
+{
+"order": 6636,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 6644,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 6652,
+"classification": "later modular",
+"construction": "conference inflation"
+},
+{
+"order": 6756,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 6804,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 6803,
+"p": 6803,
+"k": 1
+},
+{
+"order": 6836,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 6844,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 6860,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 6859,
+"p": 19,
+"k": 3
+},
+{
+"order": 6868,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 3433,
+"p": 3433,
+"k": 1
+},
+{
+"order": 6876,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 6892,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 6900,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 6899,
+"p": 6899,
+"k": 1
+},
+{
+"order": 6908,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 6907,
+"p": 6907,
+"k": 1
+},
+{
+"order": 7012,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 7060,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 3529,
+"p": 3529,
+"k": 1
+},
+{
+"order": 7092,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 7100,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 7116,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 3557,
+"p": 3557,
+"k": 1
+},
+{
+"order": 7124,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 7132,
+"classification": "later modular",
+"construction": "character quadruple + GS"
+},
+{
+"order": 7148,
+"classification": "later modular",
+"construction": "complex inflation"
+},
+{
+"order": 7156,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 7164,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 3581,
+"p": 3581,
+"k": 1
+},
+{
+"order": 7268,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 7316,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 7348,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 3673,
+"p": 3673,
+"k": 1
+},
+{
+"order": 7356,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 3677,
+"p": 3677,
+"k": 1
+},
+{
+"order": 7372,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 7380,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 7388,
+"classification": "later modular",
+"construction": "lexicographic / amicable inflation"
+},
+{
+"order": 7404,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 3701,
+"p": 3701,
+"k": 1
+},
+{
+"order": 7412,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 7411,
+"p": 7411,
+"k": 1
+},
+{
+"order": 7420,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 3709,
+"p": 3709,
+"k": 1
+},
+{
+"order": 7572,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 7604,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 7603,
+"p": 7603,
+"k": 1
+},
+{
+"order": 7612,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 7628,
+"classification": "later modular",
+"construction": "lexicographic / amicable inflation"
+},
+{
+"order": 7636,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 7644,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 7643,
+"p": 7643,
+"k": 1
+},
+{
+"order": 7660,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 7668,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 3833,
+"p": 3833,
+"k": 1
+},
+{
+"order": 7676,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 7828,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 7860,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 3929,
+"p": 3929,
+"k": 1
+},
+{
+"order": 7868,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 7867,
+"p": 7867,
+"k": 1
+},
+{
+"order": 7884,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 7883,
+"p": 7883,
+"k": 1
+},
+{
+"order": 7892,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 7900,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 7916,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 7924,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 7932,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 8084,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 8116,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 4057,
+"p": 4057,
+"k": 1
+},
+{
+"order": 8124,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 8123,
+"p": 8123,
+"k": 1
+},
+{
+"order": 8140,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 8148,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 8147,
+"p": 8147,
+"k": 1
+},
+{
+"order": 8156,
+"classification": "later modular",
+"construction": "conference inflation"
+},
+{
+"order": 8172,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 8171,
+"p": 8171,
+"k": 1
+},
+{
+"order": 8180,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 8179,
+"p": 8179,
+"k": 1
+},
+{
+"order": 8188,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 4093,
+"p": 4093,
+"k": 1
+},
+{
+"order": 8340,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 8372,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 8380,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 8396,
+"classification": "later modular",
+"construction": "bordered GS"
+},
+{
+"order": 8404,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 4201,
+"p": 4201,
+"k": 1
+},
+{
+"order": 8412,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 8428,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 8436,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 4217,
+"p": 4217,
+"k": 1
+},
+{
+"order": 8444,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 8443,
+"p": 8443,
+"k": 1
+},
+{
+"order": 8596,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 4297,
+"p": 4297,
+"k": 1
+},
+{
+"order": 8628,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 8627,
+"p": 8627,
+"k": 1
+},
+{
+"order": 8636,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 8652,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 8660,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 8668,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 8684,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 8692,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 8700,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 8699,
+"p": 8699,
+"k": 1
+},
+{
+"order": 8852,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 8884,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 4441,
+"p": 4441,
+"k": 1
+},
+{
+"order": 8892,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 8908,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 8916,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 4457,
+"p": 4457,
+"k": 1
+},
+{
+"order": 8924,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 8923,
+"p": 8923,
+"k": 1
+},
+{
+"order": 8940,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 8948,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 8956,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 9108,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 9140,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 9148,
+"classification": "later modular",
+"construction": "character quadruple + GS"
+},
+{
+"order": 9164,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 9172,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 9180,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 9196,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 4597,
+"p": 4597,
+"k": 1
+},
+{
+"order": 9204,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 9203,
+"p": 9203,
+"k": 1
+},
+{
+"order": 9212,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 9364,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 9396,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 9404,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 9403,
+"p": 9403,
+"k": 1
+},
+{
+"order": 9420,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 9419,
+"p": 9419,
+"k": 1
+},
+{
+"order": 9428,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 9436,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 9452,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 9460,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 4729,
+"p": 4729,
+"k": 1
+},
+{
+"order": 9468,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 9467,
+"p": 9467,
+"k": 1
+},
+{
+"order": 9620,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 9619,
+"p": 9619,
+"k": 1
+},
+{
+"order": 9652,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 9660,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 9676,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 9684,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 9692,
+"classification": "later modular",
+"construction": "character quadruple + GS"
+},
+{
+"order": 9708,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 9716,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 9724,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 4861,
+"p": 4861,
+"k": 1
+},
+{
+"order": 9876,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 4937,
+"p": 4937,
+"k": 1
+},
+{
+"order": 9908,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 9907,
+"p": 9907,
+"k": 1
+},
+{
+"order": 9916,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 4957,
+"p": 4957,
+"k": 1
+},
+{
+"order": 9932,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "I",
+"q": 9931,
+"p": 9931,
+"k": 1
+},
+{
+"order": 9940,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 4969,
+"p": 4969,
+"k": 1
+},
+{
+"order": 9948,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)",
+"paley": "II",
+"q": 4973,
+"p": 4973,
+"k": 1
+},
+{
+"order": 9964,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 9972,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 9980,
+"classification": "classical existence",
+"construction": "Survey Table 5 complement (ordinary H)"
+},
+{
+"order": 10132,
+"classification": "later modular",
+"construction": "quaternion product + GS"
+},
+{
+"order": 10164,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 10163,
+"p": 10163,
+"k": 1
+},
+{
+"order": 10172,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 10188,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 10196,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 10204,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 5101,
+"p": 5101,
+"k": 1
+},
+{
+"order": 10220,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 10228,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 5113,
+"p": 5113,
+"k": 1
+},
+{
+"order": 10236,
+"classification": "later modular",
+"construction": "octonion inflation"
+},
+{
+"order": 10388,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 10420,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 5209,
+"p": 5209,
+"k": 1
+},
+{
+"order": 10428,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 10427,
+"p": 10427,
+"k": 1
+},
+{
+"order": 10444,
+"classification": "later modular",
+"construction": "product-character quadruple + GS"
+},
+{
+"order": 10452,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 10460,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 10459,
+"p": 10459,
+"k": 1
+},
+{
+"order": 10476,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 5237,
+"p": 5237,
+"k": 1
+},
+{
+"order": 10484,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 10492,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 10644,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 10676,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 10684,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 10700,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 10708,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 10716,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 10732,
+"classification": "later modular",
+"construction": "character quadruple + GS"
+},
+{
+"order": 10740,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 10739,
+"p": 10739,
+"k": 1
+},
+{
+"order": 10748,
+"classification": "later modular",
+"construction": "octonion inflation"
+},
+{
+"order": 10900,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 5449,
+"p": 5449,
+"k": 1
+},
+{
+"order": 10932,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 10940,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 10939,
+"p": 10939,
+"k": 1
+},
+{
+"order": 10956,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 5477,
+"p": 5477,
+"k": 1
+},
+{
+"order": 10964,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 10972,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 10988,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 10987,
+"p": 10987,
+"k": 1
+},
+{
+"order": 10996,
+"classification": "later modular",
+"construction": "character quadruple + GS"
+},
+{
+"order": 11004,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 11003,
+"p": 11003,
+"k": 1
+},
+{
+"order": 11156,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 11188,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 11196,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 11212,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 11220,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 11228,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 11244,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 11243,
+"p": 11243,
+"k": 1
+},
+{
+"order": 11252,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 11251,
+"p": 11251,
+"k": 1
+},
+{
+"order": 11260,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 11412,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 11411,
+"p": 11411,
+"k": 1
+},
+{
+"order": 11444,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 11443,
+"p": 11443,
+"k": 1
+},
+{
+"order": 11452,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 11468,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 11467,
+"p": 11467,
+"k": 1
+},
+{
+"order": 11476,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 5737,
+"p": 5737,
+"k": 1
+},
+{
+"order": 11484,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 11483,
+"p": 11483,
+"k": 1
+},
+{
+"order": 11500,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 5749,
+"p": 5749,
+"k": 1
+},
+{
+"order": 11508,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 11516,
+"classification": "later modular",
+"construction": "octonion inflation"
+},
+{
+"order": 11668,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 11700,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 11699,
+"p": 11699,
+"k": 1
+},
+{
+"order": 11708,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 11724,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 5861,
+"p": 5861,
+"k": 1
+},
+{
+"order": 11732,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 11731,
+"p": 11731,
+"k": 1
+},
+{
+"order": 11740,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 5869,
+"p": 5869,
+"k": 1
+},
+{
+"order": 11756,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 11764,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 5881,
+"p": 5881,
+"k": 1
+},
+{
+"order": 11772,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 11924,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 11923,
+"p": 11923,
+"k": 1
+},
+{
+"order": 11956,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 11964,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 5981,
+"p": 5981,
+"k": 1
+},
+{
+"order": 11980,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 11988,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 11987,
+"p": 11987,
+"k": 1
+},
+{
+"order": 11996,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 12012,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 12011,
+"p": 12011,
+"k": 1
+},
+{
+"order": 12020,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 12028,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 12180,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 6089,
+"p": 6089,
+"k": 1
+},
+{
+"order": 12212,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 12211,
+"p": 12211,
+"k": 1
+},
+{
+"order": 12220,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 12236,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 12244,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 6121,
+"p": 6121,
+"k": 1
+},
+{
+"order": 12252,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 12251,
+"p": 12251,
+"k": 1
+},
+{
+"order": 12268,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 6133,
+"p": 6133,
+"k": 1
+},
+{
+"order": 12276,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 12284,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 12436,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 6217,
+"p": 6217,
+"k": 1
+},
+{
+"order": 12468,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 12476,
+"classification": "later modular",
+"construction": "iterated inflation"
+},
+{
+"order": 12492,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 12491,
+"p": 12491,
+"k": 1
+},
+{
+"order": 12500,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 12508,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 12524,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 12532,
+"classification": "later modular",
+"construction": "conference inflation"
+},
+{
+"order": 12540,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 12539,
+"p": 12539,
+"k": 1
+},
+{
+"order": 12692,
+"classification": "later modular",
+"construction": "product-character quadruple + GS"
+},
+{
+"order": 12724,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 6361,
+"p": 6361,
+"k": 1
+},
+{
+"order": 12732,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 12748,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 6373,
+"p": 6373,
+"k": 1
+},
+{
+"order": 12756,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 12764,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 12763,
+"p": 12763,
+"k": 1
+},
+{
+"order": 12780,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 6389,
+"p": 6389,
+"k": 1
+},
+{
+"order": 12788,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 12796,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 6397,
+"p": 6397,
+"k": 1
+},
+{
+"order": 12948,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 6473,
+"p": 6473,
+"k": 1
+},
+{
+"order": 12980,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 12979,
+"p": 12979,
+"k": 1
+},
+{
+"order": 12988,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 13004,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 13003,
+"p": 13003,
+"k": 1
+},
+{
+"order": 13012,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 13020,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 13036,
+"classification": "later modular",
+"construction": "character quadruple + GS"
+},
+{
+"order": 13044,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 13043,
+"p": 13043,
+"k": 1
+},
+{
+"order": 13204,
+"classification": "later modular",
+"construction": "character quadruple + GS"
+},
+{
+"order": 13236,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 13244,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 13260,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 13259,
+"p": 13259,
+"k": 1
+},
+{
+"order": 13268,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 13267,
+"p": 13267,
+"k": 1
+},
+{
+"order": 13276,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 6637,
+"p": 6637,
+"k": 1
+},
+{
+"order": 13292,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 13291,
+"p": 13291,
+"k": 1
+},
+{
+"order": 13300,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 13460,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 13492,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 13500,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 13499,
+"p": 13499,
+"k": 1
+},
+{
+"order": 13516,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 13524,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 13523,
+"p": 13523,
+"k": 1
+},
+{
+"order": 13532,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 13548,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 13556,
+"classification": "later modular",
+"construction": "conference inflation"
+},
+{
+"order": 13716,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 6857,
+"p": 6857,
+"k": 1
+},
+{
+"order": 13748,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 13756,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 13772,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 13780,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 6889,
+"p": 83,
+"k": 2
+},
+{
+"order": 13788,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 13804,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 13812,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 13972,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 14004,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 7001,
+"p": 7001,
+"k": 1
+},
+{
+"order": 14012,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 14011,
+"p": 14011,
+"k": 1
+},
+{
+"order": 14028,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 7013,
+"p": 7013,
+"k": 1
+},
+{
+"order": 14036,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 14044,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 14060,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 14068,
+"classification": "later modular",
+"construction": "character quadruple + GS"
+},
+{
+"order": 14228,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 14260,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 7129,
+"p": 7129,
+"k": 1
+},
+{
+"order": 14268,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 14284,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 14292,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 14300,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 14316,
+"classification": "later modular",
+"construction": "octonion inflation"
+},
+{
+"order": 14324,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 14323,
+"p": 14323,
+"k": 1
+},
+{
+"order": 14484,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 14516,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 14524,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 14540,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 14548,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 14556,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 14572,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 14740,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 7369,
+"p": 7369,
+"k": 1
+},
+{
+"order": 14772,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 14771,
+"p": 14771,
+"k": 1
+},
+{
+"order": 14780,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 14779,
+"p": 14779,
+"k": 1
+},
+{
+"order": 14796,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 14804,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 14812,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 14828,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 14827,
+"p": 14827,
+"k": 1
+},
+{
+"order": 14996,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 15028,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 15036,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 7517,
+"p": 7517,
+"k": 1
+},
+{
+"order": 15052,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 15060,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 7529,
+"p": 7529,
+"k": 1
+},
+{
+"order": 15068,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 15084,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 15083,
+"p": 15083,
+"k": 1
+},
+{
+"order": 15252,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 15284,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 15292,
+"classification": "later modular",
+"construction": "character quadruple + GS"
+},
+{
+"order": 15308,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 15307,
+"p": 15307,
+"k": 1
+},
+{
+"order": 15316,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 15324,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 15340,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 7669,
+"p": 7669,
+"k": 1
+},
+{
+"order": 15508,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 7753,
+"p": 7753,
+"k": 1
+},
+{
+"order": 15540,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 15548,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 15564,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 15572,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 15580,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 7789,
+"p": 7789,
+"k": 1
+},
+{
+"order": 15596,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 15764,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 15796,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 15804,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 15803,
+"p": 15803,
+"k": 1
+},
+{
+"order": 15820,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 15828,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 15836,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 15852,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 16020,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 8009,
+"p": 8009,
+"k": 1
+},
+{
+"order": 16052,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 16060,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 16076,
+"classification": "later modular",
+"construction": "character quadruple + GS"
+},
+{
+"order": 16084,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 16092,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 16091,
+"p": 16091,
+"k": 1
+},
+{
+"order": 16108,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 8053,
+"p": 8053,
+"k": 1
+},
+{
+"order": 16276,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 16308,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 16316,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 16332,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 16340,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 16339,
+"p": 16339,
+"k": 1
+},
+{
+"order": 16348,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 16364,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 16363,
+"p": 16363,
+"k": 1
+},
+{
+"order": 16532,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 16564,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 16572,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 16588,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 8293,
+"p": 8293,
+"k": 1
+},
+{
+"order": 16596,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 8297,
+"p": 8297,
+"k": 1
+},
+{
+"order": 16604,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 16603,
+"p": 16603,
+"k": 1
+},
+{
+"order": 16620,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 16619,
+"p": 16619,
+"k": 1
+},
+{
+"order": 16788,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 16787,
+"p": 16787,
+"k": 1
+},
+{
+"order": 16820,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 16828,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 16844,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 16843,
+"p": 16843,
+"k": 1
+},
+{
+"order": 16852,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 16860,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 8429,
+"p": 8429,
+"k": 1
+},
+{
+"order": 16876,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 17044,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 8521,
+"p": 8521,
+"k": 1
+},
+{
+"order": 17076,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 8537,
+"p": 8537,
+"k": 1
+},
+{
+"order": 17084,
+"classification": "initial modular",
+"construction": "quadratic-character quadruple"
+},
+{
+"order": 17100,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 17099,
+"p": 17099,
+"k": 1
+},
+{
+"order": 17108,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 17107,
+"p": 17107,
+"k": 1
+},
+{
+"order": 17116,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 17132,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 17300,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 17299,
+"p": 17299,
+"k": 1
+},
+{
+"order": 17332,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 17340,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 8669,
+"p": 8669,
+"k": 1
+},
+{
+"order": 17356,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 8677,
+"p": 8677,
+"k": 1
+},
+{
+"order": 17364,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 8681,
+"p": 8681,
+"k": 1
+},
+{
+"order": 17372,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 17388,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 17387,
+"p": 17387,
+"k": 1
+},
+{
+"order": 17556,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 17588,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 17596,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 17612,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 17620,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 17628,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 17627,
+"p": 17627,
+"k": 1
+},
+{
+"order": 17644,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 8821,
+"p": 8821,
+"k": 1
+},
+{
+"order": 17844,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 17852,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 17851,
+"p": 17851,
+"k": 1
+},
+{
+"order": 17868,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 8933,
+"p": 8933,
+"k": 1
+},
+{
+"order": 17876,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 17884,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 8941,
+"p": 8941,
+"k": 1
+},
+{
+"order": 17900,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 18100,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 9049,
+"p": 9049,
+"k": 1
+},
+{
+"order": 18108,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 18124,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 18132,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 18131,
+"p": 18131,
+"k": 1
+},
+{
+"order": 18140,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 18156,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 18356,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 18364,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 9181,
+"p": 9181,
+"k": 1
+},
+{
+"order": 18380,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 18379,
+"p": 18379,
+"k": 1
+},
+{
+"order": 18388,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 18412,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 18612,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 18620,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 18636,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 18644,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 18668,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 18868,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 9433,
+"p": 9433,
+"k": 1
+},
+{
+"order": 18876,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 9437,
+"p": 9437,
+"k": 1
+},
+{
+"order": 18892,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 18924,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 9461,
+"p": 9461,
+"k": 1
+},
+{
+"order": 19124,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 19132,
+"classification": "initial modular",
+"construction": "quadratic-character quadruple"
+},
+{
+"order": 19148,
+"classification": "later modular",
+"construction": "bordered GS"
+},
+{
+"order": 19180,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 19380,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 19379,
+"p": 19379,
+"k": 1
+},
+{
+"order": 19388,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 19387,
+"p": 19387,
+"k": 1
+},
+{
+"order": 19404,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 19403,
+"p": 19403,
+"k": 1
+},
+{
+"order": 19436,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 19636,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 9817,
+"p": 9817,
+"k": 1
+},
+{
+"order": 19644,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 19660,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 9829,
+"p": 9829,
+"k": 1
+},
+{
+"order": 19692,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 19892,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 19891,
+"p": 19891,
+"k": 1
+},
+{
+"order": 19900,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 9949,
+"p": 9949,
+"k": 1
+},
+{
+"order": 19916,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 19948,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 9973,
+"p": 9973,
+"k": 1
+},
+{
+"order": 20148,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 20147,
+"p": 20147,
+"k": 1
+},
+{
+"order": 20156,
+"classification": "initial modular",
+"construction": "quadratic-character quadruple"
+},
+{
+"order": 20172,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 20204,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 20404,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 10201,
+"p": 101,
+"k": 2
+},
+{
+"order": 20412,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 20411,
+"p": 20411,
+"k": 1
+},
+{
+"order": 20428,
+"classification": "later modular",
+"construction": "weighted arbitrary-corner inflation"
+},
+{
+"order": 20460,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 20660,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 20668,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 10333,
+"p": 10333,
+"k": 1
+},
+{
+"order": 20684,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 20716,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 10357,
+"p": 10357,
+"k": 1
+},
+{
+"order": 20916,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 10457,
+"p": 10457,
+"k": 1
+},
+{
+"order": 20924,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 20940,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 20939,
+"p": 20939,
+"k": 1
+},
+{
+"order": 20972,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 21172,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 21180,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 21179,
+"p": 21179,
+"k": 1
+},
+{
+"order": 21196,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 10597,
+"p": 10597,
+"k": 1
+},
+{
+"order": 21228,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 21227,
+"p": 21227,
+"k": 1
+},
+{
+"order": 21428,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 21436,
+"classification": "later modular",
+"construction": "iterated inflation"
+},
+{
+"order": 21452,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 21484,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 21684,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 21683,
+"p": 21683,
+"k": 1
+},
+{
+"order": 21708,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 10853,
+"p": 10853,
+"k": 1
+},
+{
+"order": 21740,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 21739,
+"p": 21739,
+"k": 1
+},
+{
+"order": 21940,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 21964,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 21996,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 22252,
+"classification": "later modular",
+"construction": "character quadruple + GS"
+},
+{
+"order": 22508,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 22764,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 23020,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 23276,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 23532,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 23531,
+"p": 23531,
+"k": 1
+},
+{
+"order": 23788,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 24044,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 24043,
+"p": 24043,
+"k": 1
+},
+{
+"order": 24300,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 12149,
+"p": 12149,
+"k": 1
+},
+{
+"order": 24556,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 12277,
+"p": 12277,
+"k": 1
+},
+{
+"order": 24812,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 25068,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 25324,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 25580,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 25579,
+"p": 25579,
+"k": 1
+},
+{
+"order": 25836,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 12917,
+"p": 12917,
+"k": 1
+},
+{
+"order": 26092,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 26348,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 26347,
+"p": 26347,
+"k": 1
+},
+{
+"order": 26604,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 26860,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 27116,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 27372,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 27628,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 27884,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 27883,
+"p": 27883,
+"k": 1
+},
+{
+"order": 28140,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 28396,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 14197,
+"p": 14197,
+"k": 1
+},
+{
+"order": 28652,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 28908,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 29164,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 29420,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 29676,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 29932,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 30188,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 30187,
+"p": 30187,
+"k": 1
+},
+{
+"order": 30444,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 30700,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 15349,
+"p": 15349,
+"k": 1
+},
+{
+"order": 30956,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 31212,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 31468,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 15733,
+"p": 15733,
+"k": 1
+},
+{
+"order": 31724,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 31723,
+"p": 31723,
+"k": 1
+},
+{
+"order": 31980,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 32236,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 32492,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 32491,
+"p": 32491,
+"k": 1
+},
+{
+"order": 32748,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 33004,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 33260,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 33516,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 33772,
+"classification": "later modular",
+"construction": "character quadruple + GS"
+},
+{
+"order": 34028,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 34284,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 34283,
+"p": 34283,
+"k": 1
+},
+{
+"order": 34540,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 34796,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 35052,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 35051,
+"p": 35051,
+"k": 1
+},
+{
+"order": 35308,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 35564,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 35820,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 17909,
+"p": 17909,
+"k": 1
+},
+{
+"order": 36076,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 36332,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 36588,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 36587,
+"p": 36587,
+"k": 1
+},
+{
+"order": 36844,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 37100,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 37356,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 37612,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 37868,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 38124,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 38380,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 38636,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 38892,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 38891,
+"p": 38891,
+"k": 1
+},
+{
+"order": 39148,
+"classification": "later modular",
+"construction": "character quadruple + GS"
+},
+{
+"order": 39404,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 39660,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 39659,
+"p": 39659,
+"k": 1
+},
+{
+"order": 39916,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 40172,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 40428,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 40427,
+"p": 40427,
+"k": 1
+},
+{
+"order": 40684,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 20341,
+"p": 20341,
+"k": 1
+},
+{
+"order": 40940,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 40939,
+"p": 40939,
+"k": 1
+},
+{
+"order": 41196,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 41452,
+"classification": "initial modular",
+"construction": "product-character quadruple"
+},
+{
+"order": 41708,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 41964,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 20981,
+"p": 20981,
+"k": 1
+},
+{
+"order": 42220,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 42476,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 42732,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 42988,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 21493,
+"p": 21493,
+"k": 1
+},
+{
+"order": 43244,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 43500,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 43499,
+"p": 43499,
+"k": 1
+},
+{
+"order": 43756,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 44012,
+"classification": "later modular",
+"construction": "rank-2/4 inflation"
+},
+{
+"order": 44268,
+"classification": "classical existence",
+"construction": "Paley I (Survey Tables 3-4)",
+"paley": "I",
+"q": 44267,
+"p": 44267,
+"k": 1
+},
+{
+"order": 44524,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 44780,
+"classification": "later modular",
+"construction": "multigroup GS"
+},
+{
+"order": 45036,
+"classification": "classical existence",
+"construction": "Paley-Miyamoto blocks (Survey Tables 3-4)"
+},
+{
+"order": 45292,
+"classification": "classical existence",
+"construction": "Cooper-Wallis (Survey Tables 3-4)"
+},
+{
+"order": 45548,
+"classification": "later modular",
+"construction": "quaternion product + GS"
+},
+{
+"order": 45804,
+"classification": "classical existence",
+"construction": "Paley II (Survey Tables 3-4)",
+"paley": "II",
+"q": 22901,
+"p": 22901,
+"k": 1
+}
+]

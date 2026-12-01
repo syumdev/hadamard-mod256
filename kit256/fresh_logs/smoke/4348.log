@@ -1,0 +1,4 @@
+PASS patch 4348 seed 126 r 125 layout [('13+', 2), ('13-', 2), ('13+', 2), ('13-', 2), ('5+', 1), ('5-', 1)] all shift checks 66560
+BUILT 4348
+BUILT 4348 /tmp/m256-smoke/4348.packed
+4348: PASS rows gcd=256 cols gcd=256

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body><div class="wrap">
+<p class="small"><a href="index.html">Home</a> &gt; Notation</p>
+<h1>Notation</h1>
+<p>Each order is given with an expression, in the notation of the Hadamard Matrix Explorer, that builds a Hadamard matrix of that order. Up to 4096 the expressions are the program's stored table; above 4096 they are what <code>H(n)</code> works out on demand by the same rules. Every expression was built and verified. Names take numbers, matrices or sets of sequences, and the three are kept apart. <i>q</i> is always a prime power.</p>
+<table class="nt">
+<tr><th>Name</th><th>Meaning</th></tr>
+<tr class="sub"><td colspan="2">Matrices from a number</td></tr>
+<tr><td class="x"><code>S(n)</code></td><td>Sylvester. <i>n</i> a power of 2.</td></tr>
+<tr><td class="x"><code>P1(n)</code></td><td>Paley I. <i>n</i>−1 = <i>q</i> ≡ 3 (mod 4).</td></tr>
+<tr><td class="x"><code>P2(n)</code></td><td>Paley II. <i>n</i>/2−1 = <i>q</i> ≡ 1 (mod 4).</td></tr>
+<tr><td class="x"><code>W(n)</code></td><td>Williamson. <i>n</i> is the block size and the order is 4<i>n</i>; a stored set, or Turyn's construction when 2<i>n</i>−1 = <i>q</i> ≡ 1 (mod 4).</td></tr>
+<tr><td class="x"><code>Y(n)</code></td><td>Yamada. <i>n</i> = 4(<i>q</i>+2), <i>q</i> ≡ 1 (mod 4), with a skew-Hadamard matrix of order (<i>q</i>+3)/2 (<i>q</i> ≡ 5 (mod 8): Paley's, or a skew Goethals–Seidel matrix <code>G(SK(k))</code> or <code>G(A(k))</code>, doubled as needed) or a symmetric conference matrix of that order (<i>q</i> ≡ 1 (mod 8): Paley's, Mathon's of order 442, or Seberry and Whiteman's of order 46).</td></tr>
+<tr><td class="x"><code>MC(n)</code></td><td>A symmetric conference matrix of order <i>n</i>/2, doubled as in Paley II: Mathon's (442 or 1574, stored) or Seberry and Whiteman's (46 or 3646, computed).</td></tr>
+<tr><td class="x"><code>CHK(x,y)</code></td><td>Craigen–Holzmann–Kharaghani. Complex Golay pairs of lengths <i>x</i> ≤ <i>y</i> give four complementary sequences of length <i>x</i>+<i>y</i>; order 8(<i>x</i>+<i>y</i>). The lengths come from stored pairs of lengths 1, 2, 3, 5, 10, 11, 13 by doubling and products.</td></tr>
+<tr><td class="x"><code>CG(P1(n))</code></td><td>Miyamoto's Theorem 7. A complex Hadamard matrix of order <i>q</i>−1, taken from Paley I of order <i>n</i> = 2<i>q</i>−2 (<i>q</i> ≡ 3 (mod 4), <i>n</i>−1 a prime power), gives order 8<i>q</i> = 4(<i>n</i>+2).</td></tr>
+<tr><td class="x"><code>DG(7,n)</code></td><td>Kamali–Kharaghani. Dihedral Golay pair of length 7, binary of length <i>n</i>; order 8(7+<i>n</i>).</td></tr>
+<tr><td class="x"><code>SY(q)</code></td><td>Seberry–Yamada. Order 8<i>q</i>, <i>q</i> a prime ≡ 3 (mod 4), from <code>W(m)</code>, <i>m</i> = (<i>q</i>−1)/2, or their symmetric Williamson-type matrices of order <i>m</i> = 2<i>p</i>+1 (<i>p</i>, 2<i>p</i>−1 primes).</td></tr>
+<tr><td class="x"><code>CY(n)</code></td><td>Kumar. A stored quaternary conference matrix in his complex Yamada–Kiyasu array; order <i>n</i>.</td></tr>
+<tr><td class="x"><code>KW(n)</code></td><td>Kline. A Golay or conference-core weighing matrix in Kumar's array; order <i>n</i> = 4(<i>q</i>+2).</td></tr>
+<tr class="sub"><td colspan="2">Goethals–Seidel: <code>G(set)</code> has order 4 times the length</td></tr>
+<tr><td class="x"><code>T(t)</code></td><td>T-sequences: a stored set, or built from a Golay pair when <i>t</i> = 2<i>g</i>+1.</td></tr>
+<tr><td class="x"><code>G(T(t),W(m))</code></td><td>T-sequences combined with Williamson sequences by Turyn's construction; order 4<i>tm</i>.</td></tr>
+<tr><td class="x"><code>G(T(t),WT(m))</code></td><td>Stored Williamson-type matrices (good matrices, 127; near-Williamson, 35, 59, 65, 67 and 93) in the Baumert–Hall array from <i>T</i>(<i>t</i>) (Cooper–Wallis); order 4<i>tm</i>.</td></tr>
+<tr><td class="x"><code>A(n)</code></td><td>A-sequences, from supplementary difference sets.</td></tr>
+<tr><td class="x"><code>SK(n)</code></td><td>Skew-type sequences; <code>G(SK(n))</code> is skew-Hadamard (<code>SK(1723)</code> is Spence's). Also used by <code>Y(n)</code>.</td></tr>
+<tr><td class="x"><code>TM(t)</code></td><td>A T-matrix, which meets the periodic condition only; with <code>W(m)</code> only when gcd(<i>t</i>,<i>m</i>) = 1.</td></tr>
+<tr><td class="x"><code>B(n,k)</code></td><td>Bordered B-sequences, or a stored matrix over a group; order 4(<i>n</i>+<i>k</i>).</td></tr>
+<tr class="sub"><td colspan="2">Combining matrices</td></tr>
+<tr><td class="x"><code>K(a,b,...)</code></td><td>Kronecker product. The orders multiply.</td></tr>
+<tr><td class="x"><code>M(a)</code></td><td>Miyamoto. <i>a</i> of order <i>q</i>−1, <i>q</i> ≡ 1 (mod 4); order 4<i>q</i>.</td></tr>
+<tr><td class="x"><code>M2(X)</code></td><td>Miyamoto II. <i>X</i> a symmetric Hadamard matrix of order (<i>q</i>−1)/2, <i>q</i> ≡ 1 (mod 4); order 4<i>q</i>. <code>G(T(t),M2(X))</code> puts its four Williamson-type matrices in a Baumert–Hall array from <i>T</i>(<i>t</i>); order 4<i>tq</i>.</td></tr>
+<tr><td class="x"><code>G(T(t),P1(n))</code></td><td>Paley I of order <i>n</i> (<i>n</i>−1 a prime ≡ 3 (mod 8)) cut into sixteen circulant blocks, times <i>T</i>(<i>t</i>) with gcd(<i>t</i>,<i>n</i>/4) = 1 (Seberry–Yamada); order <i>tn</i>.</td></tr>
+<tr><td class="x"><code>G(T(t),M(X))</code></td><td>Miyamoto's array in commuting blocks, times <i>T</i>(<i>t</i>). <i>X</i> is <code>WT(w)</code> (<i>q</i> = 4<i>w</i>+1) or <code>PG(m)</code>, a stored periodic Golay pair (<i>q</i> = 2<i>m</i>+1), <i>q</i> prime; order 4<i>tq</i>.</td></tr>
+<tr><td class="x"><code>AG(a,b)</code></td><td>Agaian product. Orders 4<i>m</i> and 4<i>n</i> give 8<i>mn</i>.</td></tr>
+<tr class="sub"><td colspan="2">Inputs of M2</td></tr>
+<tr><td class="x"><code>P1S(n)</code></td><td>Paley I in a symmetric form.</td></tr>
+<tr><td class="x"><code>SH(116)</code></td><td>The stored symmetric Hadamard matrix of order 116 (Di Matteo, Djoković, Kotsireas).</td></tr>
+<tr><td class="x"><code>C(r)</code></td><td>The Paley conference matrix of order <i>r</i>+1, <i>r</i> ≡ 1 (mod 4); then <i>q</i> = 2<i>r</i>+3.</td></tr>
+<tr><td class="x"><code>SBH(86)</code></td><td>The stored symmetric complex Hadamard matrix BH(86, 4), for <i>q</i> = 173.</td></tr>
+</table>
+<h2>How an expression is chosen</h2>
+<p>The first route found wins, in this order: Sylvester, Paley I, Paley II, Williamson, Goethals–Seidel (T alone; T with W; T with WT; A; SK; TM alone; TM with W; TM with WT; B), MC, Miyamoto, Miyamoto II, T with Paley I in blocks, T with Miyamoto in blocks, then a Kronecker product, which folds the powers of 2 into one Sylvester factor. Agaian's product, Yamada's, CHK and CG, then DG, SY, CY and KW only fill orders nothing above them reaches, in that order, so adding one never changes a route.</p>
+</div></body>
+</html>

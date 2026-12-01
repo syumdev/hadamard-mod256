@@ -1,0 +1,3 @@
+#include <bits/stdc++.h>
+using namespace std;
+int main(int argc,char**argv){int n=atoi(argv[1]),m=atoi(argv[3]);int bytes=(n+7)/8,stride=(n+63)/64;vector<uint64_t> H((size_t)n*stride);ifstream f(argv[2],ios::binary);for(int i=0;i<n;i++)f.read((char*)&H[(size_t)i*stride],bytes);if(!f||f.peek()!=EOF)return 2;long long total=0,zero=0;int mn=0,mx=0;for(int i=0;i<n;i++)for(int j=0;j<i;j++){int d=0;auto a=&H[(size_t)i*stride],b=&H[(size_t)j*stride];for(int k=0;k<stride;k++)d+=__builtin_popcountll(a[k]^b[k]);int v=n-2*d;if(v%m){cerr<<"FAIL "<<i<<" "<<j<<" "<<v<<endl;return 1;}total++;zero+=(v==0);mn=min(mn,v);mx=max(mx,v);}cout<<"PASS "<<n<<" modulus "<<m<<" pairs "<<total<<" zero "<<zero<<" min "<<mn<<" max "<<mx<<endl;}

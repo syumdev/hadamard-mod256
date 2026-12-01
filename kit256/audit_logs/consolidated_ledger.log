@@ -1,0 +1,7 @@
+PASS: 32 residue classes, 1003 distinct finite bases, max 45804
+PASS: 852 classical + 24 initial modular + 127 later modular = 1003
+PASS: later certificate records cover the original 127 exceptions exactly; no literature-only replacement counted
+Round counts: {1: 54, 2: 2, 3: 2, 4: 5, 5: 9, 6: 37, 7: 7, 9: 4, 10: 2, 11: 2, 12: 3}
+Classical input counts: {'Cooper-Wallis (Survey Tables 3-4)': 67, 'Paley I (Survey Tables 3-4)': 82, 'Paley II (Survey Tables 3-4)': 72, 'Paley-Miyamoto blocks (Survey Tables 3-4)': 58, 'Survey Table 5 complement (ordinary H)': 573}
+Uncovered base orders: []
+No reliance on M128 or the Golay-family reduction in this version.

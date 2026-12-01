@@ -1,0 +1,4 @@
+group 0 colors 3
+INCOMPATIBLE 0 0 1 distinct local vectors [[407, -137, 135, 411], [407, -1, 139, 399], [407, 3, 135, 399]]
+group 1 colors 11
+INCOMPATIBLE 1 0 1 distinct local vectors [[13, -3, -11, -7], [17, -7, -11, -7], [29, 17, -3, 77], [37, 29, 61, -7]]

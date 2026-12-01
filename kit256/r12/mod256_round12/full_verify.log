@@ -1,0 +1,19 @@
+corner 7628 0
+local pass 7628
+BUILT 7628
+seed masks [200, 1982, 360, 188] root 17 hist (array([256]), array([310]))
+W correlations (array([-19, 493]), array([494,  18]))
+corner 1523
+PASS local shifts
+BUILT 7388
+seed masks [0, 152, 222, 1718] root 19 hist (array([256]), array([190]))
+W correlations (array([-27, 485]), array([486,  26]))
+corner 2
+PASS local shifts
+BUILT 5884
+FULL PASS 7628 mod 256 7628.rows.packed pairs=29089378
+FULL PASS 7628 mod 256 7628.columns.packed pairs=29089378
+FULL PASS 7388 mod 256 7388.rows.packed pairs=27287578
+FULL PASS 7388 mod 256 7388.columns.packed pairs=27287578
+FULL PASS 5884 mod 256 5884.rows.packed pairs=17307786
+FULL PASS 5884 mod 256 5884.columns.packed pairs=17307786

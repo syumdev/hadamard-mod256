@@ -1,0 +1,10 @@
+UNSAT 5 191 256 unique pair sums 9388
+SAT 7 167 256 [324, 396, 232, 342] corr [1792, 1792, 0, 0, 0, 0, 0, 0]
+all group shifts verified Counter({0: 1002, 1792: 166, 4676: 1})
+UNSAT 3 631 256 unique pair sums 1101
+SAT 7 283 256 [68, 68, 322, 396] corr [5888, 5888, 2816, 2816, 2816, 2816, 2816, 2816]
+all group shifts verified Counter({2816: 1698, 5888: 282, 7924: 1})
+UNSAT 5 419 256 unique pair sums 9923
+UNSAT 13 167 256 unique pair sums 10059
+SAT 7 347 256 [0, 4, 256, 338] corr [5888, 5888, 4864, 4864, 4864, 4864, 4864, 4864]
+all group shifts verified Counter({4864: 2082, 5888: 346, 9716: 1})

@@ -1,0 +1,13 @@
+corner 7628 0
+local pass 7628
+BUILT 7628
+seed masks [200, 1982, 360, 188] root 17 hist (array([256]), array([310]))
+W correlations (array([-19, 493]), array([494,  18]))
+corner 1523
+PASS local shifts
+BUILT 7388
+seed masks [0, 152, 222, 1718] root 19 hist (array([256]), array([190]))
+W correlations (array([-27, 485]), array([486,  26]))
+corner 2
+PASS local shifts
+BUILT 5884

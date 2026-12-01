@@ -1,0 +1,7 @@
+file: /tmp/tmpx27n39tk/2876.npy
+order n = 2876 (entries all +-1)
+rows    H H^T: 4134250 pairs, gcd of off-diagonal inner products = 256  => passes exactly the moduli dividing 256 (largest power of 2: 256)
+  mod 256: PASS
+columns H^T H: 4134250 pairs, gcd of off-diagonal inner products = 256  => passes exactly the moduli dividing 256 (largest power of 2: 256)
+  mod 256: PASS
+VERDICT: PASS

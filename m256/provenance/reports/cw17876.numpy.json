@@ -1,0 +1,1 @@
+{"engine": "mhcheck.py/numpy", "file": "mats/cw17876.packed", "n": 17876, "moduli": [0], "rows": {"pairs": 159766750, "gcd": 0, "v2_gcd": null, "moduli": {"0": {"pass": true, "failing_pairs": 0, "first_failures": []}}}, "columns": {"pairs": 159766750, "gcd": 0, "v2_gcd": null, "moduli": {"0": {"pass": true, "failing_pairs": 0, "first_failures": []}}}, "pass": true}

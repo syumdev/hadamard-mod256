@@ -1,0 +1,76 @@
+UNSAT 5 191 256 unique pair sums 9388
+SAT 7 167 256 [324, 396, 232, 342] corr [1792, 1792, 0, 0, 0, 0, 0, 0]
+all group shifts verified Counter({0: 1002, 1792: 166, 4676: 1})
+UNSAT 3 631 256 unique pair sums 1101
+SAT 7 283 256 [68, 68, 322, 396] corr [5888, 5888, 2816, 2816, 2816, 2816, 2816, 2816]
+all group shifts verified Counter({2816: 1698, 5888: 282, 7924: 1})
+UNSAT 5 419 256 unique pair sums 9923
+UNSAT 13 167 256 unique pair sums 10059
+SAT 7 347 256 [0, 4, 256, 338] corr [5888, 5888, 4864, 4864, 4864, 4864, 4864, 4864]
+all group shifts verified Counter({4864: 2082, 5888: 346, 9716: 1})
+UNSAT 17 149 256 unique pair sums 32623
+UNSAT 3 853 256 unique pair sums 1609
+UNSAT 7 373 256 unique pair sums 9971
+SAT 7 401 256 [212, 342, 286, 346] corr [768, 768, 0, 0, 0, 0, 0, 0]
+all group shifts verified Counter({0: 2406, 768: 400, 11228: 1})
+UNSAT 7 409 256 unique pair sums 9965
+SAT 5 599 256 [124, 344, 454, 490] corr [7168, 7168, -3584, -1792, -1792, 0, 0, 0]
+all group shifts verified Counter({0: 1198, -1792: 1196, 7168: 598, -3584: 2, 11980: 1})
+SAT 3 1039 256 [292, 426, 354, 362] corr [1024, 1024, 0, 0, 0, 0, 0, 0]
+all group shifts verified Counter({0: 2078, 1024: 1038, 12468: 1})
+UNSAT 31 101 256 unique pair sums 10040
+UNSAT 13 241 256 unique pair sums 32623
+UNSAT 19 167 256 unique pair sums 6557
+SAT 3 1063 256 [384, 474, 430, 482] corr [7424, 7424, 0, 0, 0, 0, 0, 0]
+all group shifts verified Counter({0: 2126, 7424: 1062, 12756: 1})
+UNSAT 17 191 256 unique pair sums 9283
+SAT 3 1103 256 [384, 462, 498, 500] corr [11008, 11008, 0, 0, 0, 0, 0, 0]
+all group shifts verified Counter({0: 2206, 11008: 1102, 13236: 1})
+UNSAT 5 673 256 unique pair sums 32484
+SAT 3 1129 256 [384, 496, 414, 430] corr [11264, 11264, 0, 0, 0, 0, 0, 0]
+all group shifts verified Counter({0: 2258, 11264: 1128, 13548: 1})
+SAT 7 491 256 [4, 452, 72, 480] corr [11264, 11264, 5888, 5376, 5376, 5888, 5376, 5376]
+all group shifts verified Counter({5376: 2940, 11264: 490, 5888: 6, 13748: 1})
+UNSAT 3 1193 256 unique pair sums 1611
+UNSAT 19 191 256 unique pair sums 5878
+UNSAT 3 1213 256 unique pair sums 1611
+UNSAT 7 557 256 unique pair sums 9614
+SAT 11 359 256 [0, 320, 268, 392] corr [11776, 11776, 7168, 5376, 5376, 7168, 5376, 5376]
+all group shifts verified Counter({5376: 3580, 11776: 358, 7168: 10, 15796: 1})
+SAT 3 1319 256 [384, 474, 430, 482] corr [9216, 9216, 0, 0, 0, 0, 0, 0]
+all group shifts verified Counter({0: 2638, 9216: 1318, 15828: 1})
+UNSAT 37 107 256 unique pair sums 10038
+UNSAT 3 1321 256 unique pair sums 1611
+UNSAT 41 101 256 unique pair sums 32623
+UNSAT 3 1381 256 unique pair sums 1611
+SAT 11 389 256 [394, 396, 278, 350] corr [8448, 8448, -1536, -768, -768, -1536, -768, -768]
+all group shifts verified Counter({-768: 3880, 8448: 388, -1536: 10, 17116: 1})
+UNSAT 43 101 256 unique pair sums 10041
+UNSAT 5 881 256 unique pair sums 32623
+SAT 3 1487 256 [384, 462, 498, 500] corr [14848, 14848, 0, 0, 0, 0, 0, 0]
+all group shifts verified Counter({0: 2974, 14848: 1486, 17844: 1})
+SAT 5 907 256 [298, 354, 344, 350] corr [1792, 1792, 0, 0, 0, 0, 0, 0]
+all group shifts verified Counter({0: 3628, 1792: 906, 18140: 1})
+UNSAT 13 353 256 unique pair sums 32484
+UNSAT 13 359 256 unique pair sums 10015
+SAT 43 113 256 [2, 4, 6, 454] corr [19200, 19200, 13568, 13568, 13568, 13568, 13568, 13568]
+all group shifts verified Counter({13568: 4746, 19200: 112, 19436: 1})
+SAT 5 1033 256 [168, 220, 224, 362] corr [2048, 2048, 0, 0, 0, 0, 0, 0]
+all group shifts verified Counter({0: 4132, 2048: 1032, 20660: 1})
+SAT 11 487 256 [64, 70, 322, 390] corr [18432, 18432, 9728, 9216, 9216, 9728, 9216, 9216]
+all group shifts verified Counter({9216: 4860, 18432: 486, 9728: 10, 21428: 1})
+UNSAT 23 233 256 unique pair sums 10017
+UNSAT 5 1097 256 unique pair sums 32623
+UNSAT 13 487 256 unique pair sums 9738
+UNSAT 23 317 256 unique pair sums 10017
+UNSAT 5 1471 256 unique pair sums 9388
+UNSAT 3 2473 256 unique pair sums 1611
+UNSAT 3 2729 256 unique pair sums 1611
+UNSAT 37 223 256 unique pair sums 10014
+UNSAT 5 1663 256 unique pair sums 8033
+UNSAT 17 523 256 unique pair sums 10066
+UNSAT 29 311 256 unique pair sums 9728
+SAT 3 3433 256 [384, 496, 414, 430] corr [34304, 34304, 0, 0, 0, 0, 0, 0]
+all group shifts verified Counter({0: 6866, 34304: 3432, 41196: 1})
+SAT 43 241 256 [2, 4, 6, 454] corr [40960, 40960, 28928, 28928, 28928, 28928, 28928, 28928]
+all group shifts verified Counter({28928: 10122, 40960: 240, 41452: 1})

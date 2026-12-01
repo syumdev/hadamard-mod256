@@ -1,0 +1,30 @@
+Provenance of archived code copied into the clean discovery workspace.
+All files are byte-identical copies (sha256 verified against kit256/, the pristine kit) unless noted.
+Only *code* is copied; no certificate, log or result file.  Edits: NONE to any copied file.
+Added (not archive code): include/bits/stdc++.h  -- shim so the archive's GCC-only #include compiles with macOS clang.
+
+copy                         sha256                                                           source
+filtered.cpp                 0421488ba614d3a44764796d9c552517b2fbee0b24863b0dd9a73e0956d047f1 == kit256/r5/mod256_round5/filtered.cpp
+rotational_search.cpp        e5e609fa855f7f6d60f456b209fa2bd5d40b83eead08107eafcc04cb832b1986 == kit256/r4/rotational_search.cpp
+product_character_search.py  a1c024dbc9599e4917710e74d1f619b2c102d023a92e3c1470c8b7bd2ca5c954 == kit256/initial/product_character_search.py
+conference_4348.py           04796cc6179feb26e56fb18677e9735795034247d9eecef1e64277db55ebd33c == kit256/r10/verify_4348.py
+corner.cpp                   b4a70d12fc8450417cb266645bb8d6a5a29eafc2b2ab2858002d2e7fe9df3e2c == kit256/r10/corner.cpp
+r6_verify.py                 6e6ba3d482c065289506c7d1133e66abe62b22f58a30cab59ca07f0a3503ac5d == kit256/r6/verify.py
+oct_verify.py                9365b7367e1db0de9eb1ce29a5c87919f33740e6141d1ebf128a2ce0a6a069a8 == kit256/r7/oct_verify.py
+amicable.py                  1f783e6be4c25d7a4c9ed2c8724de352333b4f20f7112f1d440eabc31fdfc5b4 == kit256/r12/mod256_round12/amicable.py
+search12.py                  792146f4b1621658c8c1ad17f2de69a30b97515cb6bef74aebb290c46fbd6a23 == kit256/r12/mod256_round12/search12.py
+base.py                      e790c658102eefdac35568b99243ca6ea66bf8e24bab4f56e4d5ba60753e5beb == kit256/r12/mod256_round12/base.py
+solve.py                     71c6248b6a940084fb8643c43a4652d48c8006a0bce45f1f87600ef2e9f1a533 == kit256/r12/mod256_round12/solve.py
+coefficient_csp.cpp          04edb1d69608ab1d83fe580d1e97bce6aa2d9b2e73be46c58288c65d61cd4f32 == kit256/r11/mod256_round11/coefficient_csp.cpp
+verify_236.py                47926a6c10838f50f28c81cbd4f2a9e51d4b6a18d2c493e33db96be1cdd9059d == kit256/r11/mod256_round11/verify_236.py
+target_t.cpp                 48257d3267b4809a0710c4ec34c9ad3a1941ab5e093f24235b1672992608bd1f == kit256/r3/mod256_round3/target_t.cpp
+product.py                   8ab56f1de73518cc04ac98e57b07861878fded4cac0b08d042bcc5a1df7332c0 == kit256/r3/mod256_round3/product.py
+r3_verify.py                 3417f2b817cb2ed5c8510c6d50c775b7731aa01dfc9ab69feea009d30e2fcb0f == kit256/r3/mod256_round3/verify.py
+verify_direct_weighted.py    5333b6df2e93ffef34d407c6e98bf4bee29fbb3068eb5ceafb8b6ed43f671ede == kit256/r10/verify_direct_weighted.py
+rediscover.py                84683445891a2acfc4aa31f8433d9667157d8cb3d114add55ad6aae1053391ae == addendum256/rediscover.py
+
+Compiled helpers in ../bin/ (c++ -O3 -std=c++17 -I archived/include, Apple clang):
+  filtered <- filtered.cpp; rotational <- rotational_search.cpp; corner <- corner.cpp;
+  coefficient_csp <- coefficient_csp.cpp; target_t <- target_t.cpp
+None of the C++ sources opens a file (grep fopen/ifstream/ofstream: no hits); they read stdin
+and are run with an empty temporary directory as cwd.

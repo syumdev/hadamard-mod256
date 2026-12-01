@@ -1,0 +1,7 @@
+#include<bits/stdc++.h>
+using namespace std;struct K{uint64_t a,b;bool operator==(const K&o)const{return a==o.a&&b==o.b;}};struct HH{size_t operator()(K x)const{return x.a*0x9e3779b97f4a7c15ULL^(x.b*0xc2b2ae3d27d4eb4fULL);}};
+int main(){int m,k;string desc;set<int> solved;int parts=0;while(cin>>m>>k>>desc){vector<int>cnt(k);for(int&x:cnt)cin>>x;vector<vector<int>>tabs(k-1,vector<int>(k*k));for(auto&t:tabs)for(int&x:t)cin>>x;if(solved.count(m))continue;int z=1<<(k-1);vector<array<unsigned char,20>> cv;vector<int> masks;unordered_set<K,HH> uniq;for(int a=0;a<z;a++){int mask=a*2;array<unsigned char,20> c{};K key{0,0};for(int t=0;t<k-1;t++){int v=0;for(int i=0;i<k;i++)for(int j=0;j<k;j++)v+=tabs[t][i*k+j]*(((mask>>i^mask>>j)&1)?-1:1);uint64_t x=((v-m)&255)/4;c[t]=x;if(t<10)key.a|=x<<(6*t);else key.b|=x<<(6*(t-10));}if(uniq.insert(key).second){cv.push_back(c);masks.push_back(mask);}}
+ int n=cv.size();if(n>6000){cerr<<"skip "<<m<<" "<<k<<" "<<n<<"\n";continue;}unordered_map<K,uint32_t,HH> mp;mp.reserve(min(5000000LL,1LL*n*(n+1)/2));int target=(-m)&63;bool ok=false;
+ for(int i=0;i<n&&!ok;i++)for(int j=i;j<n;j++){K a{0,0},b{0,0};for(int t=0;t<k-1;t++){uint64_t x=(cv[i][t]+cv[j][t])&63,y=(target-x)&63;if(t<10){a.a|=x<<(6*t);b.a|=y<<(6*t);}else{a.b|=x<<(6*(t-10));b.b|=y<<(6*(t-10));}}mp.emplace(a,(uint32_t(i)<<16)|j);auto it=mp.find(b);if(it!=mp.end()){cout<<m<<" "<<desc<<" "<<masks[i]<<" "<<masks[j]<<" "<<masks[it->second>>16]<<" "<<masks[it->second&65535]<<endl;solved.insert(m);ok=true;break;}}
+ if(++parts%50==0)cerr<<parts<<" m="<<m<<"\n";
+}}

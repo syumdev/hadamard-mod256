@@ -1,0 +1,16 @@
+947 e=11 d=11 unique=2048
+947 result=0
+1327 e=13 d=13 unique=8192
+1327 result=0
+1471 e=14 d=7 unique=8256
+1471 result=0
+1583 e=14 d=7 unique=8256
+1583 result=0
+1783 e=11 d=11 unique=2048
+1783 result=0
+1847 e=13 d=13 unique=8192
+1847 result=0
+2423 e=14 d=7 unique=8256
+2423 result=1
+3571 e=14 d=7 unique=8256
+3571 result=0

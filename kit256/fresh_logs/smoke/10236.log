@@ -1,0 +1,2 @@
+PASS PATCH AND CORNER {'N': 10236, 's': 2044, 'seed': ['II', 1021], 't': 8, 'p': 1025, 'a': 25, 'b': 41, 'masks': [0, 0, 58, 58, 58, 452, 452, 452], 'row_sums': [1, 1, 1, 1, 1, 1, 1, 1], 'correlation_histogram': {1804: 984, 7948: 40}}
+BUILT 10236 /tmp/m256-smoke/10236.packed

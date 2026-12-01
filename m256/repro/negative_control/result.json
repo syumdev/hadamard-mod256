@@ -1,0 +1,81 @@
+{
+ "order": 2876,
+ "sha256_packed_rows": "63966f054aa73e4313ae358f824ca8ee4c18ea1968fb1d0e3d85f8f551cfe51d",
+ "bytes": 1035360,
+ "expected_bytes": 1035360,
+ "check_seconds": {
+  "cpp": 0.8,
+  "numpy": 1.0
+ },
+ "exit": {
+  "cpp": 1,
+  "numpy": 1
+ },
+ "engines_agree": true,
+ "rows_pairs": 4134250,
+ "rows_gcd": 128,
+ "rows_pass256": false,
+ "rows_failing_pairs_256": 882088,
+ "rows_first_failures_256": [
+  [
+   0,
+   1,
+   2176
+  ],
+  [
+   0,
+   2,
+   2176
+  ],
+  [
+   0,
+   4,
+   2176
+  ],
+  [
+   0,
+   5,
+   2176
+  ],
+  [
+   0,
+   7,
+   2176
+  ]
+ ],
+ "columns_pairs": 4134250,
+ "columns_gcd": 128,
+ "columns_pass256": false,
+ "columns_failing_pairs_256": 882088,
+ "columns_first_failures_256": [
+  [
+   0,
+   1,
+   2176
+  ],
+  [
+   0,
+   2,
+   2176
+  ],
+  [
+   0,
+   4,
+   2176
+  ],
+  [
+   0,
+   5,
+   2176
+  ],
+  [
+   0,
+   7,
+   2176
+  ]
+ ],
+ "status": "FAIL",
+ "source": "m256/work/m128/mod128_2876_explicit.npz (sha256 5556ce72091c527147216a62249250ee99e0d87b610b12b875b34b0123c14b84)",
+ "expected": "FAIL mod 256 with gcd 128",
+ "control_ok": true
+}

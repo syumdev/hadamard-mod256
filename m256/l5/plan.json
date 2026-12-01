@@ -1,0 +1,1040 @@
+[
+ {
+  "order": 436,
+  "recipe": "M(P1(108))",
+  "tree": [
+   "M",
+   [
+    "P1",
+    108
+   ]
+  ],
+  "q": 109,
+  "pp": [
+   109,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 108,
+  "consistent": true
+ },
+ {
+  "order": 596,
+  "recipe": "M(P2(148))",
+  "tree": [
+   "M",
+   [
+    "P2",
+    148
+   ]
+  ],
+  "q": 149,
+  "pp": [
+   149,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 148,
+  "consistent": true
+ },
+ {
+  "order": 932,
+  "recipe": "M(K(S(2), W(29)))",
+  "tree": [
+   "M",
+   [
+    "K",
+    [
+     "S",
+     2
+    ],
+    [
+     "W",
+     29
+    ]
+   ]
+  ],
+  "q": 233,
+  "pp": [
+   233,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 232,
+  "consistent": true
+ },
+ {
+  "order": 964,
+  "recipe": "M(P1(240))",
+  "tree": [
+   "M",
+   [
+    "P1",
+    240
+   ]
+  ],
+  "q": 241,
+  "pp": [
+   241,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 240,
+  "consistent": true
+ },
+ {
+  "order": 1076,
+  "recipe": "M(G(T(67)))",
+  "tree": [
+   "M",
+   [
+    "G",
+    [
+     "T",
+     67
+    ]
+   ]
+  ],
+  "q": 269,
+  "pp": [
+   269,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 268,
+  "consistent": true
+ },
+ {
+  "order": 1108,
+  "recipe": "M(P2(276))",
+  "tree": [
+   "M",
+   [
+    "P2",
+    276
+   ]
+  ],
+  "q": 277,
+  "pp": [
+   277,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 276,
+  "consistent": true
+ },
+ {
+  "order": 1268,
+  "recipe": "M(P2(316))",
+  "tree": [
+   "M",
+   [
+    "P2",
+    316
+   ]
+  ],
+  "q": 317,
+  "pp": [
+   317,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 316,
+  "consistent": true
+ },
+ {
+  "order": 1412,
+  "recipe": "M(K(S(8), P1(44)))",
+  "tree": [
+   "M",
+   [
+    "K",
+    [
+     "S",
+     8
+    ],
+    [
+     "P1",
+     44
+    ]
+   ]
+  ],
+  "q": 353,
+  "pp": [
+   353,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 352,
+  "consistent": true
+ },
+ {
+  "order": 1492,
+  "recipe": "M(G(T(93)))",
+  "tree": [
+   "M",
+   [
+    "G",
+    [
+     "T",
+     93
+    ]
+   ]
+  ],
+  "q": 373,
+  "pp": [
+   373,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 372,
+  "consistent": true
+ },
+ {
+  "order": 1588,
+  "recipe": "M(P2(396))",
+  "tree": [
+   "M",
+   [
+    "P2",
+    396
+   ]
+  ],
+  "q": 397,
+  "pp": [
+   397,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 396,
+  "consistent": true
+ },
+ {
+  "order": 1636,
+  "recipe": "M(K(S(2), P2(204)))",
+  "tree": [
+   "M",
+   [
+    "K",
+    [
+     "S",
+     2
+    ],
+    [
+     "P2",
+     204
+    ]
+   ]
+  ],
+  "q": 409,
+  "pp": [
+   409,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 408,
+  "consistent": true
+ },
+ {
+  "order": 1732,
+  "recipe": "M(P1(432))",
+  "tree": [
+   "M",
+   [
+    "P1",
+    432
+   ]
+  ],
+  "q": 433,
+  "pp": [
+   433,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 432,
+  "consistent": true
+ },
+ {
+  "order": 1828,
+  "recipe": "M(K(S(2), P1(228)))",
+  "tree": [
+   "M",
+   [
+    "K",
+    [
+     "S",
+     2
+    ],
+    [
+     "P1",
+     228
+    ]
+   ]
+  ],
+  "q": 457,
+  "pp": [
+   457,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 456,
+  "consistent": true
+ },
+ {
+  "order": 1844,
+  "recipe": "M(P2(460))",
+  "tree": [
+   "M",
+   [
+    "P2",
+    460
+   ]
+  ],
+  "q": 461,
+  "pp": [
+   461,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 460,
+  "consistent": true
+ },
+ {
+  "order": 2036,
+  "recipe": "M(G(A(127)))",
+  "tree": [
+   "M",
+   [
+    "G",
+    [
+     "A",
+     127
+    ]
+   ]
+  ],
+  "q": 509,
+  "pp": [
+   509,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 508,
+  "consistent": true
+ },
+ {
+  "order": 2228,
+  "recipe": "M(P2(556))",
+  "tree": [
+   "M",
+   [
+    "P2",
+    556
+   ]
+  ],
+  "q": 557,
+  "pp": [
+   557,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 556,
+  "consistent": true
+ },
+ {
+  "order": 2276,
+  "recipe": "M(K(S(2), P1(284)))",
+  "tree": [
+   "M",
+   [
+    "K",
+    [
+     "S",
+     2
+    ],
+    [
+     "P1",
+     284
+    ]
+   ]
+  ],
+  "q": 569,
+  "pp": [
+   569,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 568,
+  "consistent": true
+ },
+ {
+  "order": 2452,
+  "recipe": "M(G(T(153)))",
+  "tree": [
+   "M",
+   [
+    "G",
+    [
+     "T",
+     153
+    ]
+   ]
+  ],
+  "q": 613,
+  "pp": [
+   613,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 612,
+  "consistent": true
+ },
+ {
+  "order": 2692,
+  "recipe": "M(K(S(4), P1(168)))",
+  "tree": [
+   "M",
+   [
+    "K",
+    [
+     "S",
+     4
+    ],
+    [
+     "P1",
+     168
+    ]
+   ]
+  ],
+  "q": 673,
+  "pp": [
+   673,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 672,
+  "consistent": true
+ },
+ {
+  "order": 3028,
+  "recipe": "M(G(T(189)))",
+  "tree": [
+   "M",
+   [
+    "G",
+    [
+     "T",
+     189
+    ]
+   ]
+  ],
+  "q": 757,
+  "pp": [
+   757,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 756,
+  "consistent": true
+ },
+ {
+  "order": 3044,
+  "recipe": "M(K(S(2), P1(380)))",
+  "tree": [
+   "M",
+   [
+    "K",
+    [
+     "S",
+     2
+    ],
+    [
+     "P1",
+     380
+    ]
+   ]
+  ],
+  "q": 761,
+  "pp": [
+   761,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 760,
+  "consistent": true
+ },
+ {
+  "order": 3284,
+  "recipe": "M(P2(820))",
+  "tree": [
+   "M",
+   [
+    "P2",
+    820
+   ]
+  ],
+  "q": 821,
+  "pp": [
+   821,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 820,
+  "consistent": true
+ },
+ {
+  "order": 3428,
+  "recipe": "M(K(S(2), G(T(107))))",
+  "tree": [
+   "M",
+   [
+    "K",
+    [
+     "S",
+     2
+    ],
+    [
+     "G",
+     [
+      "T",
+      107
+     ]
+    ]
+   ]
+  ],
+  "q": 857,
+  "pp": [
+   857,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 856,
+  "consistent": true
+ },
+ {
+  "order": 3524,
+  "recipe": "M(K(S(2), P1(440)))",
+  "tree": [
+   "M",
+   [
+    "K",
+    [
+     "S",
+     2
+    ],
+    [
+     "P1",
+     440
+    ]
+   ]
+  ],
+  "q": 881,
+  "pp": [
+   881,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 880,
+  "consistent": true
+ },
+ {
+  "order": 3716,
+  "recipe": "M(K(S(2), P1(464)))",
+  "tree": [
+   "M",
+   [
+    "K",
+    [
+     "S",
+     2
+    ],
+    [
+     "P1",
+     464
+    ]
+   ]
+  ],
+  "q": 929,
+  "pp": [
+   929,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 928,
+  "consistent": true
+ },
+ {
+  "order": 3764,
+  "recipe": "M(G(T(47),W(5)))",
+  "tree": [
+   "M",
+   [
+    "G",
+    [
+     "T",
+     47
+    ],
+    [
+     "W",
+     5
+    ]
+   ]
+  ],
+  "q": 941,
+  "pp": [
+   941,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 940,
+  "consistent": true
+ },
+ {
+  "order": 3812,
+  "recipe": "M(K(S(2), G(T(119))))",
+  "tree": [
+   "M",
+   [
+    "K",
+    [
+     "S",
+     2
+    ],
+    [
+     "G",
+     [
+      "T",
+      119
+     ]
+    ]
+   ]
+  ],
+  "q": 953,
+  "pp": [
+   953,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 952,
+  "consistent": true
+ },
+ {
+  "order": 4084,
+  "recipe": "M(P1(1020))",
+  "tree": [
+   "M",
+   [
+    "P1",
+    1020
+   ]
+  ],
+  "q": 1021,
+  "pp": [
+   1021,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 1020,
+  "consistent": true
+ },
+ {
+  "order": 4196,
+  "recipe": "M(K(S(2), P1(524)))",
+  "tree": [
+   "M",
+   [
+    "K",
+    [
+     "S",
+     2
+    ],
+    [
+     "P1",
+     524
+    ]
+   ]
+  ],
+  "q": 1049,
+  "pp": [
+   1049,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 1048,
+  "consistent": true
+ },
+ {
+  "order": 4852,
+  "recipe": "M(G(T(101),W(3)))",
+  "tree": [
+   "M",
+   [
+    "G",
+    [
+     "T",
+     101
+    ],
+    [
+     "W",
+     3
+    ]
+   ]
+  ],
+  "q": 1213,
+  "pp": [
+   1213,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 1212,
+  "consistent": true
+ },
+ {
+  "order": 4996,
+  "recipe": "M(K(S(4), P1(312)))",
+  "tree": [
+   "M",
+   [
+    "K",
+    [
+     "S",
+     4
+    ],
+    [
+     "P1",
+     312
+    ]
+   ]
+  ],
+  "q": 1249,
+  "pp": [
+   1249,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 1248,
+  "consistent": true
+ },
+ {
+  "order": 5524,
+  "recipe": "M(G(T(3),W(115)))",
+  "tree": [
+   "M",
+   [
+    "G",
+    [
+     "T",
+     3
+    ],
+    [
+     "W",
+     115
+    ]
+   ]
+  ],
+  "q": 1381,
+  "pp": [
+   1381,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 1380,
+  "consistent": true
+ },
+ {
+  "order": 5732,
+  "recipe": "M(K(S(2), G(B(178,1))))",
+  "tree": [
+   "M",
+   [
+    "K",
+    [
+     "S",
+     2
+    ],
+    [
+     "G",
+     [
+      "B",
+      178,
+      1
+     ]
+    ]
+   ]
+  ],
+  "q": 1433,
+  "pp": [
+   1433,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 1432,
+  "consistent": true
+ },
+ {
+  "order": 5812,
+  "recipe": "M(P1(1452))",
+  "tree": [
+   "M",
+   [
+    "P1",
+    1452
+   ]
+  ],
+  "q": 1453,
+  "pp": [
+   1453,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 1452,
+  "consistent": true
+ },
+ {
+  "order": 5956,
+  "recipe": "M(P1(1488))",
+  "tree": [
+   "M",
+   [
+    "P1",
+    1488
+   ]
+  ],
+  "q": 1489,
+  "pp": [
+   1489,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 1488,
+  "consistent": true
+ },
+ {
+  "order": 6388,
+  "recipe": "M(P2(1596))",
+  "tree": [
+   "M",
+   [
+    "P2",
+    1596
+   ]
+  ],
+  "q": 1597,
+  "pp": [
+   1597,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 1596,
+  "consistent": true
+ },
+ {
+  "order": 6836,
+  "recipe": "M(P2(1708))",
+  "tree": [
+   "M",
+   [
+    "P2",
+    1708
+   ]
+  ],
+  "q": 1709,
+  "pp": [
+   1709,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 1708,
+  "consistent": true
+ },
+ {
+  "order": 7012,
+  "recipe": "M(K(S(2), G(T(73),W(3))))",
+  "tree": [
+   "M",
+   [
+    "K",
+    [
+     "S",
+     2
+    ],
+    [
+     "G",
+     [
+      "T",
+      73
+     ],
+     [
+      "W",
+      3
+     ]
+    ]
+   ]
+  ],
+  "q": 1753,
+  "pp": [
+   1753,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 1752,
+  "consistent": true
+ },
+ {
+  "order": 7156,
+  "recipe": "M(P1(1788))",
+  "tree": [
+   "M",
+   [
+    "P1",
+    1788
+   ]
+  ],
+  "q": 1789,
+  "pp": [
+   1789,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 1788,
+  "consistent": true
+ },
+ {
+  "order": 7892,
+  "recipe": "M(G(T(17),W(29)))",
+  "tree": [
+   "M",
+   [
+    "G",
+    [
+     "T",
+     17
+    ],
+    [
+     "W",
+     29
+    ]
+   ]
+  ],
+  "q": 1973,
+  "pp": [
+   1973,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 1972,
+  "consistent": true
+ },
+ {
+  "order": 8852,
+  "recipe": "M(G(T(7),W(79)))",
+  "tree": [
+   "M",
+   [
+    "G",
+    [
+     "T",
+     7
+    ],
+    [
+     "W",
+     79
+    ]
+   ]
+  ],
+  "q": 2213,
+  "pp": [
+   2213,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 2212,
+  "consistent": true
+ },
+ {
+  "order": 8948,
+  "recipe": "M(P2(2236))",
+  "tree": [
+   "M",
+   [
+    "P2",
+    2236
+   ]
+  ],
+  "q": 2237,
+  "pp": [
+   2237,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 2236,
+  "consistent": true
+ },
+ {
+  "order": 9172,
+  "recipe": "M(G(B(572,1)))",
+  "tree": [
+   "M",
+   [
+    "G",
+    [
+     "B",
+     572,
+     1
+    ]
+   ]
+  ],
+  "q": 2293,
+  "pp": [
+   2293,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 2292,
+  "consistent": true
+ },
+ {
+  "order": 9364,
+  "recipe": "M(P1(2340))",
+  "tree": [
+   "M",
+   [
+    "P1",
+    2340
+   ]
+  ],
+  "q": 2341,
+  "pp": [
+   2341,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 2340,
+  "consistent": true
+ },
+ {
+  "order": 9428,
+  "recipe": "M(G(T(19),W(31)))",
+  "tree": [
+   "M",
+   [
+    "G",
+    [
+     "T",
+     19
+    ],
+    [
+     "W",
+     31
+    ]
+   ]
+  ],
+  "q": 2357,
+  "pp": [
+   2357,
+   1
+  ],
+  "q_mod4": 1,
+  "input_order": 2356,
+  "consistent": true
+ }
+]

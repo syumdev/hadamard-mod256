@@ -1,0 +1,64 @@
+1659 e=11 d=7 signatures=1087
+  trial 0 pairs 0 tested 0 found 0
+  trial 16 pairs 25 tested 424 found 0
+1659 result=0
+1659 e=15 d=15 signatures=32768
+  trial 0 pairs 256 tested 0 found 0
+  trial 16 pairs 128 tested 1024 found 0
+1659 result=0
+1659 e=11 d=7 signatures=1069
+  trial 0 pairs 139 tested 67 found 0
+  trial 16 pairs 0 tested 306 found 0
+1659 result=0
+1659 e=17 d=9 signatures=61970
+  trial 0 pairs 14092 tested 9548 found 0
+  trial 16 pairs 32057 tested 111209 found 0
+1659 result=0
+1659 e=15 d=15 signatures=32768
+  trial 0 pairs 256 tested 256 found 0
+  trial 16 pairs 128 tested 3184 found 0
+1659 result=0
+1659 e=11 d=7 signatures=402
+  trial 0 pairs 23 tested 16 found 0
+  trial 16 pairs 11 tested 121 found 0
+1659 result=0
+1659 e=17 d=9 signatures=21033
+  trial 0 pairs 560 tested 0 found 0
+  trial 16 pairs 0 tested 10009 found 0
+1659 result=0
+1659 e=17 d=9 signatures=20985
+  trial 0 pairs 451 tested 0 found 0
+  trial 16 pairs 1022 tested 9601 found 0
+1659 result=0
+2035 e=11 d=11 signatures=2048
+  trial 0 pairs 0 tested 0 found 0
+  trial 16 pairs 0 tested 20 found 0
+2035 result=0
+2035 e=15 d=15 signatures=32768
+  trial 0 pairs 0 tested 0 found 0
+  trial 16 pairs 0 tested 2048 found 0
+2035 result=0
+2035 e=19 d=11 signatures=261214
+  trial 0 pairs 0 tested 12032 found 0
+  trial 16 pairs 0 tested 84224 found 0
+2035 result=0
+2035 e=11 d=7 signatures=1088
+  trial 0 pairs 0 tested 0 found 0
+  trial 16 pairs 32 tested 110 found 0
+2035 result=0
+2035 e=17 d=11 signatures=66350
+  trial 0 pairs 0 tested 1403 found 0
+  trial 16 pairs 0 tested 18710 found 0
+2035 result=0
+2035 e=11 d=11 signatures=2048
+  trial 0 pairs 0 tested 0 found 0
+  trial 16 pairs 0 tested 4 found 0
+2035 result=0
+2035 e=17 d=11 signatures=66288
+  trial 0 pairs 0 tested 0 found 0
+  trial 16 pairs 0 tested 3921 found 0
+2035 result=0
+2035 e=19 d=11 signatures=53152
+  trial 0 pairs 0 tested 0 found 0
+  trial 16 pairs 137 tested 3475 found 0
+2035 result=0

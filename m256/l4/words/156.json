@@ -1,0 +1,14 @@
+{
+ "order": 156,
+ "group": [
+  39
+ ],
+ "source": "first rows of the four circulant blocks of the math74 Williamson-array PNG",
+ "words": [
+  "---++-+-+++++-++--++++--++-+++++-+-++--",
+  "---++--+-+++-+-++-++++-++-+-+++-+--++--",
+  "----+++-++--++++-+-++-+-++++--++-+++---",
+  "-+++--+-+-+++++---+--+---+++++-+-+--+++"
+ ],
+ "paf_check": "combined PAF = 4m at 0, 0 elsewhere (williamson.py)"
+}

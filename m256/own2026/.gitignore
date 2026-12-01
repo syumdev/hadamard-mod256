@@ -1,0 +1,3 @@
+wit/*.packed
+__pycache__/
+cpp/wordscan

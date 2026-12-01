@@ -1,0 +1,8 @@
+order 2396 exact correlations [1792, 2396]
+PASS 2396 modulus 256 pairs 2869210 zero 2152806 min 0 max 1792
+order 4676 exact correlations [0, 1792, 4676]
+PASS 4676 modulus 256 pairs 10930150 zero 10542042 min 0 max 1792
+order 7924 exact correlations [2816, 5888, 7924]
+PASS 7924 modulus 256 pairs 31390926 zero 23546166 min 0 max 5888
+order 9716 exact correlations [4864, 5888, 9716]
+PASS 9716 modulus 256 pairs 47195470 zero 35400246 min 0 max 5888

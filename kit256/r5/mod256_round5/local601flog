@@ -1,0 +1,12 @@
+601 e=24 d=11 signatures=981024
+Fourier prefix pairs 524288 best product 1.13179e+12
+  trial 0 pairs 632461 tested 1789494 found 0
+  trial 16 pairs 574074 tested 32600127 found 0
+  trial 32 pairs 539402 tested 62742883 found 0
+  trial 48 pairs 528911 tested 92023313 found 0
+  trial 64 pairs 530483 tested 121107890 found 0
+  trial 80 pairs 528837 tested 158307556 found 0
+  trial 96 pairs 567413 tested 187324381 found 0
+  trial 112 pairs 546450 tested 216393041 found 0
+  trial 128 pairs 547046 tested 245083429 found 0
+  trial 144 pairs 535954 tested 273699469 found 0

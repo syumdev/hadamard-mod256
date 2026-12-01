@@ -1,0 +1,1 @@
+{"engine": "mhcheck.cpp", "file": "mats/13516.packed", "n": 13516, "moduli": [256], "rows": {"pairs": 91334370, "gcd": 768, "v2_gcd": 8, "moduli": {"256": {"pass": true, "failing_pairs": 0, "first_failures": []}}}, "columns": {"pairs": 91334370, "gcd": 768, "v2_gcd": 8, "moduli": {"256": {"pass": true, "failing_pairs": 0, "first_failures": []}}}, "pass": true}

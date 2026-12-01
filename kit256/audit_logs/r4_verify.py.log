@@ -1,0 +1,5 @@
+LOCAL PASS 9692 nonzero shifts 2422 histogram {'256': 2076, '512': 346}
+LOCAL PASS 15292 nonzero shifts 3822 histogram {'1792': 3822}
+LOCAL PASS 16076 nonzero shifts 4018 histogram {'1280': 2296, '1536': 1722}
+LOCAL PASS 33772 nonzero shifts 8442 histogram {'1536': 2412, '1792': 6030}
+LOCAL PASS 39148 nonzero shifts 9786 histogram {'2048': 4194, '2304': 5592}

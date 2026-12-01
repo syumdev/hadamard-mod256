@@ -1,0 +1,3 @@
+#include<bits/stdc++.h>
+using namespace std;
+int main(){int p,k;string desc;set<int>solved;while(cin>>p>>k>>desc){vector<int>cnt(k);for(auto&x:cnt)cin>>x;vector<vector<int>>tabs(k-1,vector<int>(k*k));for(auto&t:tabs)for(auto&x:t)cin>>x;if(solved.count(p)||k>19)continue;int z=1<<(k-1),e=k-1;unordered_map<string,int>mp;vector<string>cv;cv.reserve(z);for(int a=0;a<z;a++){int mask=a*2;string c(e,'\0');for(int t=0;t<e;t++){int v=0;for(int i=0;i<k;i++)for(int j=0;j<k;j++)v+=tabs[t][i*k+j]*(((mask>>i^mask>>j)&1)?-1:1);c[t]=((v-p)&255)/4;}mp.emplace(c,mask);cv.push_back(c);}for(int b=0;b<z;b++){string s=cv[b];for(auto&x:s)x=(-p-2*x)&63;auto it=mp.find(s);if(it!=mp.end()){cout<<p<<' '<<desc<<' '<<it->second<<' '<<b*2<<' '<<0<<' '<<b*2<<endl;solved.insert(p);break;}}}}

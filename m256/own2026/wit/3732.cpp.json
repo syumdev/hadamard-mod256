@@ -1,0 +1,1 @@
+{"engine": "mhcheck.cpp", "file": "wit/3732.packed", "n": 3732, "moduli": [256], "rows": {"pairs": 6962046, "gcd": 256, "v2_gcd": 8, "moduli": {"256": {"pass": true, "failing_pairs": 0, "first_failures": []}}}, "columns": {"pairs": 6962046, "gcd": 256, "v2_gcd": 8, "moduli": {"256": {"pass": true, "failing_pairs": 0, "first_failures": []}}}, "pass": true}

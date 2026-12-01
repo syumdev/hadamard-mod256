@@ -1,0 +1,13 @@
+#include<bits/stdc++.h>
+using namespace std;using U=uint64_t;constexpr U MASK=0x3f3f3f3f3f3f3f3fULL,BASE=0x4040404040404040ULL;
+struct V{U x=0,y=0,z=0;bool operator==(V const&v)const{return x==v.x&&y==v.y&&z==v.z;}};struct VH{size_t operator()(V const&a)const{return (a.x*0x9e3779b97f4a7c15ULL)^(a.y*0xc2b2ae3d27d4eb4fULL)^(a.z*0x165667b19e3779f9ULL);}};
+// high bit of z is used for the additional parity constraint. At most 23 shift constraints.
+V vplus(V a,V b){return {(a.x+b.x)&MASK,(a.y+b.y)&MASK,((a.z+b.z)&MASK)^((a.z^b.z)&(1ULL<<63))};}V sub(V a,V b){return {(BASE+a.x-b.x)&MASK,(BASE+a.y-b.y)&MASK,((BASE+a.z-b.z)&MASK)^((a.z^b.z)&(1ULL<<63))};}
+struct R{uint32_t mask;V c;};
+int main(int argc,char**argv){int maxk=atoi(argv[1]);int m,k;string desc;set<int>solved;while(cin>>m>>k>>desc){vector<int>cnt(k);for(auto&x:cnt)cin>>x;vector<vector<int>>t(k-1,vector<int>(k*k));for(auto&v:t)for(auto&x:v)cin>>x;if(k>maxk||solved.count(m))continue;vector<vector<int>>T;set<vector<int>>seen;for(auto&v:t){vector<int>w;for(int j=0;j<k;j++)for(int h=j+1;h<k;h++)w.push_back(v[j*k+h]+v[h*k+j]);if(seen.insert(w).second)T.push_back(w);}int l=T.size();
+ vector<R>A[2],B[2];unordered_set<V,VH>sa[2],sb[2];for(uint32_t mask=0;mask<(1u<<k);mask+=2){int r=m;for(int j=0;j<k;j++)if(mask>>j&1)r-=2*cnt[j];r&=255;bool isA=r%64==0,isB=r%64==2||r%64==62;if(!isA&&!isB)continue;uint32_t mk=mask;if(isB&&r%64==62){r=(-r)&255;mk^=(1u<<k)-1;}int d=(r-(isB?2:0))/64,par=d&1;V v{};for(int i=0;i<l;i++){int s=0,p=0;for(int j=0;j<k;j++)for(int h=j+1;h<k;h++,p++)if((mask>>j^mask>>h)&1)s+=T[i][p];U a=((-2*s)&255)/4;if(i<8)v.x|=a<<(8*i);else if(i<16)v.y|=a<<(8*(i-8));else v.z|=a<<(8*(i-16));}if(!par&&(d&2))v.z|=1ULL<<63;if(isA){if(sa[par].insert(v).second)A[par].push_back({mk,v});}else if(sb[par].insert(v).second)B[par].push_back({mk,v});}
+ V target{};for(int i=0;i<l;i++){U x=(-m-1)&63;if(i<8)target.x|=x<<(8*i);else if(i<16)target.y|=x<<(8*(i-8));else target.z|=x<<(8*(i-16));}
+ bool ok=false;for(int par=0;par<2&&!ok;par++){auto&a=A[par];auto&b=B[par];if(a.empty()||b.empty())continue;cerr<<m<<' '<<desc<<' '<<k<<' '<<l<<' '<<par<<' '<<a.size()<<' '<<b.size()<<endl;if(a.size()>6000)continue;
+ unordered_map<V,uint32_t,VH>mp;mp.reserve(min<size_t>(a.size()*(a.size()+1)/2,4000000));for(int i=0;i<(int)a.size();i++)for(int j=i;j<(int)a.size();j++)mp.emplace(vplus(a[i].c,a[j].c),(i<<16)|j);
+ for(auto b0:b){V need=sub(target,b0.c);for(auto a0:a){auto it=mp.find(sub(need,a0.c));if(it!=mp.end()){cout<<4*(m+1)<<' '<<desc<<' '<<b0.mask<<' '<<a0.mask<<' '<<a[it->second>>16].mask<<' '<<a[it->second&65535].mask<<endl;solved.insert(m);ok=true;break;}}if(ok)break;}
+ }} }

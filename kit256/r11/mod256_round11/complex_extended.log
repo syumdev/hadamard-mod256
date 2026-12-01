@@ -1,0 +1,112 @@
+cat 129 (1, 1) False 4 3
+cat 129 (1, 2) False 6 12
+cat 129 (1, 3) False 8 3
+cat 129 (2, 1) False 6 5
+cat 129 (2, 2) False 9 658
+cat 129 (2, 2) True 5 3
+cat 193 (2,) False 3 6
+cat 193 (3,) False 4 36
+cat 193 (4,) False 5 24
+cat 193 (6,) False 7 1056
+cat 193 (8,) False 9 2488
+cat 257 (2,) False 3 9
+cat 257 (4,) False 5 135
+cat 257 (8,) False 9 16511
+cat 385 (1, 1, 1) False 8 36
+cat 385 (1, 2, 2) True 10 434
+cat 449 (2,) False 3 6
+cat 449 (4,) False 5 24
+cat 449 (7,) False 8 8256
+cat 449 (8,) False 9 2484
+cat 513 (1, 1) False 8 21
+cat 577 (2,) False 3 6
+cat 577 (3,) False 4 36
+cat 577 (4,) False 5 24
+cat 577 (6,) False 7 1056
+cat 577 (8,) False 9 2488
+cat 577 (9,) False 10 131328
+cat 641 (2,) False 3 9
+cat 641 (4,) False 5 71
+cat 641 (5,) False 6 528
+cat 641 (8,) False 9 4223
+cat 833 (1, 1) False 6 20
+cat 833 (1, 2) False 9 288
+cat 833 (2, 1) False 10 260
+cat 897 (1, 1, 1) False 8 20
+cat 897 (2, 1, 2) True 10 507
+cat 961 (1,) False 3 3
+cat 961 (2,) False 5 12
+cat 961 (3,) False 7 192
+cat 1025 (1, 1) False 6 20
+cat 1025 (1, 2) False 9 88
+cat 1025 (2, 1) False 10 86
+cat 1089 (1, 1) False 9 91
+cat 1153 (2,) False 3 9
+cat 1153 (3,) False 4 36
+cat 1153 (4,) False 5 71
+cat 1153 (6,) False 7 2079
+cat 1153 (8,) False 9 4223
+cat 1153 (9,) False 10 131328
+cat 1217 (2,) False 3 6
+cat 1217 (4,) False 5 24
+cat 1217 (8,) False 9 2488
+cat 1281 (1, 1, 1) False 8 24
+cat 1281 (2, 2, 1) True 10 125
+cat 1409 (2,) False 3 9
+cat 1409 (4,) False 5 71
+cat 1409 (8,) False 9 4223
+cat 1601 (2,) False 3 6
+cat 1601 (4,) False 5 24
+cat 1601 (5,) False 6 528
+cat 1601 (8,) False 9 2488
+cat 1793 (1, 1) False 4 3
+cat 1793 (1, 2) False 6 3
+cat 1793 (1, 3) False 8 36
+cat 1793 (2, 1) False 6 3
+cat 1793 (2, 2) False 9 344
+cat 1793 (2, 2) True 5 3
+cat 1857 (1, 1) False 4 3
+cat 1857 (1, 2) False 6 13
+cat 1857 (1, 3) False 8 3
+cat 1857 (2, 1) False 6 5
+cat 1857 (2, 2) False 9 626
+cat 1857 (2, 2) True 5 3
+cat 1921 (1, 1) False 4 10
+cat 1921 (1, 2) False 6 36
+cat 1921 (1, 4) False 10 528
+cat 1921 (2, 1) False 6 36
+cat 1921 (2, 2) False 9 4627
+cat 1921 (4, 1) False 10 528
+cat 2177 (1, 1) False 4 3
+cat 2177 (1, 2) False 6 6
+cat 2177 (2, 1) False 6 3
+cat 2177 (2, 2) False 9 328
+cat 2177 (2, 2) True 5 3
+cat 2177 (3, 1) False 8 3
+cat 2433 (1, 1) False 4 3
+cat 2433 (1, 2) False 6 12
+cat 2433 (1, 3) False 8 3
+cat 2433 (2, 1) False 6 5
+cat 2433 (2, 2) False 9 658
+cat 2433 (2, 2) True 5 3
+cat 2561 (1, 1) False 4 3
+cat 2561 (1, 2) False 6 3
+cat 2561 (1, 4) False 10 202
+cat 2561 (2, 1) False 6 3
+cat 2561 (2, 2) False 9 348
+cat 2561 (3, 1) False 8 24
+cat 2561 (4, 1) False 10 291
+cat 2817 (1, 1) False 6 10
+cat 2817 (1, 2) False 9 114
+cat 2817 (2, 1) False 10 149
+cat 2817 (3, 1) False 10 88
+cat 3201 (1, 1, 1) False 8 271
+cat 3201 (2, 2, 1) True 10 1008
+cat 3585 (1, 1, 1) False 8 20
+cat 3585 (2, 1, 2) True 10 333
+cat 3713 (1, 1) False 4 3
+cat 3713 (1, 2) False 6 3
+cat 3713 (1, 3) False 8 174
+cat 3713 (2, 1) False 6 3
+cat 3713 (2, 2) False 9 526
+cat 3713 (2, 2) True 5 3

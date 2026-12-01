@@ -1,0 +1,33 @@
+residue,cores,deleted,threshold,base_count,coupling
+4,172,1,516,2,skew Hadamard existence: survey Table 3
+12,78,2,780,3,explicit signed-permutation coupling (initial/mod256_reduction.py)
+20,28,1,532,2,skew Hadamard existence: survey Table 3
+28,20,1,540,2,explicit Paley skew conference
+36,114,2,3876,15,explicit signed-permutation coupling (initial/mod256_reduction.py)
+44,62,2,2604,10,explicit signed-permutation coupling (initial/mod256_reduction.py)
+52,42,2,2100,8,explicit signed-permutation coupling (initial/mod256_reduction.py)
+60,54,2,3132,12,explicit signed-permutation coupling (initial/mod256_reduction.py)
+68,98,2,6468,25,explicit signed-permutation coupling (initial/mod256_reduction.py)
+76,46,2,3404,13,explicit signed-permutation coupling (initial/mod256_reduction.py)
+84,26,2,2132,8,explicit signed-permutation coupling (initial/mod256_reduction.py)
+92,38,2,3420,13,explicit signed-permutation coupling (initial/mod256_reduction.py)
+100,76,1,7524,29,skew Hadamard existence: survey Table 3
+108,30,2,3180,12,explicit signed-permutation coupling (initial/mod256_reduction.py)
+116,10,2,1140,4,explicit signed-permutation coupling (initial/mod256_reduction.py)
+124,22,2,2684,10,explicit signed-permutation coupling (initial/mod256_reduction.py)
+132,44,1,5764,22,explicit Paley skew conference
+140,14,2,1932,7,explicit signed-permutation coupling (initial/mod256_reduction.py)
+148,122,2,17812,69,explicit signed-permutation coupling (initial/mod256_reduction.py)
+156,6,2,924,3,explicit signed-permutation coupling (initial/mod256_reduction.py)
+164,12,1,1956,7,explicit Paley skew conference
+172,4,1,684,2,explicit Paley skew conference
+180,124,1,22196,86,skew Hadamard existence: survey Table 3
+188,116,1,21692,84,skew Hadamard existence: survey Table 3
+196,34,2,6596,25,explicit signed-permutation coupling (initial/mod256_reduction.py)
+204,110,2,22220,86,explicit signed-permutation coupling (initial/mod256_reduction.py)
+212,90,2,18900,73,explicit signed-permutation coupling (initial/mod256_reduction.py)
+220,84,1,18396,71,explicit Paley skew conference
+228,18,2,4068,15,explicit signed-permutation coupling (initial/mod256_reduction.py)
+236,196,1,46060,179,skew Hadamard existence: survey Table 3
+244,60,1,14580,56,explicit Paley skew conference
+252,52,1,13052,50,skew Hadamard existence: survey Table 3

@@ -1,0 +1,1 @@
+{"order": 2876, "round": "6", "certificate": "r6/patch_candidates.json", "status": "PASS", "sha256_packed_rows": "afe10d8701dbd8207ffba84c58e63938c7480a79e7fb3c33626bfa1d4e244ba0", "row_gcd": 256, "column_gcd": 256, "row_pairs": 4134250, "column_pairs": 4134250, "engines": ["mhcheck.cpp/packed_adapter", "mhcheck.cpp"], "seconds": 3.627}
