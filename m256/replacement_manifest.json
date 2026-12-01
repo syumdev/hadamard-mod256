@@ -1,0 +1,102 @@
+{
+ "description": "The 24 witnesses rebuilt by reproduce.sh. reproduce.sh fails if the rebuilt set differs from this list in any order, count or sha256, or if any matrix fails mhcheck modulo 256 on rows or columns.",
+ "count": 24,
+ "witnesses": {
+  "716": {
+   "source": "own2026",
+   "sha256": "3f8e279fec05381590d74a98cb6c4aad65427f9d543d2dfec013be569fba297d"
+  },
+  "892": {
+   "source": "independent2026",
+   "sha256": "72b8a576a5ac31fc5b42efda312ec41ba95b9c0d7f0753554f272ff5881f9f86"
+  },
+  "1132": {
+   "source": "own2026",
+   "sha256": "cc81ec7e7046a1192250d57e45521cb38205ac47ef02e5e70a6781bfa3c82b4e"
+  },
+  "1244": {
+   "source": "independent2026",
+   "sha256": "fa9975012960d3c287f4c9193b8ec34171563e6a4a1fd2a6371e543ed78172ca"
+  },
+  "1388": {
+   "source": "own2026",
+   "sha256": "c6e58b8d5cceea09f19ac1152041ac47dde4162d1eba11a404833f158c566dcb"
+  },
+  "1676": {
+   "source": "independent2026",
+   "sha256": "296b73a2add613532500e5d78dd0a57601480fc5de35d214b02e23fbd729cd01"
+  },
+  "1772": {
+   "source": "independent2026",
+   "sha256": "d6b0dcab4044d429ce762fa7d5f9a78d5de950d5d4e938039aea068d1d3bf745"
+  },
+  "1916": {
+   "source": "own2026",
+   "sha256": "62dbf0308ab32a7c5fdce52e94698d899f7b77a7e9273d2e4702384c07652730"
+  },
+  "2092": {
+   "source": "own2026",
+   "sha256": "e9321404d7ddef7f892c245d50feb161b46cab28cbb3bf2f47f179be8f4c4d39"
+  },
+  "2148": {
+   "source": "own2026",
+   "sha256": "1ee87cf18ebd30dcc35169d243fa70aabe4467bbe102f6131c7078aca838aa60"
+  },
+  "2284": {
+   "source": "own2026",
+   "sha256": "d7e610ce4a78dc9df2edeab6af3873b0f99a7d2866efba7cab5c0fb69c3f3605"
+  },
+  "2292": {
+   "source": "own2026",
+   "sha256": "27eca90133ffda1612c75c8457c45ff0f73149c4999cc94dbe2642dd303a6a2e"
+  },
+  "2636": {
+   "source": "own2026",
+   "sha256": "d4f4d48aef345aa709034d7b2f94865db7df67c761363c2bdab5bbaf9324da7e"
+  },
+  "2884": {
+   "source": "own2026",
+   "sha256": "08cf4c72a4d7b8b74aa1f509c30bebe2c2ac9dba2ca4e1c53974ba448e790dc7"
+  },
+  "3460": {
+   "source": "own2026",
+   "sha256": "a67331098911d00d96dc942481dfae9e1a06a82609b580158405fe28cb47a015"
+  },
+  "3732": {
+   "source": "own2026",
+   "sha256": "45f4fe73b272eda058bc97989afe06d198cf86a2b1bad3b41001d0638a56d630"
+  },
+  "4532": {
+   "source": "own2026",
+   "sha256": "00e0387bd767ddccae5cb6aa95bf4c0ea3dca101ad9f83a8061a91455ce2d4d9"
+  },
+  "4844": {
+   "source": "own2026",
+   "sha256": "754f0157ef2c99c4adaf78aacfa5958bd3cf887a8fe2daf04223606ba3a7995b"
+  },
+  "5732": {
+   "source": "own2026",
+   "sha256": "eee1637813d3636e8912b9995d25e9c5b1e1bfa8396a89800f0f2e3bdc763959"
+  },
+  "6108": {
+   "source": "own2026",
+   "sha256": "67f3b8a291fde15d78db179cf1c7a67fc7a161ef6ccfb853ffb7346559526375"
+  },
+  "6644": {
+   "source": "own2026",
+   "sha256": "a68979620649209f1b16068f2642b4a9b9c54a4b0acdff659a429c0410424e3c"
+  },
+  "7828": {
+   "source": "own2026",
+   "sha256": "0ba4f5b25c08a3373aaf56bc413d7070090723591f3f42c54e51b19334dec275"
+  },
+  "9172": {
+   "source": "own2026",
+   "sha256": "078d88591b64fa5e22b7700093c17417da85c24fc2efabb4042552b1373df624"
+  },
+  "10492": {
+   "source": "own2026",
+   "sha256": "647b2d66a064862758468743cbe44dff22b928d633ddf4c83a1f63c33e5a8833"
+  }
+ }
+}

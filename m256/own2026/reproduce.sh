@@ -5,6 +5,8 @@
 set -e
 cd "$(dirname "$0")"
 mkdir -p wit
+# start empty, so that a witness not rebuilt in this run cannot be counted
+rm -f wit/*.packed
 # dyadic, amicable and lexicographic inflations (this directory)
 for n in 2092 3732 4532 7828; do python3 build_dyadic.py spec_$n.json wit/$n.packed; done
 python3 build_amicable.py amicable_t8_x2_y5.json I 107 1132 wit/1132.packed

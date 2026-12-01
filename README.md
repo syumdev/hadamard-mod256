@@ -58,13 +58,17 @@ See `lean/logs/FRESH_CLONE_VERIFICATION.md`.
 Requirements: python3 with numpy, and a C++20 compiler.
 
 ```sh
-./reproduce.sh --check
+./reproduce.sh --check          # add --lean to also build the Lean proof and run the axiom audit
 ```
 
 This builds the checker `verifier/` and runs its unit tests. It then rebuilds, from their recorded
 certificates, the 24 witnesses that replace 2026-dated inputs (20 in `m256/own2026`, 4 in
-`m256/independent2026`). It compares each matrix's sha256 with the recorded value. With `--check`,
-every rebuilt matrix is also checked mod 256 on all row pairs and all column pairs. The searches
+`m256/independent2026`), into an output directory that is emptied first. The rebuilt set is
+compared with the manifest `m256/replacement_manifest.json`. The run fails if an expected order is
+missing, an unexpected witness is present, the count is not 24, or a sha256 differs. With
+`--check`, every witness in the manifest is also checked mod 256 on all row pairs and all column
+pairs, and the run fails if any is rejected. With `--lean`, the run also fails if a theorem uses an
+axiom outside the audited whitelist. The searches
 that found these certificates are described in `m256/own2026/agents/<n>/REPORT.md`. They are not
 rerun. The other 8 replaced orders (7612, 9708, 12220, 13516, 14996, 17876, 30956, 36844) are
 certified in Lean from compact certificates generated in `m256/provenance/`.

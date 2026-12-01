@@ -146,7 +146,7 @@ lemma and Obligation~\ref{obl:two-sided}, which asks that each of the $151$
 modular base certificates yield a two-sided matrix; exact column checks
 discharge it (Section~\ref{subsec:status}).
 
-\subsection{Background}
+\subsection{Background}\label{subsec:background}
 Modular Hadamard matrices were introduced by Marrero and
 Butson~\cite{MB2,MB}; see also~\cite{Horadam} for the general theory of
 Hadamard matrices. The \emph{$m$-modular Hadamard conjecture} asserts
@@ -171,10 +171,35 @@ Sylvester~\cite{Sylvester}, Paley~\cite{Paley}, Williamson~\cite{Williamson},
 Goethals and Seidel~\cite{GS67,GS70}, Cooper and Wallis~\cite{CW},
 Turyn~\cite{Turyn} and Miyamoto~\cite{Miyamoto}. Sequences on finite fields
 defined by quadratic characters, cyclotomic classes and masks, and products of
-such sequences, are likewise classical~\cite{Storer,SY92,SY20}. The
-composition lemma, the residue reduction and the inflation lemma are elementary,
-and we do not claim that they are new; we give complete proofs because the
-argument depends on their precise form.
+such sequences, are likewise classical~\cite{Storer,SY92,SY20}.
+
+Our three construction lemmas have known special cases, and we state precisely
+how they relate. For $d=1$ and normalized inputs, the composition lemma
+(Lemma~\ref{lem:core}) is the assembly of cores along a skew matrix that also
+appears in the concurrent work of Kline~\cite{Kline}
+and Marosi~\cite{Marosi}. For a $1\times1$ corner, the inflation lemma
+(Lemma~\ref{lem:inflation}) is the direct-sum lemma of Lee and
+Sz\H{o}ll\H{o}si~\cite{LS} and Kuperberg~\cite{Kuperberg}, in the form without
+a coprimality hypothesis given by Kline~\cite{Kline}. The residue reduction is an
+induction along arithmetic progressions, which is the standard way these lemmas
+are used. We know of no earlier source for the following parts, although our
+search of the older literature on Hadamard matrices was not exhaustive:
+\begin{itemize}
+\item the composition along a $2\times2$ corner, with couplings made of signed
+  permutation matrices, which brings symmetric conference matrices and
+  Goethals--Seidel words in as couplings (Lemmas~\ref{lem:coupling-sources}
+  and~\ref{lem:core}); the coupling $C\otimes\Omega$ itself is close to Paley's
+  second construction, and what we claim is its use in the composition;
+\item the transformed coupling $\widetilde P$, which carries the column condition
+  through the composition (Lemma~\ref{lem:Q} and
+  Theorem~\ref{thm:two-sided-composition});
+\item the inflation lemma for a $t\times t$ corner with $t>1$ and over $\Z[i]$,
+  together with the local criterion for group-developed patches
+  (Lemmas~\ref{lem:inflation} and~\ref{lem:local}), which is what produces the
+  base cases that classical constructions miss.
+\end{itemize}
+All of these are elementary. We give complete proofs because the argument
+depends on their precise form.
 
 Finally, twelve orders below $2000$ were settled as ordinary Hadamard matrices
 only in August 2026~\cite{AVR,EKLO}; constructions of the same twelve orders
@@ -197,8 +222,8 @@ we do not claim priority over any of them.
   they start at $n=18{,}515{,}068$.
 \item Marosi~\cite{Marosi} gives a Lean proof that $128$-modular Hadamard
   matrices exist at every order divisible by four. It uses a composition along
-  a skew conference matrix, similar in spirit to our Lemma~\ref{lem:core}, and
-  64 base orders. According to its source, every finite check is evaluated by
+  a skew conference matrix, which is the case $d=1$ of our
+  Lemma~\ref{lem:core}, and 64 base orders. According to its source, every finite check is evaluated by
   the Lean kernel, without compiled code; we have not built it ourselves. For
   modulus $256$ that development gives, by doubling, the orders divisible
   by~$8$.
@@ -213,8 +238,9 @@ What this paper adds to it is a proof at modulus $256$ whose reduction is
 proved in full in the text, whose data are public, and whose whole argument is
 checked in Lean. The parts of this paper that
 we believe go beyond the concurrent work are the two-sided
-Theorem~\ref{thm:two-sided} and the replacement of inputs first published in
-2026 (Section~\ref{sec:independent}). None of our proofs relies on the results
+Theorem~\ref{thm:two-sided}, the replacement of inputs first published in
+2026 (Section~\ref{sec:independent}), and the generalized construction lemmas
+listed in Section~\ref{subsec:background}. None of our proofs relies on the results
 of this subsection, or on the modular results cited in the previous one. We
 last searched the literature on 1~December~2026. The search covered arXiv, Zenodo and GitHub, the
 survey~\cite{EKLO} and the works it cites, and was not exhaustive.
@@ -485,7 +511,11 @@ $(PP^\T)_{[ij]}=0$ for $i\ne j$ by (C3). Thus $(HH^\T)_{[ij]}\equiv0$.
 \begin{remark}
 The proof uses neither the parity of $M$ nor any invertibility modulo $M$; it
 needs only the integer identities $A_d^2=dI$ and $C_i=E_iA_d$ together with the
-hypotheses modulo $M$.
+hypotheses modulo $M$. For $d=1$, after normalizing each $H_i$ so that its first
+row and column are all ones, $E_i$ and $B_j$ are all-ones vectors, and the
+off-diagonal blocks become $P_{ij}J$. This is the skew assembly
+of~\cite{Kline,Marosi}. The case $d=2$ is what allows the symmetric conference
+matrices of Lemma~\ref{lem:coupling-sources}(2) to serve as couplings.
 \end{remark}
 
 \subsection{Transposition and the two-sided lemma}
@@ -747,7 +777,11 @@ its $*$-transpose. Finally, by~\eqref{eq:I3}, the lower-right block is
 $CR^\T RC^*+DD^*=pCC^*+DD^*\equiv\lambda I+(p-1)CC^*\equiv\lambda I$.
 \end{proof}
 
-Note that the lemma assumes no exactness of $H$ or of the corner $A$. If $H$
+For $t=1$, a normalized $H$ (so that $A=1$ and $B$, $C$ are all-ones vectors)
+and $\Lambda=\Z$, the conditions become $K\one\equiv\one$,
+$KK^\T\equiv\lambda I+(1-\lambda)J$ and $p\equiv1\pmod m$. In this case the
+lemma is the direct-sum lemma of~\cite{LS,Kuperberg} in the core form
+of~\cite{Kline}. Note that the lemma assumes no exactness of $H$ or of the corner $A$. If $H$
 and $K$ are binary, then so is $H'$, and $H'$ is $m$-modular as soon as
 $\lambda\equiv s'$.
 
@@ -1657,8 +1691,11 @@ the trusted base, but for the larger orders it would be costly.
 \emph{Relation to concurrent work.} The one-sided statements for $m=128$ and
 $m=256$ have also been announced by others
 (Section~\ref{subsec:concurrent}), and we claim no priority for them. To our
-knowledge, the two-sided Theorem~\ref{thm:two-sided} and the results of
-Section~\ref{sec:independent} have not appeared elsewhere. Independent proofs
+knowledge, the two-sided Theorem~\ref{thm:two-sided}, the results of
+Section~\ref{sec:independent}, and the general forms of the composition and
+inflation lemmas (the $2\times2$ corner, the transformed coupling, and inflation
+of $t\times t$ corners) have not appeared elsewhere; their special cases
+$d=1$ and $t=1$ have (Section~\ref{subsec:background}). Independent proofs
 of the same statement have some value of their own here. The proofs rest on
 large finite computations, and their base sets and constructions differ: the
 reduction of~\cite{Marosi} has $64$ base orders at modulus $128$, ours has
