@@ -2,7 +2,8 @@
 
 This repository accompanies the paper *Modular Hadamard matrices modulo 256 of every order divisible
 by four* (`paper/main.pdf`). It contains the Lean 4 formalization, the certificate data, an
-independent matrix checker, and the scripts that regenerate every witness.
+independent matrix checker, and the scripts that regenerate every witness. The paper and a snapshot
+of this repository are archived on Zenodo: https://doi.org/10.5281/zenodo.24713468.
 
 **Theorem.** For every integer L ≥ 1 there is a matrix H ∈ {±1}^{4L×4L} with
 H Hᵀ ≡ 4L·I (mod 256). The same holds two-sided, with Hᵀ H ≡ 4L·I (mod 256) as well.

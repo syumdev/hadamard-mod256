@@ -6,5 +6,6 @@ authors:
     given-names: Kevin
     email: kevin@pixellagent.com
 date-released: 2026-12-01
+doi: "10.5281/zenodo.24713468"
 license: MIT
 repository-code: "https://github.com/syumdev/hadamard-mod256"
