@@ -43,6 +43,7 @@
 \title[Modular Hadamard matrices modulo 256]{Modular Hadamard matrices modulo 256\\ of every order divisible by four}
 
 \author{Kevin Yum}
+\address{Independent researcher, Republic of Korea}
 \email{kevin@pixellagent.com}
 \date{December 2026}
 
@@ -51,28 +52,27 @@ A $\pm1$ matrix $H$ of order $n$ is a modular Hadamard matrix modulo $M$ if
 $HH^\T\equiv nI\pmod M$. We prove, with computer assistance, that such a matrix
 exists modulo $256$ for every order $n=4L$, $L\ge1$. This contains the
 modulus-$128$ case, which a recent survey lists as open; proofs of that case,
-and a claim for modulus $256$, have been announced independently and at about
-the same time by others, and we discuss how they relate to ours. The argument has
-three parts. A composition lemma glues $b$ modular Hadamard matrices along a
-deleted $1\times1$ or $2\times2$ corner by means of a skew signed-permutation
-coupling. A residue-class induction built on it reduces the $32$ classes of odd
-multiples of four modulo $256$ to $1003$ base orders, and Sylvester doubling
-takes care of the remaining orders. Finally, a general inflation lemma, applied
-to group-developed patches, produces the base cases that classical constructions
-do not reach. Of the $1003$ base orders, $852$ are covered by explicit ordinary
-Hadamard matrices and $151$ by modular certificates, all verified by exact
-integer computation. The composition lemma also transports the column condition
-through a transformed coupling, and since the columns of the $151$ modular
-certificates are checked as well, we obtain matrices with
+and a claim for modulus $256$, have been announced independently by others, and
+we discuss how they relate to ours. A composition lemma glues $b$ modular
+Hadamard matrices along a deleted $1\times1$ or $2\times2$ corner by means of a
+skew signed-permutation coupling. A residue-class induction built on it, with
+Sylvester doubling, reduces the problem to $1003$ base orders, and a general
+inflation lemma, applied to group-developed patches, produces the base cases
+that classical constructions do not reach. Of the base orders, $852$ are covered
+by explicit ordinary Hadamard matrices and $151$ by modular certificates, all
+verified by exact integer computation. The composition lemma also transports the
+column condition through a transformed coupling, which yields matrices with
 $HH^\T\equiv H^\T H\equiv nI\pmod{256}$; an example shows that the row condition
 alone does not imply the column condition. The theorem and its proof are
-formalized in Lean~4. The reduction and all construction lemmas are proved in
-the kernel, and the finite certificates are evaluated by compiled checkers whose
-soundness is proved. Lastly, for every base order except $668$ we give a
+formalized in Lean~4, with the finite certificates evaluated by compiled checkers
+whose soundness is proved. For every base order except $668$ we also give a
 certificate that, according to a provenance audit, uses no matrix or ingredient
-first announced in 2026; for $668$ we rely on the matrix recently announced by Alp\"oge, Voinov and
-Reynolds-Haertle.
+first announced in 2026.
 \end{abstract}
+
+\keywords{Hadamard matrix, modular Hadamard matrix, Goethals--Seidel array,
+computer-assisted proof, formal verification, Lean}
+\subjclass[2020]{Primary 05B20; Secondary 15B34, 68V05, 68V20}
 
 \maketitle
 
@@ -226,7 +226,11 @@ we do not claim priority over any of them.
   Lemma~\ref{lem:core}, and 64 base orders. According to its source, every finite check is evaluated by
   the Lean kernel, without compiled code; we have not built it ourselves. For
   modulus $256$ that development gives, by doubling, the orders divisible
-  by~$8$.
+  by~$8$. On 1~December 2026, after our literature search, the same author also posted a
+  proof, checked in Lean, that for every fixed modulus $M$ there are $M$-modular
+  Hadamard matrices at all sufficiently large multiples of four. The threshold
+  depends on $M$ and is not explicit, so this does not settle all orders at
+  modulus~$256$.
 \item Li~\cite{Li} announced computer-assisted proofs that $128$- and
   $256$-modular Hadamard matrices exist at every order divisible by four. This is
   the statement of Theorem~\ref{thm:main}. The deposited proof and
@@ -1702,13 +1706,19 @@ reduction of~\cite{Marosi} has $64$ base orders at modulus $128$, ours has
 $1003$ at modulus $256$. A comparison of the certificates, for instance at the
 orders that both proofs treat as base cases, would be a useful cross-check.
 
-\subsection*{Acknowledgments}
-The searches, the generation of certificates, the verification programs and the
-Lean formalization were developed with substantial help from AI coding agents
-(Anthropic's Claude). Every mathematical claim is either proved in the text or
-checked by the exact computations and the Lean development described above, and
-no result relies on output of the agents that has not been checked in one of
-these ways.
+\subsection*{Use of AI tools}
+The author directed this research and contributed most of the consequential ideas
+that led to the solution, among them the recursive approach and the question of how
+to control orthogonality errors as a construction grows. The research was carried
+out largely with AI tools. OpenAI's ChatGPT did most of the technical mathematics: it
+derived the composition and inflation identities, searched for constructions, reduced
+the problem to finitely many base orders, and wrote the first complete proof,
+including the two-sided strengthening. Anthropic's Claude was used to check these
+results, to formalize them in Lean, to find the replacement certificates of
+Section~\ref{sec:independent}, to search the literature and to draft the manuscript.
+No result relies on AI output that has not been proved in the text or checked by the
+exact computations and the Lean development described above. The author has checked
+all proofs in the paper and takes responsibility for its content.
 
 % ===========================================================================
 \appendix
@@ -2046,6 +2056,22 @@ contains the following items.
 \end{itemize}
 
 % ===========================================================================
+\section*{Statements and Declarations}
+\noindent\textbf{Funding.} No funding was received for conducting this study.
+
+\smallskip\noindent\textbf{Competing interests.} The author has no relevant financial
+or non-financial interests to disclose.
+
+\smallskip\noindent\textbf{Data and code availability.} The certificates, the
+verification programs, the search programs and the Lean development are available at
+\url{https://github.com/syumdev/hadamard-mod256} and are archived at
+\href{https://doi.org/10.5281/zenodo.24713467}{doi:10.5281/zenodo.24713467}. A preprint
+of this paper is deposited under the same DOI.
+
+\smallskip\noindent\textbf{Author contributions.} Kevin Yum is the sole author. The use
+of AI tools is described above, before the appendices.
+
+% ===========================================================================
 \begin{thebibliography}{99}
 \raggedright
 
@@ -2121,7 +2147,8 @@ divisible by four, Zenodo, 27 November 2026, \href{https://doi.org/10.5281/zenod
 (files under restricted access).
 
 \bibitem{Marosi} M. Marosi, Mathematical research by Mapika, software repository
-(Lean module \texttt{HadamardMod128}), November 2026,
+(Lean module \texttt{HadamardMod128}, November 2026; paper ``Modular Hadamard
+matrices at every sufficiently large multiple of four'', 1 December 2026),
 \url{https://github.com/Mapika/math}.
 
 \bibitem{MB2} O. Marrero and A. T. Butson, Modular Hadamard matrices and related
@@ -2171,7 +2198,7 @@ four squares, \emph{Duke Math. J.} \textbf{11} (1944), 65--81.
 \bibitem{Repo} K. Yum, Modular Hadamard matrices modulo 256: Lean formalization,
 certificates and checker, software repository, 2026,
 \url{https://github.com/syumdev/hadamard-mod256}; archived with this paper at
-\href{https://doi.org/10.5281/zenodo.24713468}{doi:10.5281/zenodo.24713468}.
+\href{https://doi.org/10.5281/zenodo.24713467}{doi:10.5281/zenodo.24713467}.
 \end{thebibliography}
 
 
