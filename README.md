@@ -19,6 +19,56 @@ Zenodo 10.5281/zenodo.24590879). We claim no priority for the one-sided statemen
 of the paper. The two-sided theorem and the replacement of 2026-dated inputs are not, to our
 knowledge, covered there.
 
+## Try it
+
+Is the proof constructive? Yes. Give it a size and it builds the matrix. No searching.
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/syumdev/hadamard-mod256/blob/main/quickstart.ipynb)
+(runs in your browser, nothing to install)
+
+Or on your computer, with Python 3:
+
+```sh
+git clone https://github.com/syumdev/hadamard-mod256 && cd hadamard-mod256
+pip install -r requirements.txt
+python3 generate.py 684 --view
+```
+
+```
+Order 684:
+  start with base order 172: an ordinary Hadamard matrix (published)
+  glue 4 matrices (3 of order 172, one of order 172) with a 1x1 corner removed from each: 3*171 + 171 = 684
+  CHECK PASSED on all 233,586 pairs: rows all divisible by 512, columns all divisible by 512
+  saved H_684.npy
+  saved H_684.html (open it in a browser)
+```
+
+<img src="m256/generator/order684.png" width="300" alt="The matrix of order 684: four copies of one matrix on the diagonal, constant blocks elsewhere">
+
+Open `H_684.html` and click any two rows or columns to see their dot product.
+
+| Command | What it does |
+|---|---|
+| `python3 generate.py` | asks for a size, builds it, and writes the clickable page for sizes up to 2000 |
+| `python3 generate.py 684` | builds it, checks every pair of rows and columns, and saves `H_684.npy` |
+| `python3 generate.py 684 --view` | also writes the clickable page |
+| `python3 generate.py 1000004 --explain` | prints the recipe without building anything |
+| `python3 generate.py 12 --print` | prints the matrix |
+
+Good sizes to try: 684 (four pieces glued), 2444 (glued along a 2x2 corner), 2876 (a modular base case), 4004 (glued twice).
+
+**How it works.** Every size n = 4, 8, 12, ... goes one of three ways.
+1. It is one of 1003 base sizes, which are built from stored data.
+2. It is glued from smaller sizes with the composition lemma (Section 3 of the paper).
+3. It is an even multiple of 4, and is doubled from a smaller size.
+
+The check at the end only looks at the finished matrix, so you do not have to trust how it was built.
+
+**Limits.**
+- Up to 10,000, 199 of the 2,500 sizes use a published matrix that is too big to ship here. It is downloaded from math74.com and compared with a recorded sha256. `--offline` turns this off.
+- A matrix of size n takes n² bytes, so sizes above 12,000 need `--max`. The recipe itself works for any size.
+- The 1003 base sizes were the hard part; finding them took long searches. Those searches are not rerun here.
+
 ## What is proved in Lean
 
 | Lean theorem | Statement | Hypotheses |
@@ -95,6 +145,7 @@ cd paper && tectonic main.tex     # or: latexmk -pdf main.tex
 | `verifier/` | `mhcheck`, the independent modular Hadamard checker (C++ and Python), with tests |
 | `kit256/` | the original verification kit, unmodified: the proof source (`UNIVERSAL256_PROOF.md`), the ledger, the base-order indices and the witness builders for the 151 modular base certificates |
 | `m256/` | the verification campaign; `m256/README.md` is the index and `m256/REPORT.md` the status of every check |
+| `generate.py`, `quickstart.ipynb` | build and check a matrix of any size (see *Try it*) |
 | `reproduce.sh` | rebuilds and checks the witnesses that replace 2026-dated inputs |
 | `ARCHIVE.md` | the separate archive of run logs and raw search outputs |
 

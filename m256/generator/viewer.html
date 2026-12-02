@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matrix of order __N__</title>
+<style>
+:root{--bg:#fafaf7;--fg:#1b1b1b;--mut:#666;--line:#d8d8d0;--acc:#b3261e;--acc2:#0b57d0}
+@media(prefers-color-scheme:dark){:root{--bg:#15161a;--fg:#ececec;--mut:#9a9a9a;--line:#34363d;--acc:#ff8a80;--acc2:#8ab4f8}}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;margin:0 auto;max-width:860px;padding:24px 16px}
+h1{font-size:1.4rem;margin:0 0 4px}p{margin:6px 0}.mut{color:var(--mut)}
+#box{position:relative;width:min(100%,640px);aspect-ratio:1;margin:14px 0;border:1px solid var(--line)}
+canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}#o{cursor:crosshair}
+#out{font-size:1.15rem;min-height:1.6em;margin-top:8px}b.a{color:var(--acc)}b.b{color:var(--acc2)}
+button,select{font:inherit;padding:6px 12px;margin:0 6px 6px 0;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--fg)}
+</style>
+<h1>A ±1 matrix of order __N__</h1>
+<p class="mut">Dark is −1, light is +1. Click two lines to see their dot product. It is always a multiple of 256.</p>
+<div><select id="mode" aria-label="Rows or columns"><option value="r">Rows</option><option value="c">Columns</option></select>
+<button id="rnd">Two random lines</button><button id="many">Test 1000 random pairs</button></div>
+<div id="out" aria-live="polite">Click a line.</div><div id="box"><canvas id="m"></canvas><canvas id="o"></canvas></div>
+<script>
+const n=__N__,w=(n+7)>>3,s=atob("__BITS__"),B=new Uint8Array(s.length);for(let i=0;i<s.length;i++)B[i]=s.charCodeAt(i);
+const H=(i,j)=>(B[i*w+(j>>3)]>>(j&7))&1?-1:1,$=x=>document.getElementById(x);
+const m=$('m'),o=$('o');m.width=m.height=n;const S=Math.min(1280,Math.max(640,n));o.width=o.height=S;
+const c=m.getContext('2d'),im=c.createImageData(n,n);for(let i=0;i<n;i++)for(let j=0;j<n;j++){const v=H(i,j)>0?240:40,k=4*(i*n+j);im.data[k]=im.data[k+1]=im.data[k+2]=v;im.data[k+3]=255}c.putImageData(im,0,0);
+let sel=[];const row=()=>$('mode').value=='r';
+function dot(a,b){let t=0;for(let k=0;k<n;k++)t+=row()?H(a,k)*H(b,k):H(k,a)*H(k,b);return t}
+function draw(){const g=o.getContext('2d');g.clearRect(0,0,S,S);const cs=getComputedStyle(document.documentElement);
+ sel.forEach((v,i)=>{g.fillStyle=cs.getPropertyValue(i?'--acc2':'--acc');const t=Math.max(3,S/n),p=(v+.5)*S/n-t/2;g.globalAlpha=.75;row()?g.fillRect(0,p,S,t):g.fillRect(p,0,t,S)});
+ const nm=row()?'row':'column';if(sel.length==2){const d=dot(...sel);$('out').innerHTML=sel[0]==sel[1]?`That is the same ${nm} twice: the dot product is ${d}, the size itself.`:`<b class="a">${nm} ${sel[0]+1}</b> · <b class="b">${nm} ${sel[1]+1}</b> = <b>${d}</b> = 256 × ${d/256}`}
+ else if(sel.length==1)$('out').innerHTML=`<b class="a">${nm} ${sel[0]+1}</b> chosen. Click another.`;else $('out').textContent='Click a line.'}
+o.onclick=e=>{const r=o.getBoundingClientRect(),v=Math.min(n-1,Math.max(0,Math.floor((row()?(e.clientY-r.top)/r.height:(e.clientX-r.left)/r.width)*n)));if(sel.length==2)sel=[];sel.push(v);draw()};
+const R=()=>Math.floor(Math.random()*n);function pair(){let a=R(),b;do b=R();while(a==b);return[a,b]}
+$('rnd').onclick=()=>{sel=pair();draw()};$('mode').onchange=()=>{sel=[];draw()};
+$('many').onclick=()=>{sel=[];draw();const t={};let bad=0;for(let k=0;k<1000;k++){const d=dot(...pair());t[d]=(t[d]||0)+1;if(d%256)bad++}
+ $('out').textContent=`1000 random pairs, ${bad} not divisible by 256. Values seen: `+Object.entries(t).sort((a,b)=>a[0]-b[0]).map(([v,k])=>`${v} (${k}×)`).join(', ')};
+</script></html>

@@ -1,5 +1,6 @@
 % Universal modulus-256 modular Hadamard theorem.
 \documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
 
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{booktabs}
@@ -148,7 +149,8 @@ discharge it (Section~\ref{subsec:status}).
 
 \subsection{Background}\label{subsec:background}
 Modular Hadamard matrices were introduced by Marrero and
-Butson~\cite{MB2,MB}; see also~\cite{Horadam} for the general theory of
+Butson~\cite{MB2,MB}; for other early work see Marrero~\cite{MB3} and Hebbare and
+Patwardhan~\cite{HP76,HP77}, and for the circulant case~\cite{EKcirc,EKcirc16}. See also~\cite{Horadam} for the general theory of
 Hadamard matrices. The \emph{$m$-modular Hadamard conjecture} asserts
 $\MH_m(4L)$ for all $L$. By the remark above, the Hadamard conjecture is
 equivalent to the $m$-modular Hadamard conjecture holding for infinitely many
@@ -157,10 +159,13 @@ $m=5$~\cite{LS} and for $m=32$~\cite{EK}, and hence for the divisors of these
 moduli. Eliahou and Kervaire settled $m=32$ using modular Golay quadruples in
 the Goethals--Seidel array; their survey~\cite{EKsurvey} gives an overview of
 the subject. Kuperberg~\cite{Kuperberg} settled $m=7$ and $m=11$ at all but
-finitely many orders. More recently Eliahou constructed a $64$-modular Hadamard
+finitely many orders. Proofs at all orders have recently been announced for
+$m=7,11,13$ by Kline~\cite{Kline} and for $m=17,19,23,36$ by
+Marosi~\cite{Marosi}. Kulhandjian~\cite{Kulhandjian} gave an explicit family of
+$32$-modular matrices of orders $4L$ with $L\equiv3\pmod8$. More recently Eliahou constructed a $64$-modular Hadamard
 matrix of order $668$~\cite{Eli25} and settled $m=64$ in two residue classes of
-orders~\cite{Eli26}; according to~\cite{EKLO} he has announced the case $m=64$
-at all orders. Tseng deposited $128$- and $500$-modular matrices of order
+orders~\cite{Eli26}; according to~\cite{EKLO}, the case $m=64$ at all orders
+has also been announced by Eliahou. Tseng deposited $128$- and $500$-modular matrices of order
 $668$~\cite{Tseng}. The survey~\cite{EKLO} lists the case $m=128$ at all orders
 as open (Problem~10 there). Theorem~\ref{thm:main} answers this problem, and
 the corresponding question for $m=256$. It is not the only answer; see
@@ -169,7 +174,13 @@ Section~\ref{subsec:concurrent}.
 The classical constructions underlying the base cases are due to
 Sylvester~\cite{Sylvester}, Paley~\cite{Paley}, Williamson~\cite{Williamson},
 Goethals and Seidel~\cite{GS67,GS70}, Cooper and Wallis~\cite{CW},
-Turyn~\cite{Turyn} and Miyamoto~\cite{Miyamoto}. Sequences on finite fields
+Turyn~\cite{Turyn}, Seberry and Yamada~\cite{SY90} and
+Miyamoto~\cite{Miyamoto}; $T$-sequences and their composition theorems go back
+to Turyn~\cite{Turyn74}, see also~\cite{Yang,KKSYY}. Several of the published
+matrices that we use were first found by computer: those of orders
+$268$~\cite{Sawade}, $428$~\cite{KTR}, $652$~\cite{Dj92}, $764$~\cite{Dj08},
+$956$~\cite{Dj94}, and $1004$ and $2524$~\cite{DGK}; those first published in
+2026 are discussed in Section~\ref{sec:independent}. Sequences on finite fields
 defined by quadratic characters, cyclotomic classes and masks, and products of
 such sequences, are likewise classical~\cite{Storer,SY92,SY20}.
 
@@ -177,10 +188,22 @@ Our three construction lemmas have known special cases, and we state precisely
 how they relate. For $d=1$ and normalized inputs, the composition lemma
 (Lemma~\ref{lem:core}) is the assembly of cores along a skew matrix that also
 appears in the concurrent work of Kline~\cite{Kline}
-and Marosi~\cite{Marosi}. For a $1\times1$ corner, the inflation lemma
+and Marosi~\cite{Marosi}. It has older relatives. Hebbare and
+Patwardhan~\cite[Theorem~3.1]{HP76} form the modular Hadamard matrices
+$I_t\otimes H_1+(J_t-I_t)\otimes J_v$, with equal diagonal blocks obtained from a
+partially balanced design and constant off-diagonal blocks, but without a skew
+coupling. For ordinary Hadamard matrices, the
+constructions of Mukhopadhyay~\cite[Lemma~2.1]{Mukho} and
+Seberry~\cite[Theorem~1]{Seberry80} use matrices $I\otimes A+V\otimes B$ with
+$I+V$ a skew Hadamard matrix; \cite[Theorem~3.6]{HP76} is of a similar form. There all diagonal
+blocks coincide, as do all off-diagonal blocks up to sign, and the Gram identity
+is exact, whereas in Lemma~\ref{lem:core} the blocks may have different orders
+and only a congruence is required. For a $1\times1$ corner, the inflation lemma
 (Lemma~\ref{lem:inflation}) is the direct-sum lemma of Lee and
 Sz\H{o}ll\H{o}si~\cite{LS} and Kuperberg~\cite{Kuperberg}, in the form without
-a coprimality hypothesis given by Kline~\cite{Kline}. The residue reduction is an
+a coprimality hypothesis given by Kline~\cite{Kline}; the idea of joining two
+cores in this way appears already in Marrero and
+Butson~\cite[Theorem~2.4]{MB2}. The residue reduction is an
 induction along arithmetic progressions, which is the standard way these lemmas
 are used. We know of no earlier source for the following parts, although our
 search of the older literature on Hadamard matrices was not exhaustive:
@@ -189,7 +212,9 @@ search of the older literature on Hadamard matrices was not exhaustive:
   permutation matrices, which brings symmetric conference matrices and
   Goethals--Seidel words in as couplings (Lemmas~\ref{lem:coupling-sources}
   and~\ref{lem:core}); the coupling $C\otimes\Omega$ itself is close to Paley's
-  second construction, and what we claim is its use in the composition;
+  second construction, and the pairing of a symmetric conference matrix with a
+  skew signed permutation matrix goes back to Williamson~\cite{Williamson} (see
+  also~\cite[Theorem~2.3$'$a]{Mukho}); what we claim is its use in the composition;
 \item the transformed coupling $\widetilde P$, which carries the column condition
   through the composition (Lemma~\ref{lem:Q} and
   Theorem~\ref{thm:two-sided-composition});
@@ -320,7 +345,10 @@ and changes the signs of some entries, neither of which affects the gcd. For
 columns, apply the same reasoning to $(PHQ)^\T=Q^\T H^\T P^\T$.
 \end{proof}
 
-\begin{lemma}[tensor products]\label{lem:tensor}
+The following lemma is due to Marrero and Butson~\cite[Theorem~2.1]{MB2}; we
+state it for the gcd invariant and include the short proof.
+
+\begin{lemma}[tensor products; cf.~\cite{MB2}]\label{lem:tensor}
 Let $H_1,H_2$ be binary of orders $n_1,n_2$, and let $g_k=\gr(H_k)$. Then
 \[
   \gr(H_1\otimes H_2)=\gcd(n_2g_1,\ n_1g_2,\ g_1g_2),
@@ -1222,7 +1250,7 @@ Classical (ordinary Hadamard matrix, checked exactly) & 852\\
 \quad Paley I/II & 466\\
 \quad published matrices, non-Paley orders $\le10000$ & 261\\
 \quad Cooper--Wallis with Turyn-type Williamson-type matrices & 82\\
-\quad Paley blocks with $T$-matrices, then Goethals--Seidel & 40\\
+\quad Paley blocks with $T$-matrices~\cite{SY90}, then Goethals--Seidel & 40\\
 \quad Cooper--Wallis with other Williamson-type ingredients & 3\\
 Modular certificates (Table~\ref{tab:families}) & 151\\
 \midrule
@@ -1350,7 +1378,10 @@ original base certificates had an input dated 2026.
   and $1916$.
 \item The other $24$ use a matrix from the collection~\cite{math74} or the
   repository~\cite{Kumar}, or a $T$-sequence or Williamson-type ingredient,
-  first published in 2026.
+  first published in 2026. Among them, the matrices of orders $2092$ and $2292$
+  are due to Cooley~\cite{Cooley}, those of orders $2148$, $2284$ and $2636$ to
+  Kumar~\cite{Kumar}, that of order $3732$ is from~\cite{EKLO}, and that of order
+  $6644$ rests on $T$-matrices of order $151$ due to Schumer~\cite{Schumer}.
 \end{itemize}
 For $32$ of these $33$ orders we give new certificates without inputs dated
 2026; they are listed in Table~\ref{tab:indep}. They use only Paley
@@ -2087,11 +2118,21 @@ Lecture Notes in Comput. Sci. \textbf{14681}, Springer, 2024, 133--152.
 Hadamard matrices, arXiv:2411.18897 (2024).
 
 \bibitem{CW} J. Cooper and J. Wallis, A construction for Hadamard arrays,
-\emph{Bull. Austral. Math. Soc.} \textbf{7} (1972), 269--278.
+\emph{Bull. Austral. Math. Soc.} \textbf{7} (1972), 269--277.
+
+\bibitem{Cooley} T. Cooley, Hadamard, software repository, 2026, \url{https://github.com/Middletownbooks/Hadamard}.
 
 \bibitem{CK} R. Craigen and H. Kharaghani, Hadamard matrices and Hadamard
 designs, in \emph{Handbook of Combinatorial Designs}, 2nd ed., C. J. Colbourn
 and J. H. Dinitz (eds.), Chapman \& Hall/CRC, 2007, 273--280.
+
+\bibitem{Dj92} D. \v{Z}. \DJ okovi\'c, Construction of some new Hadamard matrices, \emph{Bull. Austral. Math. Soc.} \textbf{45} (1992), 327--332.
+
+\bibitem{Dj94} D. \v{Z}. \DJ okovi\'c, Two Hadamard matrices of order $956$ of Goethals--Seidel type, \emph{Combinatorica} \textbf{14} (1994), 375--377.
+
+\bibitem{Dj08} D. \v{Z}. \DJ okovi\'c, Hadamard matrices of order $764$ exist, \emph{Combinatorica} \textbf{28} (2008), 487--489.
+
+\bibitem{DGK} D. \v{Z}. \DJ okovi\'c, O. Golubitsky and I. S. Kotsireas, Some new orders of Hadamard and skew-Hadamard matrices, \emph{J. Combin. Des.} \textbf{22} (2014), 270--277.
 
 \bibitem{Lean4} L. de Moura and S. Ullrich, The Lean 4 theorem prover and
 programming language, in \emph{Automated Deduction -- CADE 28}, Lecture Notes in
@@ -2110,6 +2151,10 @@ Recent progress in the construction of Hadamard matrices, arXiv:2610.27175v2
 \bibitem{EK} S. Eliahou and M. Kervaire, Modular sequences and modular Hadamard
 matrices, \emph{J. Combin. Des.} \textbf{9} (2001), 187--214.
 
+\bibitem{EKcirc} S. Eliahou and M. Kervaire, Circulant modular Hadamard matrices, \emph{Enseign. Math. (2)} \textbf{47} (2001), 103--114.
+
+\bibitem{EKcirc16} S. Eliahou and M. Kervaire, Circulant $16$-modular Hadamard matrices and Jacobi sums, \emph{J. Combin. Theory Ser. A} \textbf{100} (2002), 116--135.
+
 \bibitem{EKsurvey} S. Eliahou and M. Kervaire, A survey on modular Hadamard
 matrices, \emph{Discrete Math.} \textbf{302} (2005), 85--106.
 
@@ -2123,15 +2168,25 @@ diagonal, \emph{Canad. J. Math.} \textbf{19} (1967), 1001--1010.
 \bibitem{GS70} J. M. Goethals and J. J. Seidel, A skew Hadamard matrix of order
 36, \emph{J. Austral. Math. Soc.} \textbf{11} (1970), 343--344.
 
+\bibitem{HP76} S. P. Rao Hebbare and G. A. Patwardhan, On some constructions of modular Hadamard matrices, \emph{J. Combin. Theory Ser. A} \textbf{20} (1976), 258--263.
+
+\bibitem{HP77} S. P. Rao Hebbare and G. A. Patwardhan, Partial Kronecker product and its applications in modular Hadamard matrices, \emph{Indian J. Pure Appl. Math.} \textbf{8} (1977), 309--313.
+
 \bibitem{HNW} E. Hasani, A. Nellore and R. Ward, Hadamard matrices of orders 668,
-716, 892, 1132, 1244, 1388, 1436, 1676, 1772, 1916, 1948 and 1964, aiXiv:2611.02032
-(19 November 2026).
+716, 892, 1132, 1244, 1388, 1436, 1676, 1772, 1916, 1948 and 1964, Hexagon 2611.00637,
+\url{https://hexagonmath.org/2611.00637}; also aiXiv:2611.02032 (19 November 2026).
 
 \bibitem{Horadam} K. J. Horadam, \emph{Hadamard Matrices and Their Applications},
 Princeton University Press, Princeton, NJ, 2007.
 
+\bibitem{KTR} H. Kharaghani and B. Tayfeh-Rezaie, A Hadamard matrix of order $428$, \emph{J. Combin. Des.} \textbf{13} (2005), 435--440.
+
 \bibitem{Kline} J. Kline, Modular Hadamard matrices at large orders, version 0.1.0,
 Zenodo, 21 November 2026, \href{https://doi.org/10.5281/zenodo.24421216}{doi:10.5281/zenodo.24421216}.
+
+\bibitem{KKSYY} C. Koukouvinos, S. Kounias, J. Seberry, C. H. Yang and J. Yang, On sequences with zero autocorrelation, \emph{Des. Codes Cryptogr.} \textbf{4} (1994), 327--340.
+
+\bibitem{Kulhandjian} M. Kulhandjian, An explicit half-flip family of $32$-modular Hadamard matrices at $L\equiv3\bmod8$: structural placement and mod-tower analysis, arXiv:2609.25543 (2026).
 
 \bibitem{Kumar} K. Kumar, New Hadamard matrices, software repository,
 \url{https://github.com/vatskishan03/Hadamard}, 2026.
@@ -2151,6 +2206,8 @@ divisible by four, Zenodo, 27 November 2026, \href{https://doi.org/10.5281/zenod
 matrices at every sufficiently large multiple of four'', 1 December 2026),
 \url{https://github.com/Mapika/math}.
 
+\bibitem{MB3} O. Marrero, Modular Hadamard matrices and related designs. III, \emph{Aequationes Math.} \textbf{13} (1975), 289--297.
+
 \bibitem{MB2} O. Marrero and A. T. Butson, Modular Hadamard matrices and related
 designs.~II, \emph{Canad. J. Math.} \textbf{24} (1972), 1100--1109.
 
@@ -2167,8 +2224,18 @@ designs, \emph{J. Combin. Theory Ser. A} \textbf{15} (1973), 257--269.
 \bibitem{Miyamoto} M. Miyamoto, A construction of Hadamard matrices,
 \emph{J. Combin. Theory Ser. A} \textbf{57} (1991), 86--108.
 
+\bibitem{Mukho} A. C. Mukhopadhyay, Some infinite classes of Hadamard matrices, \emph{J. Combin. Theory Ser. A} \textbf{25} (1978), 128--141.
+
 \bibitem{Paley} R. E. A. C. Paley, On orthogonal matrices, \emph{J. Math.
 Phys.} \textbf{12} (1933), 311--320.
+
+\bibitem{Sawade} K. Sawade, A Hadamard matrix of order $268$, \emph{Graphs Combin.} \textbf{1} (1985), 185--187.
+
+\bibitem{Schumer} A. Schumer, Periodic $T$-matrices of order $151$ and a skew spin Goethals--Seidel family over $\Z/919\Z$: certificates and Hadamard constructions of orders $3676$, $5436$, $6644$, and $7852$, Zenodo, 2026, \href{https://doi.org/10.5281/zenodo.22820997}{doi:10.5281/zenodo.22820997}.
+
+\bibitem{Seberry80} J. Seberry, Some infinite classes of Hadamard matrices, \emph{J. Austral. Math. Soc. Ser. A} \textbf{29} (1980), 235--242.
+
+\bibitem{SY90} J. Seberry and M. Yamada, On the products of Hadamard matrices, Williamson matrices and other orthogonal matrices using $M$-structures, \emph{J. Combin. Math. Combin. Comput.} \textbf{7} (1990), 97--137.
 
 \bibitem{SY92} J. Seberry and M. Yamada, Hadamard matrices, sequences, and block
 designs, in \emph{Contemporary Design Theory}, Wiley, New York, 1992, 431--560.
@@ -2189,12 +2256,16 @@ and $m=500$, dataset, Zenodo, 18 May 2026, \href{https://doi.org/10.5281/zenodo.
 \bibitem{Turyn} R. J. Turyn, An infinite class of Williamson matrices,
 \emph{J. Combin. Theory Ser. A} \textbf{12} (1972), 319--321.
 
+\bibitem{Turyn74} R. J. Turyn, Hadamard matrices, Baumert--Hall units, four-symbol sequences, pulse compression, and surface wave encodings, \emph{J. Combin. Theory Ser. A} \textbf{16} (1974), 313--333.
+
 \bibitem{Wagner} D. Wagner, A generalized birthday problem, in \emph{Advances in
 Cryptology -- CRYPTO 2002}, Lecture Notes in Comput. Sci. \textbf{2442},
 Springer, 2002, 288--304.
 
 \bibitem{Williamson} J. Williamson, Hadamard's determinant theorem and the sum of
 four squares, \emph{Duke Math. J.} \textbf{11} (1944), 65--81.
+\bibitem{Yang} C. H. Yang, On composition of four-symbol $\delta$-codes and Hadamard matrices, \emph{Proc. Amer. Math. Soc.} \textbf{107} (1989), 763--776.
+
 \bibitem{Repo} K. Yum, Modular Hadamard matrices modulo 256: Lean formalization,
 certificates and checker, software repository, 2026,
 \url{https://github.com/syumdev/hadamard-mod256}; archived with this paper at

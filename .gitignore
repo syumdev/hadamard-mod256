@@ -15,3 +15,5 @@ paper/*.log
 paper/*.out
 paper/*.toc
 build/
+H_*.npy
+H_*.html
